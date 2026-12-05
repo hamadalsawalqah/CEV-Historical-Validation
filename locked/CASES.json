@@ -1,0 +1,2031 @@
+[
+  {
+    "id": "ansible/8",
+    "project": "ansible",
+    "bug_id": "8",
+    "repository": "ansible/ansible",
+    "python": "3.6.9",
+    "info": {
+      "buggy_commit_id": "81378b3e744cd0d13b33d18a4f8a38aeb8a6e97a",
+      "fixed_commit_id": "fc7980af9a42676913b4054163570ee438b82e9c",
+      "python_version": "3.6.9",
+      "pythonpath": "ansible/build/lib/",
+      "test_file": "test/units/plugins/shell/test_powershell.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "81378b3e744cd0d13b33d18a4f8a38aeb8a6e97a",
+        "requested": "81378b3e744cd0d13b33d18a4f8a38aeb8a6e97a",
+        "tree": "0fafc8f34da7373255a9883ee0871e15d3f1ac0d"
+      },
+      "fixed": {
+        "commit": "fc7980af9a42676913b4054163570ee438b82e9c",
+        "requested": "fc7980af9a42676913b4054163570ee438b82e9c",
+        "tree": "7ab8a65bff2d9db95c7eba5e03bc6dee12e069e8"
+      }
+    },
+    "changed_paths": [
+      "changelogs/fragments/66604-powershell-unc-paths.yml",
+      "lib/ansible/plugins/shell/powershell.py",
+      "test/units/plugins/shell/test_powershell.py"
+    ],
+    "fixed_test_tree_entries": {
+      "test/units/plugins/shell/test_powershell.py": "100644 blob 6da7ffd5e66a7bd91305ad481b0bb250d997a03b\ttest/units/plugins/shell/test_powershell.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "e1697846ee92783b1541c236ae3f042b080c95422bf458dac45169a9f6d12ced",
+      "requirements.txt": "0c260efd21646c472796270e1df9c0348c007edffd6b5ac67c2f00d7c0310659",
+      "run_test.sh": "e2476a310a74d643d388b898338ddd57e65eefb03f582ac689469421cad4790a",
+      "setup.sh": "baba8276fe95fc71a9298ce3b31cdf8f0011576312ebbb7a26cea5cccde514f7"
+    }
+  },
+  {
+    "id": "ansible/4",
+    "project": "ansible",
+    "bug_id": "4",
+    "repository": "ansible/ansible",
+    "python": "3.6.9",
+    "info": {
+      "buggy_commit_id": "d91658ec0c8434c82c3ef98bfe9eb4e1027a43a3",
+      "fixed_commit_id": "18a66e291dad71128a32d662aa808213acefe0e9",
+      "python_version": "3.6.9",
+      "pythonpath": "ansible/build/lib/",
+      "test_file": "test/units/playbook/test_collectionsearch.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "d91658ec0c8434c82c3ef98bfe9eb4e1027a43a3",
+        "requested": "d91658ec0c8434c82c3ef98bfe9eb4e1027a43a3",
+        "tree": "555d3e656619708c627040c1f086ecab7060f89d"
+      },
+      "fixed": {
+        "commit": "18a66e291dad71128a32d662aa808213acefe0e9",
+        "requested": "18a66e291dad71128a32d662aa808213acefe0e9",
+        "tree": "0fbc83fa141429d6df157476378d570758c06e8f"
+      }
+    },
+    "changed_paths": [
+      "changelogs/fragments/68723-force-static-collections.yaml",
+      "lib/ansible/playbook/collectionsearch.py",
+      "test/units/playbook/test_collectionsearch.py"
+    ],
+    "fixed_test_tree_entries": {
+      "test/units/playbook/test_collectionsearch.py": "100644 blob fe480d3de1e3ed327fdc7237fde9d25a72c87efb\ttest/units/playbook/test_collectionsearch.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "529891037c993d776edcba3b940f24f8f3fa721af9d16e22f9c3029efd0620d9",
+      "requirements.txt": "bdc06beb8201739ac06e3652df613f7a2510473bc5bb44d87a5038708e397d27",
+      "run_test.sh": "be2e8033dd9372129abcbd0c1c90b7c55c506291aa22f1054284d65d673b3cde",
+      "setup.sh": "baba8276fe95fc71a9298ce3b31cdf8f0011576312ebbb7a26cea5cccde514f7"
+    }
+  },
+  {
+    "id": "ansible/3",
+    "project": "ansible",
+    "bug_id": "3",
+    "repository": "ansible/ansible",
+    "python": "3.6.9",
+    "info": {
+      "buggy_commit_id": "70219df9056ffb1e2766f572fbe71f7a1800c9f5",
+      "fixed_commit_id": "9d48884e36fb4fd9551f000b87d264383de74e75",
+      "python_version": "3.6.9",
+      "pythonpath": "ansible/build/lib/",
+      "test_file": "test/units/module_utils/test_distribution_version.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "70219df9056ffb1e2766f572fbe71f7a1800c9f5",
+        "requested": "70219df9056ffb1e2766f572fbe71f7a1800c9f5",
+        "tree": "570b827486bfe572e11f04faa797853b8f5afaa7"
+      },
+      "fixed": {
+        "commit": "9d48884e36fb4fd9551f000b87d264383de74e75",
+        "requested": "9d48884e36fb4fd9551f000b87d264383de74e75",
+        "tree": "794a390faf40bcb9a8314773c0f5a020c649def1"
+      }
+    },
+    "changed_paths": [
+      "lib/ansible/module_utils/facts/system/distribution.py",
+      "test/units/module_utils/test_distribution_version.py"
+    ],
+    "fixed_test_tree_entries": {
+      "test/units/module_utils/test_distribution_version.py": "100644 blob c709b76a5325dfcf4bc0607f86b8d2fd67d5e93d\ttest/units/module_utils/test_distribution_version.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "bb34d0516b3e8f4716c9e3b171c75653b1f2d16e8ec5b5b4e01725f3246b2cb2",
+      "requirements.txt": "bdc06beb8201739ac06e3652df613f7a2510473bc5bb44d87a5038708e397d27",
+      "run_test.sh": "492a2446419b8fbb81694c383d92ddff17e0c8b70e20bfe6c3c3c69f33f8cf1c",
+      "setup.sh": "5ebb0107e567d11b5201cae1174a68a0fec3c216f70781f910a077a0ba139dc2"
+    }
+  },
+  {
+    "id": "black/11",
+    "project": "black",
+    "bug_id": "11",
+    "repository": "psf/black",
+    "python": "3.8.3",
+    "info": {
+      "buggy_commit_id": "283a5d53a8d57e8e186a08c9fbf249e1fbe7bc94",
+      "fixed_commit_id": "024c9cab55da7bd3236fd88759c9735d6149b464",
+      "python_version": "3.8.3",
+      "test_file": "tests/data/comments6.py;tests/test_black.py"
+    },
+    "family": "unittest",
+    "states": {
+      "buggy": {
+        "commit": "283a5d53a8d57e8e186a08c9fbf249e1fbe7bc94",
+        "requested": "283a5d53a8d57e8e186a08c9fbf249e1fbe7bc94",
+        "tree": "00668e245e070d9087d5baec103ff89d003f7518"
+      },
+      "fixed": {
+        "commit": "024c9cab55da7bd3236fd88759c9735d6149b464",
+        "requested": "024c9cab55da7bd3236fd88759c9735d6149b464",
+        "tree": "1317dcccda0cd48b7b1ea08af140797c0fd9cb8e"
+      }
+    },
+    "changed_paths": [
+      "black.py",
+      "tests/data/comments6.py",
+      "tests/test_black.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/data/comments6.py": "100644 blob 770e3cc8837c4a445162ba6c528a25c8bc21073c\ttests/data/comments6.py",
+      "tests/test_black.py": "100644 blob 078e8d8ce30c98f908a0134e89ea765ea2236b32\ttests/test_black.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "ad0b0b6f9b5029e059a9bba213fc2e3f13fb30359411f9bf445c58110efcccf8",
+      "requirements.txt": "db6de7261cb613e44d8b726403872a2a20e8cb0e0ebc6f1d72fee857dc72a838",
+      "run_test.sh": "b0be451c3955d478f22899d73c33ed0a66b47acec21be8b6b84bba74ece68b68",
+      "setup.sh": "5ebfe240917e30d1dcb9c5d19ad85af36a29ae5c33d6d4a768863069b0a3329b"
+    }
+  },
+  {
+    "id": "black/18",
+    "project": "black",
+    "bug_id": "18",
+    "repository": "psf/black",
+    "python": "3.8.3",
+    "info": {
+      "buggy_commit_id": "dbe26161fa68632d608a440666a0960a32630902",
+      "fixed_commit_id": "00a302560b92951c22f0f4c8d618cf63de39bd57",
+      "python_version": "3.8.3",
+      "test_file": "tests/test_black.py"
+    },
+    "family": "unittest",
+    "states": {
+      "buggy": {
+        "commit": "dbe26161fa68632d608a440666a0960a32630902",
+        "requested": "dbe26161fa68632d608a440666a0960a32630902",
+        "tree": "245b48ca39025f942fb4c9c5e043b92d0639411c"
+      },
+      "fixed": {
+        "commit": "00a302560b92951c22f0f4c8d618cf63de39bd57",
+        "requested": "00a302560b92951c22f0f4c8d618cf63de39bd57",
+        "tree": "428c8ea7858005595bbe9fec5122a2b15c100f90"
+      }
+    },
+    "changed_paths": [
+      "README.md",
+      "black.py",
+      "docs/reference/reference_functions.rst",
+      "tests/test_black.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/test_black.py": "100644 blob 1f93e6afdf7c2172621db8924b24e2d598b11b04\ttests/test_black.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "d2e78ece6615e27a8ab65edc07da09e24cd3daf3dda9a431ed03275a3f79d58b",
+      "requirements.txt": "146d1472bcc699cd21f9677556086fc2e8f311eae0780ea9a145e6fb907cc466",
+      "run_test.sh": "abe91eedde7f8730e7c42e311b7f8f2b7ad9b7cd420848a7bbb5c25496b01b9b",
+      "setup.sh": "5ebfe240917e30d1dcb9c5d19ad85af36a29ae5c33d6d4a768863069b0a3329b"
+    }
+  },
+  {
+    "id": "black/4",
+    "project": "black",
+    "bug_id": "4",
+    "repository": "psf/black",
+    "python": "3.8.3",
+    "info": {
+      "buggy_commit_id": "65ea568e3301951f26e0e3b98f6d5dc80132e917",
+      "fixed_commit_id": "c7495b9aa098ef7a358fc74556359d21c6a4ba11",
+      "python_version": "3.8.3",
+      "test_file": "tests/test_black.py;tests/data/beginning_backslash.py"
+    },
+    "family": "unittest",
+    "states": {
+      "buggy": {
+        "commit": "65ea568e3301951f26e0e3b98f6d5dc80132e917",
+        "requested": "65ea568e3301951f26e0e3b98f6d5dc80132e917",
+        "tree": "efd6ad524605315c87885e0c352f5d82f6230509"
+      },
+      "fixed": {
+        "commit": "c7495b9aa098ef7a358fc74556359d21c6a4ba11",
+        "requested": "c7495b9aa098ef7a358fc74556359d21c6a4ba11",
+        "tree": "b41e7b449adee2b37ae2f90621c5ef577c9e2e36"
+      }
+    },
+    "changed_paths": [
+      "black.py",
+      "tests/data/beginning_backslash.py",
+      "tests/test_black.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/data/beginning_backslash.py": "100644 blob 66c347d99df7d62370a501cafd14312b94b8af68\ttests/data/beginning_backslash.py",
+      "tests/test_black.py": "100644 blob 015243f7c1322fd28cb6ba33933acf6ef02f09f3\ttests/test_black.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "1ac72c5d8895bcce63471775827f60560ca82dae5db6d98bc82bc76d8e4e6a15",
+      "requirements.txt": "2fdb8f4e1cded9c90678d86271ae3d7eb1789754217eee53403e39016b224b15",
+      "run_test.sh": "2e1dd0725ca9e6b35a4bee6b3af6daf79b2509c1ff33e1ec74ef21380fd4e110",
+      "setup.sh": "5ebfe240917e30d1dcb9c5d19ad85af36a29ae5c33d6d4a768863069b0a3329b"
+    }
+  },
+  {
+    "id": "cookiecutter/2",
+    "project": "cookiecutter",
+    "bug_id": "2",
+    "repository": "cookiecutter/cookiecutter",
+    "python": "3.6.9",
+    "info": {
+      "buggy_commit_id": "d7e7b28811e474e14d1bed747115e47dcdd15ba3",
+      "fixed_commit_id": "90434ff4ea4477941444f1e83313beb414838535",
+      "python_version": "3.6.9",
+      "pythonpath": "cookiecutter/build/lib/",
+      "test_file": "tests/test_hooks.py"
+    },
+    "family": "tox",
+    "states": {
+      "buggy": {
+        "commit": "d7e7b28811e474e14d1bed747115e47dcdd15ba3",
+        "requested": "d7e7b28811e474e14d1bed747115e47dcdd15ba3",
+        "tree": "c916f20a80b5fffbdad6af6c7d2d5975bc77079d"
+      },
+      "fixed": {
+        "commit": "90434ff4ea4477941444f1e83313beb414838535",
+        "requested": "90434ff4ea4477941444f1e83313beb414838535",
+        "tree": "79dc2c91f7853fdcd01f6025c60a307c5ff40d4e"
+      }
+    },
+    "changed_paths": [
+      "cookiecutter/hooks.py",
+      "tests/test_hooks.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/test_hooks.py": "100644 blob bd374ad07f6ce3282234aa429dc0539ad7923389\ttests/test_hooks.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "c4d503aa84adddc10871d9845a57e461eb76e84a38e8cc34055cb20a20f148f4",
+      "requirements.txt": "8161ab361a65e51e24b2816b103627d13ac9521248da8012ad7454e612210983",
+      "run_test.sh": "d23be5c94017702b1feaf82905f0f4f039c25490ae309e3327086d0b01fb854f",
+      "setup.sh": "3d7b5491b985872ef7604a0c7730a7cd6a9a20371b3697e5dff279588c2324b3"
+    }
+  },
+  {
+    "id": "cookiecutter/4",
+    "project": "cookiecutter",
+    "bug_id": "4",
+    "repository": "cookiecutter/cookiecutter",
+    "python": "3.6.9",
+    "info": {
+      "buggy_commit_id": "9568ab6ecd2d6836646006c59473c4a4ac0dee04",
+      "fixed_commit_id": "457a1a4e862aab4102b644ff1d2b2e2b5a766b3c",
+      "python_version": "3.6.9",
+      "pythonpath": "cookiecutter/build/lib/",
+      "test_file": "tests/test_hooks.py"
+    },
+    "family": "tox",
+    "states": {
+      "buggy": {
+        "commit": "9568ab6ecd2d6836646006c59473c4a4ac0dee04",
+        "requested": "9568ab6ecd2d6836646006c59473c4a4ac0dee04",
+        "tree": "68df16595d617e2f7d7ace68be2eb9a1aeaa3cab"
+      },
+      "fixed": {
+        "commit": "457a1a4e862aab4102b644ff1d2b2e2b5a766b3c",
+        "requested": "457a1a4e862aab4102b644ff1d2b2e2b5a766b3c",
+        "tree": "462fd932714768f04b4cd59cece6697cd5cb1725"
+      }
+    },
+    "changed_paths": [
+      "cookiecutter/exceptions.py",
+      "cookiecutter/generate.py",
+      "cookiecutter/hooks.py",
+      "tests/test_hooks.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/test_hooks.py": "100755 blob e7f7ee12a4e353b079c55ca5adab40ead6118c6a\ttests/test_hooks.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "f79d58f48853a8b23dada08097073d41cd198fc55e3179a4d3c40b86544218db",
+      "requirements.txt": "7b3b10ac86011cc763fedb5205556d477681c9f5602bf4c0020d7cb35be712e6",
+      "run_test.sh": "b9237865af67323bdf738c16108241b4f88e448db1fab9dddb057ac78630c6b2",
+      "setup.sh": "3d7b5491b985872ef7604a0c7730a7cd6a9a20371b3697e5dff279588c2324b3"
+    }
+  },
+  {
+    "id": "cookiecutter/3",
+    "project": "cookiecutter",
+    "bug_id": "3",
+    "repository": "cookiecutter/cookiecutter",
+    "python": "3.6.9",
+    "info": {
+      "buggy_commit_id": "5c282f020a8db7e5e7c4e7b51b010556ca31fb7f",
+      "fixed_commit_id": "7129d474206761a6156925db78eee4b62a0e3944",
+      "python_version": "3.6.9",
+      "pythonpath": "cookiecutter/build/lib/",
+      "test_file": "tests/test_read_user_choice.py"
+    },
+    "family": "tox",
+    "states": {
+      "buggy": {
+        "commit": "5c282f020a8db7e5e7c4e7b51b010556ca31fb7f",
+        "requested": "5c282f020a8db7e5e7c4e7b51b010556ca31fb7f",
+        "tree": "2aec478bbaa776dcdd09088798be1e511bb63f04"
+      },
+      "fixed": {
+        "commit": "7129d474206761a6156925db78eee4b62a0e3944",
+        "requested": "7129d474206761a6156925db78eee4b62a0e3944",
+        "tree": "a8481053a78b481b3c81f249f753cdcdd354316a"
+      }
+    },
+    "changed_paths": [
+      "cookiecutter/prompt.py",
+      "tests/test_read_user_choice.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/test_read_user_choice.py": "100644 blob 0e81c2d756e8462712c4726f209537d6e5fc880d\ttests/test_read_user_choice.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "a2cbdb5f836e74e04d652cc3bb0fc351b486fc2944db08ee5f3d06bd73635498",
+      "requirements.txt": "3ed4d4b03ece91c162f51d9b5e1c576b7b3cd1c48731623de9eebf89f06806fd",
+      "run_test.sh": "e2d6b23928c772e858658ac76f40fdb0c374d469f56411bb1a5f5e039442fca4",
+      "setup.sh": "3d7b5491b985872ef7604a0c7730a7cd6a9a20371b3697e5dff279588c2324b3"
+    }
+  },
+  {
+    "id": "fastapi/15",
+    "project": "fastapi",
+    "bug_id": "15",
+    "repository": "fastapi/fastapi",
+    "python": "3.8.3",
+    "info": {
+      "buggy_commit_id": "b16ca54c30644667ab9f65a712704850666a039c",
+      "fixed_commit_id": "6d77e2ac5f2cadc63424f2d85d8d8cded2975922",
+      "python_version": "3.8.3",
+      "test_file": "tests/test_ws_router.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "b16ca54c30644667ab9f65a712704850666a039c",
+        "requested": "b16ca54c30644667ab9f65a712704850666a039c",
+        "tree": "63f028deed8e0d1aee48531ad508e8163e62018a"
+      },
+      "fixed": {
+        "commit": "6d77e2ac5f2cadc63424f2d85d8d8cded2975922",
+        "requested": "6d77e2ac5f2cadc63424f2d85d8d8cded2975922",
+        "tree": "020be9200cff39fbc78e55cd68c90326e0347cc7"
+      }
+    },
+    "changed_paths": [
+      "fastapi/routing.py",
+      "tests/test_ws_router.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/test_ws_router.py": "100644 blob d3c69ca1f866f08e30026b6492dd50e6a46296f1\ttests/test_ws_router.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "c8980116ddde973869462b6e93b446df3c60966de3931a80859ff4217f4f2995",
+      "requirements.txt": "5d485919c9dc15c3da11945b5ef1ab8ab0b8dbd8b20b4f75ef2e0d2943a37c42",
+      "run_test.sh": "17b5d2d5176fcdb784f10e7266c08e0f336c744e4cea15b6681316fad2f7b07a"
+    }
+  },
+  {
+    "id": "fastapi/5",
+    "project": "fastapi",
+    "bug_id": "5",
+    "repository": "fastapi/fastapi",
+    "python": "3.8.3",
+    "info": {
+      "buggy_commit_id": "7cea84b74ca3106a7f861b774e9d215e5228728f",
+      "fixed_commit_id": "75a07f24bf01a31225ee687f3e2b3fc1981b67ab",
+      "python_version": "3.8.3",
+      "test_file": "tests/test_filter_pydantic_sub_model.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "7cea84b74ca3106a7f861b774e9d215e5228728f",
+        "requested": "7cea84b74ca3106a7f861b774e9d215e5228728f",
+        "tree": "c692094030f02dbf6dd1c886e6a4751554dd5026"
+      },
+      "fixed": {
+        "commit": "75a07f24bf01a31225ee687f3e2b3fc1981b67ab",
+        "requested": "75a07f24bf01a31225ee687f3e2b3fc1981b67ab",
+        "tree": "70c117abda9d8b28158bb8e2e1ac52b0c379f070"
+      }
+    },
+    "changed_paths": [
+      "fastapi/utils.py",
+      "tests/test_filter_pydantic_sub_model.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/test_filter_pydantic_sub_model.py": "100644 blob 1b22853393ed1000500fff93a5eab92c66f38e34\ttests/test_filter_pydantic_sub_model.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "df291d4d52a07fbb31baa7f7e92a412c549d0eda4ec2b82f7955f073a966ee9b",
+      "requirements.txt": "b8b1f9c1c7ad13441d7972b6b866d0e1ea367c9cfc3b38aa6e65aeb7eb613e80",
+      "run_test.sh": "1b142738a1e6ce38452c90f558f4374cb0d93e94c7d3076cb0313d77cbd950a1"
+    }
+  },
+  {
+    "id": "fastapi/8",
+    "project": "fastapi",
+    "bug_id": "8",
+    "repository": "fastapi/fastapi",
+    "python": "3.8.3",
+    "info": {
+      "buggy_commit_id": "fdb6d43e103bcf7a7325d796e37c9435c9460e4c",
+      "fixed_commit_id": "dd963511d699b463b416408a0ad705b3dda0d067",
+      "python_version": "3.8.3",
+      "test_file": "tests/test_custom_route_class.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "fdb6d43e103bcf7a7325d796e37c9435c9460e4c",
+        "requested": "fdb6d43e103bcf7a7325d796e37c9435c9460e4c",
+        "tree": "0926a66c7f2b5739e45eac6f0467578ba3648e21"
+      },
+      "fixed": {
+        "commit": "dd963511d699b463b416408a0ad705b3dda0d067",
+        "requested": "dd963511d699b463b416408a0ad705b3dda0d067",
+        "tree": "67cbd8bc2b5af0e71b180895eefc19e1b0966a28"
+      }
+    },
+    "changed_paths": [
+      "fastapi/routing.py",
+      "tests/test_custom_route_class.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/test_custom_route_class.py": "100644 blob 8bbf88ad30f2c0b84560425a53354bb53a7d5eff\ttests/test_custom_route_class.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "4328ce44863e6b64060e1bda788d3b33ac253f9460a701441746a23c50a80b59",
+      "requirements.txt": "56d999acf8b530869e31a89fe73b17c1dc5a1f1292e61f4f3faa5913b0f10fb3",
+      "run_test.sh": "114b32e25687093f34d7e1d3decc665346cc3301750931263fb69acecf02b40c"
+    }
+  },
+  {
+    "id": "httpie/4",
+    "project": "httpie",
+    "bug_id": "4",
+    "repository": "httpie/cli",
+    "python": "3.7.3",
+    "info": {
+      "buggy_commit_id": "8c892edd4fe700a7ca5cc733dcb4817831d253e2",
+      "fixed_commit_id": "040d981f00c3f6830b2d0db3daf3c64c080e96e3",
+      "python_version": "3.7.3",
+      "test_file": "tests/test_regressions.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "8c892edd4fe700a7ca5cc733dcb4817831d253e2",
+        "requested": "8c892edd4fe700a7ca5cc733dcb4817831d253e2",
+        "tree": "f66827a035c7e13e5afd286b60750f5d22c74c01"
+      },
+      "fixed": {
+        "commit": "040d981f00c3f6830b2d0db3daf3c64c080e96e3",
+        "requested": "040d981f00c3f6830b2d0db3daf3c64c080e96e3",
+        "tree": "02deea99af6e09fdbadf6d4c962564d9ab0698f7"
+      }
+    },
+    "changed_paths": [
+      "httpie/models.py",
+      "tests/test_regressions.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/test_regressions.py": "100644 blob 8c21d1d3389eee6852e9419777894ac59140c6f9\ttests/test_regressions.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "964f069318f78b4c54ca71bab7a115fcd0fcac074bf6b3b20e0b10085a3a8e11",
+      "requirements.txt": "f504fd7019795d6e32651a492581cef11a48cec8f879f388738dfdc0f747688b",
+      "run_test.sh": "d603dcdf141de94082e27fe74b2f06f69b594b81f672fabbb9b75ae4403c095c"
+    }
+  },
+  {
+    "id": "httpie/1",
+    "project": "httpie",
+    "bug_id": "1",
+    "repository": "httpie/cli",
+    "python": "3.7.3",
+    "info": {
+      "buggy_commit_id": "001bda19450ad85c91345eea3cfa3991e1d492ba",
+      "fixed_commit_id": "5300b0b490b8db48fac30b5e32164be93dc574b7",
+      "python_version": "3.7.3",
+      "test_file": "tests/test_downloads.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "001bda19450ad85c91345eea3cfa3991e1d492ba",
+        "requested": "001bda19450ad85c91345eea3cfa3991e1d492ba",
+        "tree": "d00f6d3557d6f2b156ea68db6a914bc9c2e5f6ca"
+      },
+      "fixed": {
+        "commit": "5300b0b490b8db48fac30b5e32164be93dc574b7",
+        "requested": "5300b0b490b8db48fac30b5e32164be93dc574b7",
+        "tree": "d52cab3e9379c19b759018e0a7f5371d144f804d"
+      }
+    },
+    "changed_paths": [
+      "CHANGELOG.rst",
+      "httpie/downloads.py",
+      "tests/test_downloads.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/test_downloads.py": "100644 blob e09bdde327e4e109db979e41ae5490918c53a404\ttests/test_downloads.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "c52a1d71118c35aabeebf23b986d0ef4453ac74a924efb763a40f971cae91f1c",
+      "requirements.txt": "b709611f4749c06b107c06a97724177898dbf95904833ea2d00e92ed3e65f704",
+      "run_test.sh": "c13990b24a104878f1d93144f2e529a8a92fdbcdf9743bd8a8a42fcdfae32456"
+    }
+  },
+  {
+    "id": "httpie/2",
+    "project": "httpie",
+    "bug_id": "2",
+    "repository": "httpie/cli",
+    "python": "3.7.3",
+    "info": {
+      "buggy_commit_id": "356e0436510fee70b4071fac58be81c0a0a7db59",
+      "fixed_commit_id": "e18b609ef7d867d6efa0efe42c832be5e0d09338",
+      "python_version": "3.7.3",
+      "test_file": "tests/test_redirects.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "356e0436510fee70b4071fac58be81c0a0a7db59",
+        "requested": "356e0436510fee70b4071fac58be81c0a0a7db59",
+        "tree": "e62bfcc1264c1e323da3b9785fed8bf4fc211118"
+      },
+      "fixed": {
+        "commit": "e18b609ef7d867d6efa0efe42c832be5e0d09338",
+        "requested": "e18b609ef7d867d6efa0efe42c832be5e0d09338",
+        "tree": "117ef90ef8cbe22238482e24401c30216f00b316"
+      }
+    },
+    "changed_paths": [
+      "README.rst",
+      "httpie/client.py",
+      "httpie/core.py",
+      "tests/test_redirects.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/test_redirects.py": "100644 blob 94b1fc07c4d7cfd10e079b37b0d2c854ce978d2a\ttests/test_redirects.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "fc42ab996fa3514b2ddaee2c6a9d64ab49d21f8df220a1cb2f06ebeaa321c24b",
+      "requirements.txt": "77de192562ac39d2d6a0ad4cbb1000e08c2da9d4ea6b26bd66f5adbd2805740c",
+      "run_test.sh": "7ea126c7282555dbf2894dcd12447d93c28886ff2d5962c6c88facca029e0ef7"
+    }
+  },
+  {
+    "id": "keras/40",
+    "project": "keras",
+    "bug_id": "40",
+    "repository": "keras-team/keras",
+    "python": "3.7.3",
+    "info": {
+      "buggy_commit_id": "871007dbb0e6211459b9d16244cc3c9683459df7",
+      "fixed_commit_id": "4cad455ef4da600c96ddc69800bab39d0e52b677",
+      "python_version": "3.7.3",
+      "test_file": "tests/keras/layers/recurrent_test.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "871007dbb0e6211459b9d16244cc3c9683459df7",
+        "requested": "871007dbb0e6211459b9d16244cc3c9683459df7",
+        "tree": "da9896a74ebd1b1ee78d265f692aa30ef19a8df4"
+      },
+      "fixed": {
+        "commit": "4cad455ef4da600c96ddc69800bab39d0e52b677",
+        "requested": "4cad455ef4da600c96ddc69800bab39d0e52b677",
+        "tree": "b2990319aa7a7d9f0cb1b0fd1779a8ea59fd766d"
+      }
+    },
+    "changed_paths": [
+      "keras/layers/recurrent.py",
+      "tests/keras/layers/recurrent_test.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/keras/layers/recurrent_test.py": "100644 blob dd784c2344b867fe36b987965a887210ec3131d7\ttests/keras/layers/recurrent_test.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "9b3f529f14d5804b1fafdbd5ed175c094289cc7260e95738e704ab54816fd966",
+      "requirements.txt": "1a1fa8223f5b3b2f8a698719df9aead9af0594b7c9a6b4cf098d1cb0a11d66e5",
+      "run_test.sh": "77a405118a5a8c721ecb700fc0e3730b57d26c0489543d5767049b372ff3e2b2"
+    }
+  },
+  {
+    "id": "keras/42",
+    "project": "keras",
+    "bug_id": "42",
+    "repository": "keras-team/keras",
+    "python": "3.7.3",
+    "info": {
+      "buggy_commit_id": "67a432c273cbd65866b1d2cb1e2c62714b633b6e",
+      "fixed_commit_id": "2f3edf96078d78450b985bdf3bfffe7e0c627169",
+      "python_version": "3.7.3",
+      "test_file": "tests/keras/engine/test_training.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "67a432c273cbd65866b1d2cb1e2c62714b633b6e",
+        "requested": "67a432c273cbd65866b1d2cb1e2c62714b633b6e",
+        "tree": "666c321457a0f648856771dc893b83679ff7f203"
+      },
+      "fixed": {
+        "commit": "2f3edf96078d78450b985bdf3bfffe7e0c627169",
+        "requested": "2f3edf96078d78450b985bdf3bfffe7e0c627169",
+        "tree": "f3c75df8cfa5311ab02b8c9b86fd81d6b3ee5f10"
+      }
+    },
+    "changed_paths": [
+      "keras/engine/training.py",
+      "keras/models.py",
+      "tests/keras/engine/test_training.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/keras/engine/test_training.py": "100644 blob 6cda6c4c5f7e0a5111db9baf396ef445f9fe2551\ttests/keras/engine/test_training.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "c85a127f1de8fd0cb3e68b4d66e32bf0d5d627813fff4035caeac3d41bf37d80",
+      "requirements.txt": "1a1fa8223f5b3b2f8a698719df9aead9af0594b7c9a6b4cf098d1cb0a11d66e5",
+      "run_test.sh": "e5f502e2be19fc6426c7b69205cb55bf021ac4345ee5a800c0b40c13b28537eb"
+    }
+  },
+  {
+    "id": "keras/41",
+    "project": "keras",
+    "bug_id": "41",
+    "repository": "keras-team/keras",
+    "python": "3.7.3",
+    "info": {
+      "buggy_commit_id": "a27b4a51f4880ad3a7669531b667c1ef44b173ef",
+      "fixed_commit_id": "4a58b178073f0ba3b166220f7ebd7d56149bfb20",
+      "python_version": "3.7.3",
+      "test_file": "tests/keras/utils/data_utils_test.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "a27b4a51f4880ad3a7669531b667c1ef44b173ef",
+        "requested": "a27b4a51f4880ad3a7669531b667c1ef44b173ef",
+        "tree": "799abdbbc7974ed208006d2abf374b5a8f65e464"
+      },
+      "fixed": {
+        "commit": "4a58b178073f0ba3b166220f7ebd7d56149bfb20",
+        "requested": "4a58b178073f0ba3b166220f7ebd7d56149bfb20",
+        "tree": "4b4fa971bc790b1426bcb4429cd374edddc42254"
+      }
+    },
+    "changed_paths": [
+      "keras/utils/data_utils.py",
+      "tests/keras/utils/data_utils_test.py",
+      "tests/test_multiprocessing.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/keras/utils/data_utils_test.py": "100644 blob f83ea6ec7c05dc118fe8b81caab307b3577db4d0\ttests/keras/utils/data_utils_test.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "c04b6d4b1f0dadf9eabe961c52e1c605de54b8e31b8e7c75f50568534767b3cf",
+      "requirements.txt": "1a1fa8223f5b3b2f8a698719df9aead9af0594b7c9a6b4cf098d1cb0a11d66e5",
+      "run_test.sh": "243eb0a70451a6b6f5998dea93ce0a5e9817b96f72255b9f55d9e601f9cc1c26"
+    }
+  },
+  {
+    "id": "luigi/1",
+    "project": "luigi",
+    "bug_id": "1",
+    "repository": "spotify/luigi",
+    "python": "3.8.3",
+    "info": {
+      "buggy_commit_id": "1164eb6b85b8a70f596dbb99452bec513e72c12e",
+      "fixed_commit_id": "aec5dc2ed8db53fc282a0bd24aabe59031b6d1ba",
+      "python_version": "3.8.3",
+      "test_file": "test/server_test.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "1164eb6b85b8a70f596dbb99452bec513e72c12e",
+        "requested": "1164eb6b85b8a70f596dbb99452bec513e72c12e",
+        "tree": "9de8d641de2d9dfeb79f0dd0bfc15c6cb131ea6b"
+      },
+      "fixed": {
+        "commit": "aec5dc2ed8db53fc282a0bd24aabe59031b6d1ba",
+        "requested": "aec5dc2ed8db53fc282a0bd24aabe59031b6d1ba",
+        "tree": "5a8d4da43cbe658d0f17a34d7b1d58b824b3c888"
+      }
+    },
+    "changed_paths": [
+      "luigi/server.py",
+      "test/server_test.py"
+    ],
+    "fixed_test_tree_entries": {
+      "test/server_test.py": "100644 blob 633210206415498e173bee755800e9a65a33c9b4\ttest/server_test.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "964d72a0574c24b7ccc6c205c22b945df0ea2c079cc9132300ae2731a9b31715",
+      "requirements.txt": "d852e880114436b63f74c1ecbfff2360b7eda6a49cd06518a2bad31005df5b8c",
+      "run_test.sh": "99ba7b97181c7159e5da4650b579ccd3fb92908fceb63f9924a583353ceccebd"
+    }
+  },
+  {
+    "id": "luigi/23",
+    "project": "luigi",
+    "bug_id": "23",
+    "repository": "spotify/luigi",
+    "python": "3.8.3",
+    "info": {
+      "buggy_commit_id": "c707253572deb795a900c3e07d21eee591a55fca",
+      "fixed_commit_id": "dc41727f4de88f86f4e77aa45be51eff4ee6b3be",
+      "python_version": "3.8.3",
+      "test_file": "test/worker_external_task_test.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "c707253572deb795a900c3e07d21eee591a55fca",
+        "requested": "c707253572deb795a900c3e07d21eee591a55fca",
+        "tree": "105f2d6bb3b96a7c10caceeebad21e09d0bdcf98"
+      },
+      "fixed": {
+        "commit": "dc41727f4de88f86f4e77aa45be51eff4ee6b3be",
+        "requested": "dc41727f4de88f86f4e77aa45be51eff4ee6b3be",
+        "tree": "e97b5617763929858f8a84c0c93608ead5fe9f07"
+      }
+    },
+    "changed_paths": [
+      "luigi/interface.py",
+      "luigi/scheduler.py",
+      "test/worker_external_task_test.py"
+    ],
+    "fixed_test_tree_entries": {
+      "test/worker_external_task_test.py": "100644 blob ba2ec35ab1a67737823e6348315850f51b36bb1c\ttest/worker_external_task_test.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "bb94ac6f3f917056db708692343141a66a7ac7f4af66c4ac596369e1f8cfb8bb",
+      "requirements.txt": "0d47f95513b7bc34fa5899265bda2a19e1599d92a83a5e4391a2a1d3b8c9bff8",
+      "run_test.sh": "75ad927e7869d606b377befe39db65692d24a0bf7b2bb24708bd06474bb8a0c9"
+    }
+  },
+  {
+    "id": "luigi/10",
+    "project": "luigi",
+    "bug_id": "10",
+    "repository": "spotify/luigi",
+    "python": "3.8.3",
+    "info": {
+      "buggy_commit_id": "f538d1b3d473d542a19d508e5f7e0809b1dfe5ef",
+      "fixed_commit_id": "3c55acd2cd5cf9c6c760bec5bb3159e0bc48a614",
+      "python_version": "3.8.3",
+      "test_file": "test/scheduler_test.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "f538d1b3d473d542a19d508e5f7e0809b1dfe5ef",
+        "requested": "f538d1b3d473d542a19d508e5f7e0809b1dfe5ef",
+        "tree": "2eaae5462a9bf62cbfdca80addef8761e4d34616"
+      },
+      "fixed": {
+        "commit": "3c55acd2cd5cf9c6c760bec5bb3159e0bc48a614",
+        "requested": "3c55acd2cd5cf9c6c760bec5bb3159e0bc48a614",
+        "tree": "5e556df58aaabca35fa1226d36db68a3cebea092"
+      }
+    },
+    "changed_paths": [
+      "luigi/scheduler.py",
+      "test/scheduler_test.py"
+    ],
+    "fixed_test_tree_entries": {
+      "test/scheduler_test.py": "100644 blob 13036d1c8629439560f4034ac873a392cca8a9ef\ttest/scheduler_test.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "eebbb739e350d33cb70a26e4bb841b44eda04d81cdc877a67e0781fb7635b519",
+      "requirements.txt": "6c2feae2b878e3ca91f78cba6b79f9260d83e4b7a5a29092be0669349b8b1319",
+      "run_test.sh": "90f597b610166dd5b3a5d3509406903bba59d53edfdf1e8e1a9c9dc6cc8f100d"
+    }
+  },
+  {
+    "id": "matplotlib/10",
+    "project": "matplotlib",
+    "bug_id": "10",
+    "repository": "matplotlib/matplotlib",
+    "python": "3.8.1",
+    "info": {
+      "buggy_commit_id": "b31d64ce3910e8d297d8300690e459587f77181f",
+      "fixed_commit_id": "1986da3968ee76c6bce8f4c04aed80e23bd4ecfa",
+      "python_version": "3.8.1",
+      "test_file": "lib/matplotlib/tests/test_axes.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "b31d64ce3910e8d297d8300690e459587f77181f",
+        "requested": "b31d64ce3910e8d297d8300690e459587f77181f",
+        "tree": "d2aa2a1bd4db467e2574286289aec280065cd63f"
+      },
+      "fixed": {
+        "commit": "1986da3968ee76c6bce8f4c04aed80e23bd4ecfa",
+        "requested": "1986da3968ee76c6bce8f4c04aed80e23bd4ecfa",
+        "tree": "0b9dc9e780b3ef5ef27bface00dbb85245fa5cdf"
+      }
+    },
+    "changed_paths": [
+      "doc/api/next_api_changes/behaviour.rst",
+      "lib/matplotlib/axis.py",
+      "lib/matplotlib/tests/test_axes.py"
+    ],
+    "fixed_test_tree_entries": {
+      "lib/matplotlib/tests/test_axes.py": "100644 blob 50d1c3eade5f2b5f76ef4665414c609b0ee93dc6\tlib/matplotlib/tests/test_axes.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "7fef80cb8fe928a19bb26bfcf5bb5d882b1de6ceaa210bf38fd8bd0e8e14685e",
+      "requirements.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_test.sh": "5fdd864c04e3da853647130df3c02382f59631cd6117f94069b0b13538082402"
+    }
+  },
+  {
+    "id": "matplotlib/19",
+    "project": "matplotlib",
+    "bug_id": "19",
+    "repository": "matplotlib/matplotlib",
+    "python": "3.8.1",
+    "info": {
+      "buggy_commit_id": "47cfa35fc01af26498f493affcd8cb42b8fb2fc8",
+      "fixed_commit_id": "670d5614e884be8013cf5dbb2160b4d33314d771",
+      "python_version": "3.8.1",
+      "test_file": "lib/matplotlib/tests/test_axes.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "47cfa35fc01af26498f493affcd8cb42b8fb2fc8",
+        "requested": "47cfa35fc01af26498f493affcd8cb42b8fb2fc8",
+        "tree": "88f594d2661adfb6c7af5f4f425702088a8e7bcf"
+      },
+      "fixed": {
+        "commit": "670d5614e884be8013cf5dbb2160b4d33314d771",
+        "requested": "670d5614e884be8013cf5dbb2160b4d33314d771",
+        "tree": "768149c41d8766f9d383d604e312e3a6bb3df63f"
+      }
+    },
+    "changed_paths": [
+      "lib/matplotlib/projections/polar.py",
+      "lib/matplotlib/tests/test_axes.py"
+    ],
+    "fixed_test_tree_entries": {
+      "lib/matplotlib/tests/test_axes.py": "100644 blob cddddbc0909a9d9ab5c209bea4482a5c6bdfa027\tlib/matplotlib/tests/test_axes.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "9e277e250ef2a9b7b970c25f83a8744b3a47bcb6420efd379062b0894fbd9b98",
+      "requirements.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_test.sh": "5ebb605e35a414a40fb2b7cfd3b2983f4e9b0ef57e67a7c033dda0f7c6a8957a"
+    }
+  },
+  {
+    "id": "matplotlib/14",
+    "project": "matplotlib",
+    "bug_id": "14",
+    "repository": "matplotlib/matplotlib",
+    "python": "3.8.1",
+    "info": {
+      "buggy_commit_id": "dbc35a9d625e162445f864b9f463c9961888e901",
+      "fixed_commit_id": "c986a12b6d0d0d44f5a87f7cd4408f38040e2537",
+      "python_version": "3.8.1",
+      "test_file": "lib/matplotlib/tests/test_text.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "dbc35a9d625e162445f864b9f463c9961888e901",
+        "requested": "dbc35a9d625e162445f864b9f463c9961888e901",
+        "tree": "87ebdff64af48df4801815b09e7f1bbb4fa7dcc6"
+      },
+      "fixed": {
+        "commit": "c986a12b6d0d0d44f5a87f7cd4408f38040e2537",
+        "requested": "c986a12b6d0d0d44f5a87f7cd4408f38040e2537",
+        "tree": "8e705f10e3e9e669d493f1691f8a9e9072bd1eae"
+      }
+    },
+    "changed_paths": [
+      "lib/matplotlib/tests/test_text.py",
+      "lib/matplotlib/text.py"
+    ],
+    "fixed_test_tree_entries": {
+      "lib/matplotlib/tests/test_text.py": "100644 blob a8ed808d4f31ec8322ab76fb0dc76b9542a19c20\tlib/matplotlib/tests/test_text.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "796a5701302f086b95c130cabd2f1a2d6abff799a98ece045ed8485cb11d23ce",
+      "requirements.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_test.sh": "eebc08a9ff9cd7f622b9921f04e20bb7ab340fb0c827a4d097fb1b92d51dc0af"
+    }
+  },
+  {
+    "id": "pandas/42",
+    "project": "pandas",
+    "bug_id": "42",
+    "repository": "pandas-dev/pandas",
+    "python": "3.8.3",
+    "info": {
+      "buggy_commit_id": "b3a0fe4",
+      "fixed_commit_id": "05780a760400e42ce1b00200dd8204ae4f94044a",
+      "python_version": "3.8.3",
+      "test_file": "pandas/tests/util/test_assert_frame_equal.py;pandas/tests/util/test_assert_series_equal.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "b3a0fe401499230f968a3939bfbfb0ed3ac77aea",
+        "requested": "b3a0fe4",
+        "tree": "ddc091ee451c8fdcecc9b6af96153533f6cad809"
+      },
+      "fixed": {
+        "commit": "05780a760400e42ce1b00200dd8204ae4f94044a",
+        "requested": "05780a760400e42ce1b00200dd8204ae4f94044a",
+        "tree": "208610332746fbab13608330125cf42f42220a77"
+      }
+    },
+    "changed_paths": [
+      "doc/source/whatsnew/v1.1.0.rst",
+      "pandas/_testing.py",
+      "pandas/tests/util/test_assert_frame_equal.py",
+      "pandas/tests/util/test_assert_series_equal.py"
+    ],
+    "fixed_test_tree_entries": {
+      "pandas/tests/util/test_assert_frame_equal.py": "100644 blob 4bcf7087c239dd44add25fa6b931e97aeddc5ef9\tpandas/tests/util/test_assert_frame_equal.py",
+      "pandas/tests/util/test_assert_series_equal.py": "100644 blob 49f5489a2e2f17174c41b1af348eae6f8234fa2a\tpandas/tests/util/test_assert_series_equal.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "fa5b05cdc205831c1b8c6e790244a94d0d59ae7433cc6761d0909fc6548032e1",
+      "requirements.txt": "b463ccf862cbb0a81c52aa2d74ab1ffc3aa47028e69258a3bc0557d4f44d8c46",
+      "run_test.sh": "bfddb1c7bc7f683d29602867bd874e9dee55507a8d104140be9c2dadc2568ab4",
+      "setup.sh": "fff3ab9f74619b05cbe5eea2a563d8185d513b5305565b880e002d238bfdbe93"
+    }
+  },
+  {
+    "id": "pandas/96",
+    "project": "pandas",
+    "bug_id": "96",
+    "repository": "pandas-dev/pandas",
+    "python": "3.8.3",
+    "info": {
+      "buggy_commit_id": "5e488a0",
+      "fixed_commit_id": "6d67cf9f02dd22cc870fd407f569197512700203",
+      "python_version": "3.8.3",
+      "test_file": "pandas/tests/indexes/datetimes/test_date_range.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "5e488a01c885873cdb03598578f30e5788180774",
+        "requested": "5e488a0",
+        "tree": "27d757a9d664017d77e7689f9bd48992f1df5a76"
+      },
+      "fixed": {
+        "commit": "6d67cf9f02dd22cc870fd407f569197512700203",
+        "requested": "6d67cf9f02dd22cc870fd407f569197512700203",
+        "tree": "1f124c41428707c04db3e51359d1778c82972c89"
+      }
+    },
+    "changed_paths": [
+      "doc/source/whatsnew/v1.0.0.rst",
+      "pandas/tests/indexes/datetimes/test_date_range.py",
+      "pandas/tseries/offsets.py"
+    ],
+    "fixed_test_tree_entries": {
+      "pandas/tests/indexes/datetimes/test_date_range.py": "100644 blob 4d0beecbbf5d3ede225bb17a31fa54a65e7c3934\tpandas/tests/indexes/datetimes/test_date_range.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "13e7d3e3f65e59e35cc7da31e92ec673da7dea553d219fbddc2ed07c66e82266",
+      "requirements.txt": "2f26c5c86aadd198c6e22f06a9d4151f8bc66928ea41fe87d3838b0b68d648f3",
+      "run_test.sh": "3c3ac09f2042b1f28151e217d7cef9951dbc35871a085c9832ad24620f886ab9",
+      "setup.sh": "fff3ab9f74619b05cbe5eea2a563d8185d513b5305565b880e002d238bfdbe93"
+    }
+  },
+  {
+    "id": "pandas/45",
+    "project": "pandas",
+    "bug_id": "45",
+    "repository": "pandas-dev/pandas",
+    "python": "3.8.3",
+    "info": {
+      "buggy_commit_id": "74c5306",
+      "fixed_commit_id": "74f6579941fbe71cf7c033f53977047ac872e469",
+      "python_version": "3.8.3",
+      "test_file": "pandas/tests/frame/test_constructors.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "74c530642c11308df6162b4040ab04ac4e07db9f",
+        "requested": "74c5306",
+        "tree": "be55992abfe1898379b3c3b916d98d21171ac2cb"
+      },
+      "fixed": {
+        "commit": "74f6579941fbe71cf7c033f53977047ac872e469",
+        "requested": "74f6579941fbe71cf7c033f53977047ac872e469",
+        "tree": "cff81ff3779ab8e40d843bd2a3ba0cb3cf026efa"
+      }
+    },
+    "changed_paths": [
+      "doc/source/whatsnew/v1.1.0.rst",
+      "pandas/core/construction.py",
+      "pandas/tests/frame/test_constructors.py"
+    ],
+    "fixed_test_tree_entries": {
+      "pandas/tests/frame/test_constructors.py": "100644 blob 924952ad334c427867b37e09d77eca85ee230416\tpandas/tests/frame/test_constructors.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "efb3e4db0720c0bd34b68bba39b2521d764a9f38b41ccc44a045d8beb74f33b4",
+      "requirements.txt": "b9fc8a3d1590bfbd267188e4763ad05378c38edbaba786a286235ccdfc93b517",
+      "run_test.sh": "432655011253cde6deff87a0005e9402ff7948d608d457eb83cebc677a9a9fbd",
+      "setup.sh": "fff3ab9f74619b05cbe5eea2a563d8185d513b5305565b880e002d238bfdbe93"
+    }
+  },
+  {
+    "id": "PySnooper/1",
+    "project": "PySnooper",
+    "bug_id": "1",
+    "repository": "cool-rr/pysnooper",
+    "python": "3.8.1",
+    "info": {
+      "buggy_commit_id": "e21a31162f4c54be693d8ca8260e42393b39abd3",
+      "fixed_commit_id": "56f22f8ffe1c6b2be4d2cf3ad1987fdb66113da2",
+      "python_version": "3.8.1",
+      "test_file": "tests/test_chinese.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "e21a31162f4c54be693d8ca8260e42393b39abd3",
+        "requested": "e21a31162f4c54be693d8ca8260e42393b39abd3",
+        "tree": "999fdc6713e170e36ba077eda47294c66d2167b1"
+      },
+      "fixed": {
+        "commit": "56f22f8ffe1c6b2be4d2cf3ad1987fdb66113da2",
+        "requested": "56f22f8ffe1c6b2be4d2cf3ad1987fdb66113da2",
+        "tree": "db9b4f4606a07b93dbb519b280aa5b82422802f0"
+      }
+    },
+    "changed_paths": [
+      "pysnooper/pycompat.py",
+      "pysnooper/tracer.py",
+      "tests/test_chinese.py",
+      "tests/utils.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/test_chinese.py": "100644 blob 269c8df65c2c6045c5e5e460bd4d05b05f32c32d\ttests/test_chinese.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "f526381ea5dc370109926d95dd757d2278b91fdecc5d6ff266ee2cdf2775bd22",
+      "requirements.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_test.sh": "6d24d2d88478e17cefec81f33a1ef5c44cea64321ff46762384c68e219064d0b",
+      "setup.sh": "653b7a51d65d7409e319e29d51d5ee2af65d621ad9ef62148e7eacf99e289879"
+    }
+  },
+  {
+    "id": "PySnooper/3",
+    "project": "PySnooper",
+    "bug_id": "3",
+    "repository": "cool-rr/pysnooper",
+    "python": "3.8.1",
+    "info": {
+      "buggy_commit_id": "6e3d797be3fa0a746fb5b1b7c7fea78eb926c208",
+      "fixed_commit_id": "15555ed760000b049aff8fecc79d29339c1224c3",
+      "python_version": "3.8.1",
+      "test_file": "tests/test_pysnooper.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "6e3d797be3fa0a746fb5b1b7c7fea78eb926c208",
+        "requested": "6e3d797be3fa0a746fb5b1b7c7fea78eb926c208",
+        "tree": "1afca46be552af2f9ace002d4b2ad13ca45bbfd3"
+      },
+      "fixed": {
+        "commit": "15555ed760000b049aff8fecc79d29339c1224c3",
+        "requested": "15555ed760000b049aff8fecc79d29339c1224c3",
+        "tree": "b6bd4890f2f0ca2ae1bf933030cb071be6e29820"
+      }
+    },
+    "changed_paths": [
+      "pysnooper/pysnooper.py",
+      "tests/test_pysnooper.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/test_pysnooper.py": "100644 blob 27af77d150e8f8430d37df775f6256e1ac13da08\ttests/test_pysnooper.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "3952cf9f680cffc8d4da456d064934696b9faea074b9d5305733b24b551b484d",
+      "requirements.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_test.sh": "1ae367298efe7af9c8225d1cd43a628471e2edb41f70bff4a71f7e36fb384ed8",
+      "setup.sh": "5227880686d65fb5b90d3817ecb2cdb503f0dc5e8645bf3af833283dd8d690cf"
+    }
+  },
+  {
+    "id": "PySnooper/2",
+    "project": "PySnooper",
+    "bug_id": "2",
+    "repository": "cool-rr/pysnooper",
+    "python": "3.8.1",
+    "info": {
+      "buggy_commit_id": "e21a31162f4c54be693d8ca8260e42393b39abd3",
+      "fixed_commit_id": "814abc34a098c1b98cb327105ac396f985d2413e",
+      "python_version": "3.8.1",
+      "test_file": "tests/test_pysnooper.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "e21a31162f4c54be693d8ca8260e42393b39abd3",
+        "requested": "e21a31162f4c54be693d8ca8260e42393b39abd3",
+        "tree": "999fdc6713e170e36ba077eda47294c66d2167b1"
+      },
+      "fixed": {
+        "commit": "814abc34a098c1b98cb327105ac396f985d2413e",
+        "requested": "814abc34a098c1b98cb327105ac396f985d2413e",
+        "tree": "d49244059559a6ae47051502fc88cf7fdb83beec"
+      }
+    },
+    "changed_paths": [
+      "AUTHORS",
+      "MANIFEST.in",
+      "README.md",
+      "pysnooper/__init__.py",
+      "pysnooper/pycompat.py",
+      "pysnooper/tracer.py",
+      "pysnooper/utils.py",
+      "pysnooper/variables.py",
+      "setup.py",
+      "tests/mini_toolbox/__init__.py",
+      "tests/mini_toolbox/contextlib.py",
+      "tests/mini_toolbox/pathlib.py",
+      "tests/test_chinese.py",
+      "tests/test_pysnooper.py",
+      "tests/test_utils/__init__.py",
+      "tests/test_utils/test_ensure_tuple.py",
+      "tests/utils.py",
+      "tox.ini"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/test_pysnooper.py": "100644 blob 930dd5d352a406b2acc90327e4e1124a349d1a22\ttests/test_pysnooper.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "0853b73f2900c3cb2703e8b0c4417aac3b998184994a032a66e584210cea9912",
+      "requirements.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_test.sh": "44460547246a8683d22a2b15723c80ab2e23d07022493bd80c16e4c63b4f5fe4",
+      "setup.sh": "4443a9f420aaafdef6e82e090a1a6017f9ee56a86dba0b6924248a0bfac91908"
+    }
+  },
+  {
+    "id": "sanic/4",
+    "project": "sanic",
+    "bug_id": "4",
+    "repository": "sanic-org/sanic",
+    "python": "3.8.3",
+    "info": {
+      "buggy_commit_id": "e506c89304948bba593e8603ecace1c495b06fd5",
+      "fixed_commit_id": "e81a8ce07329e95d3d0899b1d774f21759c28e0e",
+      "python_version": "3.8.3",
+      "test_file": "tests/test_requests.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "e506c89304948bba593e8603ecace1c495b06fd5",
+        "requested": "e506c89304948bba593e8603ecace1c495b06fd5",
+        "tree": "bb08de9fbf488fc12a3d75fbe8c0cab074395eb8"
+      },
+      "fixed": {
+        "commit": "e81a8ce07329e95d3d0899b1d774f21759c28e0e",
+        "requested": "e81a8ce07329e95d3d0899b1d774f21759c28e0e",
+        "tree": "bde3ddac1046cb2c10bdc885c39ef5acf2646400"
+      }
+    },
+    "changed_paths": [
+      "changelogs/1704.doc.rst",
+      "changelogs/1707.bugfix.rst",
+      "docs/sanic/request_data.md",
+      "sanic/request.py",
+      "tests/test_requests.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/test_requests.py": "100644 blob 2f83513c1891c17149235376ed7ae8eef05ea701\ttests/test_requests.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "83c8a5e87e02bd1515a16e8b5c20b95fe52a1e1dc575a2f18462ee4f460219e5",
+      "requirements.txt": "2b9cdc736f4b71f18d39e352b451b8abb708c59eb7d2982490455032466d975c",
+      "run_test.sh": "c22fc917206caac8a19620121019b8914fd9f26d458387ebd2e9c74174b094b5",
+      "setup.sh": "28c76c4d388d78fd7e3bda08d447f92ab8aa1cd85652afabcdd99afafa1c7a6c"
+    }
+  },
+  {
+    "id": "sanic/1",
+    "project": "sanic",
+    "bug_id": "1",
+    "repository": "sanic-org/sanic",
+    "python": "3.8.3",
+    "info": {
+      "buggy_commit_id": "e7001b00747b659f7042b0534802b936ee8a53e0",
+      "fixed_commit_id": "44973125c15304b4262c51c78b5a86bd1daafa86",
+      "python_version": "3.8.3",
+      "test_file": "tests/test_blueprints.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "e7001b00747b659f7042b0534802b936ee8a53e0",
+        "requested": "e7001b00747b659f7042b0534802b936ee8a53e0",
+        "tree": "cc8b50f6874ceb9bc9ea5b1ba98be10e69b8c6f2"
+      },
+      "fixed": {
+        "commit": "44973125c15304b4262c51c78b5a86bd1daafa86",
+        "requested": "44973125c15304b4262c51c78b5a86bd1daafa86",
+        "tree": "f0c2822993293ccfc76823956588cb0c2cc1b5b0"
+      }
+    },
+    "changed_paths": [
+      "examples/blueprint_middlware_execution_order.py",
+      "sanic/app.py",
+      "tests/test_blueprints.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/test_blueprints.py": "100644 blob 69a2118ab42bdf4bb8bb4b4128b768007190d96d\ttests/test_blueprints.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "6182c6eb995117aae62daa35fcbdc9a7d8bfbe1f968224ef2ca0c697fff50167",
+      "requirements.txt": "310db62d364d997475ef61fdc2bbfa2943f60c528676b20f622cb22bd4b61250",
+      "run_test.sh": "52aea225714646f8ddf3f59ebb82a536c0927d2d553b32fca2c1450638fd38a4",
+      "setup.sh": "28c76c4d388d78fd7e3bda08d447f92ab8aa1cd85652afabcdd99afafa1c7a6c"
+    }
+  },
+  {
+    "id": "sanic/2",
+    "project": "sanic",
+    "bug_id": "2",
+    "repository": "sanic-org/sanic",
+    "python": "3.8.3",
+    "info": {
+      "buggy_commit_id": "ba9b432993019b0af0c4827a5ed42aaa091bd17d",
+      "fixed_commit_id": "801595e24acdf8050b8d3ffa512d424147848d32",
+      "python_version": "3.8.3",
+      "test_file": "tests/test_app.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "ba9b432993019b0af0c4827a5ed42aaa091bd17d",
+        "requested": "ba9b432993019b0af0c4827a5ed42aaa091bd17d",
+        "tree": "cc2d03fdbb77b3b57ab2051cc1fc86f954b9b26a"
+      },
+      "fixed": {
+        "commit": "801595e24acdf8050b8d3ffa512d424147848d32",
+        "requested": "801595e24acdf8050b8d3ffa512d424147848d32",
+        "tree": "752bb540c19a71d11542d7a6a0d80606faea8026"
+      }
+    },
+    "changed_paths": [
+      "sanic/server.py",
+      "tests/test_app.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/test_app.py": "100644 blob 6f79ef22d09053cbeee6bb15d46eaeafef17a0a0\ttests/test_app.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "809cccd68bf09525fe97b074d459325d8926addfc5db8dd3d9f4c5f07df1b610",
+      "requirements.txt": "5a756a79d7c571e2d5b6604773b366f8a3b3f0ebeabb179f31a01440464a8c61",
+      "run_test.sh": "5b05bd487cc5108f919a886a952e1374f5bd0a32dc5052d9c2aaf0fe1e0b8bb0",
+      "setup.sh": "28c76c4d388d78fd7e3bda08d447f92ab8aa1cd85652afabcdd99afafa1c7a6c"
+    }
+  },
+  {
+    "id": "scrapy/10",
+    "project": "scrapy",
+    "bug_id": "10",
+    "repository": "scrapy/scrapy",
+    "python": "3.8.3",
+    "info": {
+      "buggy_commit_id": "6cc83c041eac36e7688dbd9c4c55487a43b622e0",
+      "fixed_commit_id": "db408528928b2d15043593032913fe40d6eb6783",
+      "python_version": "3.8.3",
+      "test_file": "tests/test_downloadermiddleware_redirect.py"
+    },
+    "family": "unittest",
+    "states": {
+      "buggy": {
+        "commit": "6cc83c041eac36e7688dbd9c4c55487a43b622e0",
+        "requested": "6cc83c041eac36e7688dbd9c4c55487a43b622e0",
+        "tree": "762e954c4ec978e50a64a21ca56683f6766c54dd"
+      },
+      "fixed": {
+        "commit": "db408528928b2d15043593032913fe40d6eb6783",
+        "requested": "db408528928b2d15043593032913fe40d6eb6783",
+        "tree": "7e011b0c17533c45ed9eb6abc06bddcb7d921fbd"
+      }
+    },
+    "changed_paths": [
+      "scrapy/downloadermiddlewares/redirect.py",
+      "tests/test_downloadermiddleware_redirect.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/test_downloadermiddleware_redirect.py": "100644 blob e8c92affae33c686f54e244ea15e486a78a8ca91\ttests/test_downloadermiddleware_redirect.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "6d97ca086b4c4cf67d9636a4409e446b35bb12dc3703747fa5289b959c397cc5",
+      "requirements.txt": "d8aaad7afd6460a1b932e6292a786d14dbc719abb585c765ac05e21c97517e82",
+      "run_test.sh": "24fe24be06f46c13ec437829f3d1b0c8a73d620095488fc7c25ee7b6a8ccf197",
+      "setup.sh": "6d404308eb7a62b7c204db62dcfa7ca5b5647cf0c1fe99b2376cd150af6da710"
+    }
+  },
+  {
+    "id": "scrapy/3",
+    "project": "scrapy",
+    "bug_id": "3",
+    "repository": "scrapy/scrapy",
+    "python": "3.8.3",
+    "info": {
+      "buggy_commit_id": "be2e910dd06ba4904e7b10eb5a7e3251e8dab099",
+      "fixed_commit_id": "66cbceeb0a9104fc0fa238898e38d0d9ce9cbcf6",
+      "python_version": "3.8.3",
+      "test_file": "tests/test_downloadermiddleware_redirect.py"
+    },
+    "family": "unittest",
+    "states": {
+      "buggy": {
+        "commit": "be2e910dd06ba4904e7b10eb5a7e3251e8dab099",
+        "requested": "be2e910dd06ba4904e7b10eb5a7e3251e8dab099",
+        "tree": "474923e4a21f426005ef20185816b268d07c4567"
+      },
+      "fixed": {
+        "commit": "66cbceeb0a9104fc0fa238898e38d0d9ce9cbcf6",
+        "requested": "66cbceeb0a9104fc0fa238898e38d0d9ce9cbcf6",
+        "tree": "69bd2754f977f36392d1dacf5f25c38d01557b95"
+      }
+    },
+    "changed_paths": [
+      "scrapy/downloadermiddlewares/redirect.py",
+      "tests/test_downloadermiddleware_redirect.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/test_downloadermiddleware_redirect.py": "100644 blob e7faf14a7f09c12a703f7326aa0818ddd41221ce\ttests/test_downloadermiddleware_redirect.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "6fd714c4bcf063dee6a9c4a03f37ffa30907ca03abc4e6c30f5b9aeefe7fec2d",
+      "requirements.txt": "d0c59c2ffe0ade81c4fb3d5d64a132d346e206b1891de0e57895aa146b0de6e0",
+      "run_test.sh": "db2fed84b030e903703e29f2d18d4cb3e9c994ab654194a417f68297574b3df7",
+      "setup.sh": "6d404308eb7a62b7c204db62dcfa7ca5b5647cf0c1fe99b2376cd150af6da710"
+    }
+  },
+  {
+    "id": "scrapy/4",
+    "project": "scrapy",
+    "bug_id": "4",
+    "repository": "scrapy/scrapy",
+    "python": "3.8.3",
+    "info": {
+      "buggy_commit_id": "c8f3d07e86dd41074971b5423fb932c2eda6db1e",
+      "fixed_commit_id": "16dad81715d3970149c0cf7a318e73a0d84be1ff",
+      "python_version": "3.8.3",
+      "test_file": "tests/test_contracts.py"
+    },
+    "family": "unittest",
+    "states": {
+      "buggy": {
+        "commit": "c8f3d07e86dd41074971b5423fb932c2eda6db1e",
+        "requested": "c8f3d07e86dd41074971b5423fb932c2eda6db1e",
+        "tree": "1345ff23640fa3279deba015548e1767607c86b4"
+      },
+      "fixed": {
+        "commit": "16dad81715d3970149c0cf7a318e73a0d84be1ff",
+        "requested": "16dad81715d3970149c0cf7a318e73a0d84be1ff",
+        "tree": "8c64663b8ec03f43fbee9d157b5be5c676c93272"
+      }
+    },
+    "changed_paths": [
+      "scrapy/contracts/__init__.py",
+      "tests/test_contracts.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/test_contracts.py": "100644 blob b07cbee1e8294d34dd887ab1b69d526629dadd6c\ttests/test_contracts.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "7df3898441568db4617e22f4bc2e391894d114afd4625e2184356289404fd87a",
+      "requirements.txt": "d0c59c2ffe0ade81c4fb3d5d64a132d346e206b1891de0e57895aa146b0de6e0",
+      "run_test.sh": "9d41b9ee41cbd34068e11119d3af72319fb8769ef0418c6a14a7da86c5d2fc46",
+      "setup.sh": "6d404308eb7a62b7c204db62dcfa7ca5b5647cf0c1fe99b2376cd150af6da710"
+    }
+  },
+  {
+    "id": "spacy/2",
+    "project": "spacy",
+    "bug_id": "2",
+    "repository": "explosion/spacy",
+    "python": "3.7.7",
+    "info": {
+      "buggy_commit_id": "efec28ce70a0ff69471cc379867deebe7eb881e0",
+      "fixed_commit_id": "cfdaf99b8029d6762730c5d5bd2b6f6c173c1241",
+      "python_version": "3.7.7",
+      "test_file": "spacy/tests/regression/test_issue5137.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "efec28ce70a0ff69471cc379867deebe7eb881e0",
+        "requested": "efec28ce70a0ff69471cc379867deebe7eb881e0",
+        "tree": "00173e1289da480c5f730bba2fb20a326b22366b"
+      },
+      "fixed": {
+        "commit": "cfdaf99b8029d6762730c5d5bd2b6f6c173c1241",
+        "requested": "cfdaf99b8029d6762730c5d5bd2b6f6c173c1241",
+        "tree": "d8f638942dc8cae86b6422051f2485222a2c8c89"
+      }
+    },
+    "changed_paths": [
+      "spacy/tests/regression/test_issue5137.py",
+      "spacy/util.py",
+      "website/docs/usage/saving-loading.md"
+    ],
+    "fixed_test_tree_entries": {
+      "spacy/tests/regression/test_issue5137.py": "100644 blob 4b4e597d39904c93b107f0041452e0420a2eb8ca\tspacy/tests/regression/test_issue5137.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "f38ce5e08b0eebfbefd0d8ca96ba560db4a5e9e8fb181d9447bd2941cfdf2107",
+      "requirements.txt": "9511cea96ec3e04208155666d3138b1802cdb6b815c438d8e63d8562b770826e",
+      "run_test.sh": "5f769eff6aca58900bcb8bbc0592769ba676bf9c42a788a99c927bbff38fdab8",
+      "setup.sh": "00293ccdff169f1ec9384222eea57c351deb8cf694d68f0e0e937867c214a6c2"
+    }
+  },
+  {
+    "id": "spacy/4",
+    "project": "spacy",
+    "bug_id": "4",
+    "repository": "explosion/spacy",
+    "python": "3.8.3",
+    "info": {
+      "buggy_commit_id": "abd5c06374eab5db0cf897b73543b1f3eb007e12",
+      "fixed_commit_id": "9fa9d7f2cb52ce6a70c264d4e57c7f190d7686bf",
+      "python_version": "3.8.3",
+      "test_file": "spacy/tests/regression/test_issue4665.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "abd5c06374eab5db0cf897b73543b1f3eb007e12",
+        "requested": "abd5c06374eab5db0cf897b73543b1f3eb007e12",
+        "tree": "4d2ba041e61e5e89df8b69785e3bbad7f2fa121c"
+      },
+      "fixed": {
+        "commit": "9fa9d7f2cb52ce6a70c264d4e57c7f190d7686bf",
+        "requested": "9fa9d7f2cb52ce6a70c264d4e57c7f190d7686bf",
+        "tree": "1b45dc1ac32bddaf761fec708d502abf95fa349c"
+      }
+    },
+    "changed_paths": [
+      ".github/contributors/onlyanegg.md",
+      "spacy/cli/converters/conllu2json.py",
+      "spacy/tests/regression/test_issue4665.py"
+    ],
+    "fixed_test_tree_entries": {
+      "spacy/tests/regression/test_issue4665.py": "100644 blob 721ec009895ea77a89c16c8a2c889e768d96345e\tspacy/tests/regression/test_issue4665.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "30694a70f4f7bdccf094e2dfbee2919677e264256dc92caa0a9f117caa8593b4",
+      "requirements.txt": "d61a8d4175d65462beea3a36fbdbb1f09c8d7927c17aa7efe94d6f84f2a93632",
+      "run_test.sh": "c16d61ff45845c6748d213299d5010d9b277d1f6df1d5afe4481c510f59821a2",
+      "setup.sh": "00293ccdff169f1ec9384222eea57c351deb8cf694d68f0e0e937867c214a6c2"
+    }
+  },
+  {
+    "id": "spacy/7",
+    "project": "spacy",
+    "bug_id": "7",
+    "repository": "explosion/spacy",
+    "python": "3.7.7",
+    "info": {
+      "buggy_commit_id": "da6e0de34f4947fdebc839df3969c641014cfa97",
+      "fixed_commit_id": "6f54e59fe7ccb3bacce896ed33d36b39f11cbfaf",
+      "python_version": "3.7.7",
+      "test_file": "spacy/tests/doc/test_span.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "da6e0de34f4947fdebc839df3969c641014cfa97",
+        "requested": "da6e0de34f4947fdebc839df3969c641014cfa97",
+        "tree": "35aa429b07d9cb8fbe36f1eca3367bc8f19421fc"
+      },
+      "fixed": {
+        "commit": "6f54e59fe7ccb3bacce896ed33d36b39f11cbfaf",
+        "requested": "6f54e59fe7ccb3bacce896ed33d36b39f11cbfaf",
+        "tree": "f8becdcf7c692be20666de10ec0c3b1659376326"
+      }
+    },
+    "changed_paths": [
+      "examples/information_extraction/entity_relations.py",
+      "spacy/tests/doc/test_span.py",
+      "spacy/util.py"
+    ],
+    "fixed_test_tree_entries": {
+      "spacy/tests/doc/test_span.py": "100644 blob f813a974314572bafad03dcdfa614e37e4ced5b3\tspacy/tests/doc/test_span.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "1d88615656da37c43341ba87af0878f553b0a2134163dea2d606ccb71d235b58",
+      "requirements.txt": "be0788a8393788b0374b0f6373f187da0ff2af308f0d9127e9bbb7bcedc6c10c",
+      "run_test.sh": "0b159d6ad6f85929e2bac95cd009efd40640bf1da8b1d8fb312a6c87017aafd6",
+      "setup.sh": "00293ccdff169f1ec9384222eea57c351deb8cf694d68f0e0e937867c214a6c2"
+    }
+  },
+  {
+    "id": "thefuck/5",
+    "project": "thefuck",
+    "bug_id": "5",
+    "repository": "nvbn/thefuck",
+    "python": "3.7.0",
+    "info": {
+      "buggy_commit_id": "7c858fadb3458be829d3d43666ccb46c3ed5b8a0",
+      "fixed_commit_id": "c205683a8df8a57e2db1e9816a5a7ce3255b08fc",
+      "python_version": "3.7.0",
+      "test_file": "tests/rules/test_git_push.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "7c858fadb3458be829d3d43666ccb46c3ed5b8a0",
+        "requested": "7c858fadb3458be829d3d43666ccb46c3ed5b8a0",
+        "tree": "4687856ec329fb4e26bd5b2bfc72db1de55546ca"
+      },
+      "fixed": {
+        "commit": "c205683a8df8a57e2db1e9816a5a7ce3255b08fc",
+        "requested": "c205683a8df8a57e2db1e9816a5a7ce3255b08fc",
+        "tree": "b0d3ed6c3753dc612e21f01b9712d3fc9844d3b7"
+      }
+    },
+    "changed_paths": [
+      "tests/rules/test_git_push.py",
+      "thefuck/rules/git_push.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/rules/test_git_push.py": "100644 blob b6aa7c6046cd2b310e11c698d78b2f2d0f5afbee\ttests/rules/test_git_push.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "c261a5bf9b1113fa14545fea1df2bc58088a0f2e8df6b557087e0a2e003df5cd",
+      "requirements.txt": "fda525dd352f0a0aec68647a757144d227cf0583187d589116e9d30ed98509d1",
+      "run_test.sh": "a3ea6c76b1d1c2bc8198430f027fdc8fdf8d0932d628c71abeb5603c02aed1fc"
+    }
+  },
+  {
+    "id": "thefuck/13",
+    "project": "thefuck",
+    "bug_id": "13",
+    "repository": "nvbn/thefuck",
+    "python": "3.7.0",
+    "info": {
+      "buggy_commit_id": "2af65071d84a7d1d14a4126364d9b4c9b5241f3c",
+      "fixed_commit_id": "237bc579994de633fe104714156ddfa925a50b6e",
+      "python_version": "3.7.0",
+      "test_file": "tests/rules/test_git_branch_exists.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "2af65071d84a7d1d14a4126364d9b4c9b5241f3c",
+        "requested": "2af65071d84a7d1d14a4126364d9b4c9b5241f3c",
+        "tree": "4928ab696ca541a7329bcaf339a8241d17e3e039"
+      },
+      "fixed": {
+        "commit": "237bc579994de633fe104714156ddfa925a50b6e",
+        "requested": "237bc579994de633fe104714156ddfa925a50b6e",
+        "tree": "29decd72ef2d1a6f839c239cfd0709fb9c2ad456"
+      }
+    },
+    "changed_paths": [
+      "tests/rules/test_git_branch_exists.py",
+      "thefuck/rules/git_branch_exists.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/rules/test_git_branch_exists.py": "100644 blob e2122320e5bdd73253d5f5831ab5b8cc4fe6ffb6\ttests/rules/test_git_branch_exists.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "e052eeaca1dea1a9e73f093aee06b7af94e0ba08b7bbb2718c72e461a5a5daf0",
+      "requirements.txt": "5ee557441b23bb96452ace6b6950558528b43263d55e9a5d44db0ef90ac3a9d8",
+      "run_test.sh": "c51f993dd4245a1e43d842f4a6b85d684121c973f56f3ba307d155fbd05e9fc7"
+    }
+  },
+  {
+    "id": "thefuck/6",
+    "project": "thefuck",
+    "bug_id": "6",
+    "repository": "nvbn/thefuck",
+    "python": "3.7.0",
+    "info": {
+      "buggy_commit_id": "797ca1c5647c565f62e21a8e29515c8b0fbe275f",
+      "fixed_commit_id": "7c858fadb3458be829d3d43666ccb46c3ed5b8a0",
+      "python_version": "3.7.0",
+      "test_file": "tests/rules/test_git_branch_exists.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "797ca1c5647c565f62e21a8e29515c8b0fbe275f",
+        "requested": "797ca1c5647c565f62e21a8e29515c8b0fbe275f",
+        "tree": "657aec45d51b6b1b12d7b666de8a27044001caeb"
+      },
+      "fixed": {
+        "commit": "7c858fadb3458be829d3d43666ccb46c3ed5b8a0",
+        "requested": "7c858fadb3458be829d3d43666ccb46c3ed5b8a0",
+        "tree": "4687856ec329fb4e26bd5b2bfc72db1de55546ca"
+      }
+    },
+    "changed_paths": [
+      "tests/rules/test_git_branch_exists.py",
+      "thefuck/rules/git_branch_exists.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tests/rules/test_git_branch_exists.py": "100644 blob b6e0df6bb286efef545566bff58ecaf1a4cae0bb\ttests/rules/test_git_branch_exists.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "f4c10c40c48f208f9adffd877d580135bea4ea10b0985b960f02219f9f672f5f",
+      "requirements.txt": "aa0abb9749ea70209b3685cc9260f7ed512b014f7a511e6085ef885932ddf4ac",
+      "run_test.sh": "42a3f59471e85334a3f92b9e7e8f3665178cd2e788c41f9e2dae59b4a47c6854"
+    }
+  },
+  {
+    "id": "tornado/5",
+    "project": "tornado",
+    "bug_id": "5",
+    "repository": "tornadoweb/tornado",
+    "python": "3.7.0",
+    "info": {
+      "buggy_commit_id": "2d4053daa56c609d642b214399e046671d4a593e",
+      "fixed_commit_id": "886643965b5cb782503d8d7b374b7a794ec2077b",
+      "python_version": "3.7.0",
+      "pythonpath": "",
+      "test_file": "tornado/test/ioloop_test.py"
+    },
+    "family": "unittest",
+    "states": {
+      "buggy": {
+        "commit": "2d4053daa56c609d642b214399e046671d4a593e",
+        "requested": "2d4053daa56c609d642b214399e046671d4a593e",
+        "tree": "fc228fac0dcb44aec34b1ac1ad9c02512247dea5"
+      },
+      "fixed": {
+        "commit": "886643965b5cb782503d8d7b374b7a794ec2077b",
+        "requested": "886643965b5cb782503d8d7b374b7a794ec2077b",
+        "tree": "e2062af33c0c56447ef880271eaefe203b083334"
+      }
+    },
+    "changed_paths": [
+      "tornado/ioloop.py",
+      "tornado/test/ioloop_test.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tornado/test/ioloop_test.py": "100644 blob 9f7c184782d38a181247b574af2286374e0ee027\ttornado/test/ioloop_test.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "1ef390bf3c81e65f092f56b54ec93ab616f34bf7828b4c34584c0e18d529f5be",
+      "requirements.txt": "c46e1ce1dfd77158130ada9feaa05cb86dd953cc762a954d097028dd19921dc9",
+      "run_test.sh": "1f4d28e6d3cc2ce3ba1306b2c617bb78b47fd1cf751aeddca1e48a884114dd6e",
+      "setup.sh": "c31bec1ffb52f343ff1893ebf6983f4371a99b69898acc1d577989b52057f7e8"
+    }
+  },
+  {
+    "id": "tornado/10",
+    "project": "tornado",
+    "bug_id": "10",
+    "repository": "tornadoweb/tornado",
+    "python": "3.7.0",
+    "info": {
+      "buggy_commit_id": "ecd8968c5135b810cd607b5902dda2cd32122b39",
+      "fixed_commit_id": "5931d913b4ea250891a0b582f1f8b2901b868c79",
+      "python_version": "3.7.0",
+      "pythonpath": "",
+      "test_file": "tornado/test/websocket_test.py"
+    },
+    "family": "unittest",
+    "states": {
+      "buggy": {
+        "commit": "ecd8968c5135b810cd607b5902dda2cd32122b39",
+        "requested": "ecd8968c5135b810cd607b5902dda2cd32122b39",
+        "tree": "327dfec8fc024f1a72bfb0483fd0a3b4820269ed"
+      },
+      "fixed": {
+        "commit": "5931d913b4ea250891a0b582f1f8b2901b868c79",
+        "requested": "5931d913b4ea250891a0b582f1f8b2901b868c79",
+        "tree": "befc8d048f85e98cad271d3cf8ecd09ae288c276"
+      }
+    },
+    "changed_paths": [
+      "tornado/test/websocket_test.py",
+      "tornado/web.py",
+      "tornado/websocket.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tornado/test/websocket_test.py": "100644 blob d47a74e651e86ab8ecd8ab76d6936c23edd06e05\ttornado/test/websocket_test.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "68c67711865f69d27f503cfa741365960ce7c655d1a9db233dc08152a49af458",
+      "requirements.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_test.sh": "941a6a755098ad9b137878bfe4a44888cb7fa33fef6f50acd5e57aca2079240e",
+      "setup.sh": "d3a4076796d738e69fdc78f14825c1f2e48cd317367ac3812b2e9df6ff8b580b"
+    }
+  },
+  {
+    "id": "tornado/13",
+    "project": "tornado",
+    "bug_id": "13",
+    "repository": "tornadoweb/tornado",
+    "python": "3.7.0",
+    "info": {
+      "buggy_commit_id": "d7d9c467cda38f4c9352172ba7411edc29a85196",
+      "fixed_commit_id": "34903f9e1a99441b2729bbe6f1d65d46cf352ea7",
+      "python_version": "3.7.0",
+      "pythonpath": "",
+      "test_file": "tornado/test/http1connection_test.py"
+    },
+    "family": "unittest",
+    "states": {
+      "buggy": {
+        "commit": "d7d9c467cda38f4c9352172ba7411edc29a85196",
+        "requested": "d7d9c467cda38f4c9352172ba7411edc29a85196",
+        "tree": "a352f18c83ca432e0e3905a58db01a4c22868789"
+      },
+      "fixed": {
+        "commit": "34903f9e1a99441b2729bbe6f1d65d46cf352ea7",
+        "requested": "34903f9e1a99441b2729bbe6f1d65d46cf352ea7",
+        "tree": "9eeff4e1f9c67aa317804a7f4631bf2463c57382"
+      }
+    },
+    "changed_paths": [
+      "tornado/http1connection.py",
+      "tornado/test/http1connection_test.py",
+      "tornado/test/runtests.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tornado/test/http1connection_test.py": "100644 blob 815051b91d3660b7d5ba9a62a4ce89e597fa8b92\ttornado/test/http1connection_test.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "82376b509d6ea1fbfd19bdd534795535454550280032e0df424dc99768388a63",
+      "requirements.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_test.sh": "949739592e35fcad53dd73b72e00c1ce3741bc5394b32fe66459c71f14e09a2e",
+      "setup.sh": "d3a4076796d738e69fdc78f14825c1f2e48cd317367ac3812b2e9df6ff8b580b"
+    }
+  },
+  {
+    "id": "tqdm/4",
+    "project": "tqdm",
+    "bug_id": "4",
+    "repository": "tqdm/tqdm",
+    "python": "3.6.9",
+    "info": {
+      "buggy_commit_id": "03b347646492131d889871939b40457d29147216",
+      "fixed_commit_id": "964dee631d0ed30e2f799b42fc58ba5e73795a08",
+      "python_version": "3.6.9",
+      "pythonpath": "tqdm/build/lib/",
+      "test_file": "tqdm/tests/tests_tqdm.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "03b347646492131d889871939b40457d29147216",
+        "requested": "03b347646492131d889871939b40457d29147216",
+        "tree": "107486172a462ba9547cebfef4dd56dfd8151a40"
+      },
+      "fixed": {
+        "commit": "964dee631d0ed30e2f799b42fc58ba5e73795a08",
+        "requested": "964dee631d0ed30e2f799b42fc58ba5e73795a08",
+        "tree": "f1d61057d596875773b9372f9fc6a4536bd9cd96"
+      }
+    },
+    "changed_paths": [
+      "tqdm/_tqdm.py",
+      "tqdm/tests/tests_tqdm.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tqdm/tests/tests_tqdm.py": "100644 blob f39218dbb4ec5f9b2d72a3d8df4f7a9d2054ec29\ttqdm/tests/tests_tqdm.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "e031160af1432a2f12f1882875bdc3ab9d2676da11d288f55a53d93baa1d1b47",
+      "requirements.txt": "0b18d84efc6aa31d46ea02f8856103177476d940f9c63ef6dba32600b37640fc",
+      "run_test.sh": "05c0562d3d33fbfa2faaddf5cd369639570f4a99ba5626a8be18c7d7ce1d451d",
+      "setup.sh": "12072872f3851c8b794464dd0ebf0e9195f42c610246844cf3f6fb50f9622dbd"
+    }
+  },
+  {
+    "id": "tqdm/6",
+    "project": "tqdm",
+    "bug_id": "6",
+    "repository": "tqdm/tqdm",
+    "python": "3.6.9",
+    "info": {
+      "buggy_commit_id": "a4b9c86db548b2d0dbb5af7a6bbdc26ab47e1eec",
+      "fixed_commit_id": "6dad2e89019317e875c46d5a3a82a811ad6de2f9",
+      "python_version": "3.6.9",
+      "pythonpath": "tqdm/build/lib/",
+      "test_file": "tqdm/tests/tests_synchronisation.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "a4b9c86db548b2d0dbb5af7a6bbdc26ab47e1eec",
+        "requested": "a4b9c86db548b2d0dbb5af7a6bbdc26ab47e1eec",
+        "tree": "81ef00414f2ed36ed1977fcbb3a239420d57496a"
+      },
+      "fixed": {
+        "commit": "6dad2e89019317e875c46d5a3a82a811ad6de2f9",
+        "requested": "6dad2e89019317e875c46d5a3a82a811ad6de2f9",
+        "tree": "86d6b82ed70b054ed24bbfa782b54a2a26044657"
+      }
+    },
+    "changed_paths": [
+      "tqdm/_tqdm.py",
+      "tqdm/tests/tests_synchronisation.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tqdm/tests/tests_synchronisation.py": "100644 blob c3b8ae41e56e9a1b5fb881af019f1f6a754c95cd\ttqdm/tests/tests_synchronisation.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "ca9109ad87153f398f67e16ddb3642bd9c299fa2c09f43a8a27a5baed9406485",
+      "requirements.txt": "0b18d84efc6aa31d46ea02f8856103177476d940f9c63ef6dba32600b37640fc",
+      "run_test.sh": "71675b11ef44fb78af9f8227a4f6ac53f4bea08224048c536cf5ca066624961a",
+      "setup.sh": "12072872f3851c8b794464dd0ebf0e9195f42c610246844cf3f6fb50f9622dbd"
+    }
+  },
+  {
+    "id": "tqdm/9",
+    "project": "tqdm",
+    "bug_id": "9",
+    "repository": "tqdm/tqdm",
+    "python": "3.6.9",
+    "info": {
+      "buggy_commit_id": "9da1d5d116aec7a23d8f6dc22d5e23ecb1c40a7c",
+      "fixed_commit_id": "d877c1dfb4739852105f7b967a8fceb869ac5042",
+      "python_version": "3.6.9",
+      "pythonpath": "tqdm/build/lib/",
+      "test_file": "tqdm/tests/tests_tqdm.py"
+    },
+    "family": "pytest",
+    "states": {
+      "buggy": {
+        "commit": "9da1d5d116aec7a23d8f6dc22d5e23ecb1c40a7c",
+        "requested": "9da1d5d116aec7a23d8f6dc22d5e23ecb1c40a7c",
+        "tree": "a7c28adaf13cb45a6d45d140e187a2de81233b41"
+      },
+      "fixed": {
+        "commit": "d877c1dfb4739852105f7b967a8fceb869ac5042",
+        "requested": "d877c1dfb4739852105f7b967a8fceb869ac5042",
+        "tree": "494ed3a389b9a93d8d1862731b8c6b09b7b0dd4a"
+      }
+    },
+    "changed_paths": [
+      "tqdm/_tqdm.py",
+      "tqdm/tests/tests_tqdm.py"
+    ],
+    "fixed_test_tree_entries": {
+      "tqdm/tests/tests_tqdm.py": "100644 blob a7cdbb11c56ff3a870f004ea421ed228ed341290\ttqdm/tests/tests_tqdm.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "82f03615a83ac65b6ece324992927ac4f11d2d1c7dbc920edc69e9308463a26e",
+      "requirements.txt": "0b18d84efc6aa31d46ea02f8856103177476d940f9c63ef6dba32600b37640fc",
+      "run_test.sh": "9cb48406e5c5d1c3c72935415eae38517456669edbbd80ca4bf0db02e5591805",
+      "setup.sh": "12072872f3851c8b794464dd0ebf0e9195f42c610246844cf3f6fb50f9622dbd"
+    }
+  },
+  {
+    "id": "youtube-dl/24",
+    "project": "youtube-dl",
+    "bug_id": "24",
+    "repository": "ytdl-org/youtube-dl",
+    "python": "3.7.4",
+    "info": {
+      "buggy_commit_id": "2c6da7df4a4d69ec933688e3c53795fd3436a1c6",
+      "fixed_commit_id": "e5a088dc4be4fdcc96927a9f1b7284d4cd49c415",
+      "python_version": "3.7.4",
+      "test_file": "test/test_YoutubeDL.py"
+    },
+    "family": "unittest",
+    "states": {
+      "buggy": {
+        "commit": "2c6da7df4a4d69ec933688e3c53795fd3436a1c6",
+        "requested": "2c6da7df4a4d69ec933688e3c53795fd3436a1c6",
+        "tree": "d92c3afb0b91c88e6fde8277d099caf49e3b5837"
+      },
+      "fixed": {
+        "commit": "e5a088dc4be4fdcc96927a9f1b7284d4cd49c415",
+        "requested": "e5a088dc4be4fdcc96927a9f1b7284d4cd49c415",
+        "tree": "825b69d75fc0cbd509c8b73a9ae74ecadb9c177e"
+      }
+    },
+    "changed_paths": [
+      "test/test_YoutubeDL.py",
+      "youtube_dl/utils.py"
+    ],
+    "fixed_test_tree_entries": {
+      "test/test_YoutubeDL.py": "100644 blob 8bf00bea9818f6b91fa7b91e89fcbbf8a6cc0dd3\ttest/test_YoutubeDL.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "23cbb76fe936898a15e445c4ed13bede8e4213f3b1a01ae029d71b4e27b1356e",
+      "requirements.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_test.sh": "eff89868ebb8203f9010bb24633c3015dde25e32703ab02ba88fc60c666c7fe7"
+    }
+  },
+  {
+    "id": "youtube-dl/13",
+    "project": "youtube-dl",
+    "bug_id": "13",
+    "repository": "ytdl-org/youtube-dl",
+    "python": "3.7.4",
+    "info": {
+      "buggy_commit_id": "6945b9e78f38284eb4e440b7badea2fc60b66c2f",
+      "fixed_commit_id": "fad4ceb53404227f471af2f3544c4c14a5df4acb",
+      "python_version": "3.7.4",
+      "test_file": "test/test_utils.py"
+    },
+    "family": "unittest",
+    "states": {
+      "buggy": {
+        "commit": "6945b9e78f38284eb4e440b7badea2fc60b66c2f",
+        "requested": "6945b9e78f38284eb4e440b7badea2fc60b66c2f",
+        "tree": "d68a9f4ecf6194d0a62b99dc1db707667dcb8e43"
+      },
+      "fixed": {
+        "commit": "fad4ceb53404227f471af2f3544c4c14a5df4acb",
+        "requested": "fad4ceb53404227f471af2f3544c4c14a5df4acb",
+        "tree": "56df0b67568b311f2eae4f3bc71c99d154cd250a"
+      }
+    },
+    "changed_paths": [
+      "test/test_utils.py",
+      "youtube_dl/utils.py"
+    ],
+    "fixed_test_tree_entries": {
+      "test/test_utils.py": "100644 blob 409482c3b7acd431c99457628081bc12b16541fb\ttest/test_utils.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "c0fc82a5186fcb68f82810b2c36b44e3b51a5ac6eecc5954f6ec6da3ff3f456c",
+      "requirements.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_test.sh": "0b1fed6ea9e951a73bbd5297e0e88560810db10871bf6939abed7b8051883ae7"
+    }
+  },
+  {
+    "id": "youtube-dl/9",
+    "project": "youtube-dl",
+    "bug_id": "9",
+    "repository": "ytdl-org/youtube-dl",
+    "python": "3.7.0",
+    "info": {
+      "buggy_commit_id": "0130afb76e5cb6f470f39f127c8d09eea3e82d0d",
+      "fixed_commit_id": "cf2ac6df6896dac4d23918867bb86fac1e1088d9",
+      "python_version": "3.7.0",
+      "test_file": "test/test_YoutubeDL.py"
+    },
+    "family": "unittest",
+    "states": {
+      "buggy": {
+        "commit": "0130afb76e5cb6f470f39f127c8d09eea3e82d0d",
+        "requested": "0130afb76e5cb6f470f39f127c8d09eea3e82d0d",
+        "tree": "1713147b76de615b4546c9e6a56f45c0e178f860"
+      },
+      "fixed": {
+        "commit": "cf2ac6df6896dac4d23918867bb86fac1e1088d9",
+        "requested": "cf2ac6df6896dac4d23918867bb86fac1e1088d9",
+        "tree": "e70ddc44a5dafe9a1b13c1c9aacd27e51da27d71"
+      }
+    },
+    "changed_paths": [
+      "test/test_YoutubeDL.py",
+      "youtube_dl/YoutubeDL.py"
+    ],
+    "fixed_test_tree_entries": {
+      "test/test_YoutubeDL.py": "100644 blob 1e4aaa559422453df745d92a8741e29d95a3837b\ttest/test_YoutubeDL.py"
+    },
+    "metadata_sha256": {
+      "bug.info": "fdec545243579d271b8dc3770136cd1fb875a6c99cc832ca31171cd353557de0",
+      "requirements.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_test.sh": "0414c7cb6a77fb0ec7cf1c012284f3ef42d5e7ab68dd26855880d5ebc8740920"
+    }
+  }
+]
