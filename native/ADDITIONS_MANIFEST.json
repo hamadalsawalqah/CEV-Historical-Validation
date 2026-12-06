@@ -1,0 +1,11 @@
+{
+  ".github/workflows/cev-native.yml": "da2d973933309caa3955282f26e138a4f27f0e954c384f07058a4f5d9fdddec7",
+  "native/PLAN.json": "a9f6a72772a1a46b08d979bac1589022aef60538bf8a485516b896095108da4f",
+  "native/PROSPECTIVE_EXTERNAL_VALIDATION_PROTOCOL.md": "de6b97cf97414cc42235d1f72ba817d25a285fab5a0119c0ea16c0c4288479ff",
+  "native/cev_phase_receipt.py": "6d66d1deaeebaf0db39ebab3aef008d82027ff7b765c11c8074165858f5b4d92",
+  "native/measure.py": "b3b9a62c21a9f1e1aa13aded7ef2b7217730bc4889e3cbdd795667a0b43f13ae",
+  "native/run_case.py": "6b779f3aa6132ec052beedf16176356427661b7901685f4880b324ddb0c24166",
+  "native/setup_final.py": "2b4672416e970a7d4c146991ce70eb3ba848512f84f025176f430c250e6d7dfb",
+  "native/unittest_receipt.py": "82c06ecafeff777739f480ca08f441737d529c397fa3527e059f6633e6dba65c",
+  "native/verify_return.py": "00f520deb59dff843b29cc5e829251ca0689c56bdd34c5637a18722927370238"
+}

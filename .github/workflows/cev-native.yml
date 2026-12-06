@@ -1,0 +1,42 @@
+name: CEV final native validation
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  lock:
+    runs-on: ubuntu-24.04
+    outputs:
+      matrix: ${{ steps.cohort.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: cohort
+        run: |
+          python3 native/run_case.py
+          echo "matrix=$(python3 native/run_case.py --matrix)" >> "$GITHUB_OUTPUT"
+  native:
+    needs: lock
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix: ${{ fromJSON(needs.lock.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Materialize and measure frozen native target
+        env:
+          CASE_ID: ${{ matrix.case }}
+        run: python3 native/run_case.py --case "$CASE_ID" --out result
+      - name: Retain native evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: native-${{ matrix.artifact }}
+          path: result/
+          if-no-files-found: warn
+          retention-days: 7
