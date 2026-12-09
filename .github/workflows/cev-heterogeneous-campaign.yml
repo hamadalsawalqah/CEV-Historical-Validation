@@ -1,0 +1,77 @@
+name: CEV frozen heterogeneous-context campaign
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate-plan:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: Heterogeneous_Context_Validation
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: plan
+        shell: bash
+        run: |
+          python3 Verify_Execution_Release.py
+          python3 -m unittest -v Test_Historical_Campaign Test_Environment_Recipes
+          echo "matrix=$(python3 Historical_Campaign.py --matrix)" >> "$GITHUB_OUTPUT"
+  historical-targets:
+    needs: validate-plan
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: Heterogeneous_Context_Validation
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix: ${{ fromJSON(needs.validate-plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Execute frozen historical target comparisons
+        env:
+          CASE_ID: ${{ matrix.case }}
+        run: python3 Historical_Campaign.py --case "$CASE_ID" --out result
+      - name: Retain all evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: heterogeneous-${{ matrix.artifact }}
+          path: Heterogeneous_Context_Validation/result/
+          if-no-files-found: warn
+          retention-days: 7
+  collect:
+    needs: [validate-plan, historical-targets]
+    if: ${{ always() && needs.validate-plan.result == 'success' }}
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: Heterogeneous_Context_Validation
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: heterogeneous-*
+          path: Heterogeneous_Context_Validation/retained
+      - name: Check and summarize complete frozen denominator
+        run: |
+          mkdir -p retained
+          python3 Collect_Historical_Results.py --input retained --output Summary
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Heterogeneous_Campaign_Summary
+          path: Heterogeneous_Context_Validation/Summary/
+          if-no-files-found: warn
+          retention-days: 7

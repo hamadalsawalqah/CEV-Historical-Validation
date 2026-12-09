@@ -1,0 +1,7 @@
+{
+  "prior_cases": 51,
+  "new_cases": 25,
+  "shared_case_ids": 0,
+  "shared_exact_metadata_commit_ids": [],
+  "scope": "Exact recorded project and full commit-string comparison only; shared projects and target paths are permitted."
+}

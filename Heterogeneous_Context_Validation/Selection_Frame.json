@@ -1,0 +1,4010 @@
+[
+  {
+    "bug_id": "8",
+    "eligible": false,
+    "id": "ansible/8",
+    "project": "ansible",
+    "rank": "717d9b9cf64abf56114e3d47fd58e83613bdb4ac8d275f168e8aa12f4ad5f1da",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "4",
+    "eligible": false,
+    "id": "ansible/4",
+    "project": "ansible",
+    "rank": "c390b4394291412cc7db743503a801e38a8efc4a0e8f1e359ef47e02e3fbadf3",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "3",
+    "eligible": false,
+    "id": "ansible/3",
+    "project": "ansible",
+    "rank": "6d76cd5e9f641c2c1f617ac928b5859cf3b4cb5b225b98080436ffb682812acf",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "12",
+    "eligible": false,
+    "id": "ansible/12",
+    "project": "ansible",
+    "rank": "b5b9604f76098e80df4ef4a0d99f1f3556a907b23098fa8c54de73dc648ef170",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "16",
+    "eligible": false,
+    "id": "ansible/16",
+    "project": "ansible",
+    "rank": "029e0a319eb211603c2f0df3b51a385f3b4ed7fa10fe7181bc8a68404657dc3a",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "15",
+    "eligible": false,
+    "id": "ansible/15",
+    "project": "ansible",
+    "rank": "5fd5b76309dbb9b1bf26fbb931a4b57fdef9c45a52148c2ad30bc7de6e8be140",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "14",
+    "eligible": false,
+    "id": "ansible/14",
+    "project": "ansible",
+    "rank": "3e833b181b2b12a29e423d5a4dc94356425d1a98d6e65acaf47948dfb8176f78",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "2",
+    "eligible": false,
+    "id": "ansible/2",
+    "project": "ansible",
+    "rank": "e161aed4cb16e29919b692dc37c7e963b61a909f9ae13295de74e3be2213365c",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "18",
+    "eligible": false,
+    "id": "ansible/18",
+    "project": "ansible",
+    "rank": "c5365cd91f6e6d2d784efe7b2533812db2dca6d254b705d09fa447ac02c78049",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "10",
+    "eligible": false,
+    "id": "ansible/10",
+    "project": "ansible",
+    "rank": "53c7965d9651f2a3ecb7e5c8dd1d682d68e3bf2ac1c2eafa96eedd232da67c03",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "6",
+    "eligible": false,
+    "id": "ansible/6",
+    "project": "ansible",
+    "rank": "7ab35d6790212d2ad3bcf30cdaa2bbdc294b8a0b8908b9a969642fc51e2314eb",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "17",
+    "eligible": false,
+    "id": "ansible/17",
+    "project": "ansible",
+    "rank": "3e18cdc724326edc990709252e0a55a94a15034920859590be6e1cee0d004248",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "5",
+    "eligible": false,
+    "id": "ansible/5",
+    "project": "ansible",
+    "rank": "a9a33ec5ee7cf02d8d88048caa91edeb3f624cbfb6d34fab11884578b0951081",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "13",
+    "eligible": false,
+    "id": "ansible/13",
+    "project": "ansible",
+    "rank": "7335966787ca4b8b381133bb800df3d9df6f21f0a837f91ddcc09f5a7b450cde",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "11",
+    "eligible": false,
+    "id": "ansible/11",
+    "project": "ansible",
+    "rank": "a23f0c1e02820184b98d5ee5d0ecab61be6537740b54019f7dc7d271b6b5538a",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "9",
+    "eligible": false,
+    "id": "ansible/9",
+    "project": "ansible",
+    "rank": "d2b07ec89f03fffa8325a5774c3798435dd721889eb04c1338a69815cd81cb38",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "1",
+    "eligible": false,
+    "id": "ansible/1",
+    "project": "ansible",
+    "rank": "6f877e34c873df3a1e0b1ba3f074b6d24fb3cc60f6ffc5e60fe60dba6bcc9ae4",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "7",
+    "eligible": false,
+    "id": "ansible/7",
+    "project": "ansible",
+    "rank": "09e4b1ed768401a43ee1d91b0c60bcf08b3d7d93c9eda8f37fcf425c530148d1",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "11",
+    "eligible": false,
+    "id": "black/11",
+    "project": "black",
+    "rank": "2f9f9e8cbce943464f789630e66efd3161f8bb599b8cc52ffbde25d4829fb6cd",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "18",
+    "eligible": false,
+    "id": "black/18",
+    "project": "black",
+    "rank": "66e5ff506b9f68fba3ede18d7d0d490a4a132fd680c18b1f3bd05188880255be",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "4",
+    "eligible": false,
+    "id": "black/4",
+    "project": "black",
+    "rank": "416f36b20d822fdc0ccbd46674159684b786e47667d17675d65b7325c26b6b0a",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "7",
+    "eligible": true,
+    "id": "black/7",
+    "project": "black",
+    "rank": "4982963300162ec1250c9f26793b165b397e97b08511f787508191621c420e10",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "12",
+    "eligible": true,
+    "id": "black/12",
+    "project": "black",
+    "rank": "123f5a319710824321bbeba1a70d77407cb015418bf1f65a456d082706e4852c",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "3",
+    "eligible": true,
+    "id": "black/3",
+    "project": "black",
+    "rank": "2828c970f3094e3fc63e87f67868816035f3d1db05fa26359ea8358f2e1d95c5",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "22",
+    "eligible": true,
+    "id": "black/22",
+    "project": "black",
+    "rank": "d9607148a2cf0207eca45682441c59b0757e4509d126d678824a380f200dd840",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "13",
+    "eligible": true,
+    "id": "black/13",
+    "project": "black",
+    "rank": "13312a10a1c2f1becc56d0796b462ab1dccf177972afeb9153eaf0161365aed6",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "14",
+    "eligible": true,
+    "id": "black/14",
+    "project": "black",
+    "rank": "4ac1834ade994283fb62e1e6cd47d6e5b3af4b7a2d21d9bdd49e924d51c072f7",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "10",
+    "eligible": true,
+    "id": "black/10",
+    "project": "black",
+    "rank": "9883cecedd0a3cdb74fc7ab738b178d86058c071080bf86dbbc81d6b0bd6fb26",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "9",
+    "eligible": true,
+    "id": "black/9",
+    "project": "black",
+    "rank": "c0f26720f531269f89033ac0abe503f229e61aebe3437e8456201b909c5d7144",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "21",
+    "eligible": true,
+    "id": "black/21",
+    "project": "black",
+    "rank": "f0e27efce6e9e9627da4ca697bc5c2a2a9c602f0cb010ff21e48ceb3b2656beb",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "19",
+    "eligible": true,
+    "id": "black/19",
+    "project": "black",
+    "rank": "73b2cff4f783661fdec91b6d3e9c8c7b147f793281ca8f2fca673845f83bcad1",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "15",
+    "eligible": true,
+    "id": "black/15",
+    "project": "black",
+    "rank": "88c696d7f4cceea420e50d8d232cd31a5231f11cbbdee626520d5da7c17852b9",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "20",
+    "eligible": true,
+    "id": "black/20",
+    "project": "black",
+    "rank": "6715ccf89e0f6e56de92a4ba4d55b3e5d54b984fb9c7484a4bbc376a328cf0ce",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "17",
+    "eligible": true,
+    "id": "black/17",
+    "project": "black",
+    "rank": "8df6167ce527d2586e7797cc3091a3c76b44c789e0b490335d4a5c77a946ac12",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "6",
+    "eligible": true,
+    "id": "black/6",
+    "project": "black",
+    "rank": "f050ea4d55b08f282d99a3ea52f32a5e7c00a876a14d28fa174cffad5db097fa",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "8",
+    "eligible": true,
+    "id": "black/8",
+    "project": "black",
+    "rank": "cbc8d9784f9ed18f80f8fc4b8bcaa5afbcdb664d75e45ab57648af224a0205d4",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "5",
+    "eligible": true,
+    "id": "black/5",
+    "project": "black",
+    "rank": "4405ef866f2c2353ad6a19faee5a2b685598c4c8a57723ade30e4d341dd333c5",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "1",
+    "eligible": true,
+    "id": "black/1",
+    "project": "black",
+    "rank": "ddeb0f4374b8813074c5a118b9737e6332985a17a22088de1a0ea05b4aa355ce",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "2",
+    "eligible": true,
+    "id": "black/2",
+    "project": "black",
+    "rank": "d62373fa3e4a424bdebef0dbd7f58fcc956b4be6e082ce181f5a717f3e08aa60",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "23",
+    "eligible": true,
+    "id": "black/23",
+    "project": "black",
+    "rank": "564ced512b4d6a74aea197aefdd5b2c2e283f10c2b2f471a097174dceb9515ba",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "16",
+    "eligible": true,
+    "id": "black/16",
+    "project": "black",
+    "rank": "cd00f3098a0d768ee1829123ea1aa600c2d12b115d69f84ff8e45d67ffd96fb3",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "2",
+    "eligible": false,
+    "id": "cookiecutter/2",
+    "project": "cookiecutter",
+    "rank": "9ec3166d1aecca4338bb9890c0dc513674e7165a7f8c8c8a23c9ed5dd0ba61b2",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "4",
+    "eligible": false,
+    "id": "cookiecutter/4",
+    "project": "cookiecutter",
+    "rank": "89980aff063a57daaff03ce013fb185c20f22453a14aa355801b6d9580094546",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "3",
+    "eligible": false,
+    "id": "cookiecutter/3",
+    "project": "cookiecutter",
+    "rank": "256e8a0b3c097b248a457601c64c0877e01acbd3338b24befef6184478d4db3e",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "1",
+    "eligible": false,
+    "id": "cookiecutter/1",
+    "project": "cookiecutter",
+    "rank": "c601ce31917f2e6ee1a8bb0cef7a4d624455baa1aae1c1095e33702ff45f258f",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "15",
+    "eligible": false,
+    "id": "fastapi/15",
+    "project": "fastapi",
+    "rank": "62ea32ee8cbbc98fc821e7d13d3d2872ce3cbef6773e65ecd551f4860f6b22ed",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "5",
+    "eligible": false,
+    "id": "fastapi/5",
+    "project": "fastapi",
+    "rank": "5be46bbef3af54c5f3bb700473fdb45750081a1717ac523397e9b3ce5011d169",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "8",
+    "eligible": false,
+    "id": "fastapi/8",
+    "project": "fastapi",
+    "rank": "b66b5c5cfea0c7ffa417e7d0dd02b6369dbb08d5db9e9ba1c0e942d2c83897b4",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "14",
+    "eligible": true,
+    "id": "fastapi/14",
+    "project": "fastapi",
+    "rank": "bf93e9100c0623e326099ec42ce566b02657389f7db6bb177aa8d1d2f75be8e7",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "4",
+    "eligible": true,
+    "id": "fastapi/4",
+    "project": "fastapi",
+    "rank": "b085791422e8c16a514207a36f716573c99885ed07d1301bd1711c157651eeee",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "9",
+    "eligible": true,
+    "id": "fastapi/9",
+    "project": "fastapi",
+    "rank": "35819bedce71013809a552e9a5f2237c660c2ae33fc842c9e3f2c79c7f9e7bba",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "10",
+    "eligible": true,
+    "id": "fastapi/10",
+    "project": "fastapi",
+    "rank": "bd06ce2162e712795b0439caa2fbf74eb0895697656bb3b91d08a90795c5536b",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "16",
+    "eligible": true,
+    "id": "fastapi/16",
+    "project": "fastapi",
+    "rank": "0d5dbf6d11a22d5da3c8cc817dc8d6cc678a30ef9591fff4a0f20be52fa40f68",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "7",
+    "eligible": true,
+    "id": "fastapi/7",
+    "project": "fastapi",
+    "rank": "d8f7fbfab80f3774c000b5834005f19a9a80deda288d60012d997641138a188e",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "11",
+    "eligible": true,
+    "id": "fastapi/11",
+    "project": "fastapi",
+    "rank": "94a0941db14f9d4e377436ea656999079667e3e70a08938c921b2a56eb54e4b6",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "13",
+    "eligible": true,
+    "id": "fastapi/13",
+    "project": "fastapi",
+    "rank": "7687153ed119e8f9121470cc50b89006dc36136eac89e5becfeb5b491da5492f",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "1",
+    "eligible": true,
+    "id": "fastapi/1",
+    "project": "fastapi",
+    "rank": "b34b65cfa2cc8401de6fa9c542808a13590de88a7c5421f2ca29d37869271728",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "12",
+    "eligible": true,
+    "id": "fastapi/12",
+    "project": "fastapi",
+    "rank": "b015639049544f95958213d0279f4d4111831be83648d1f9754ce1d3fc62739b",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "2",
+    "eligible": true,
+    "id": "fastapi/2",
+    "project": "fastapi",
+    "rank": "69914f312ae1719b6e921b1cfc6d93ac763bdf2cddc4d996f4d8f6a8cf4b80a9",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "6",
+    "eligible": true,
+    "id": "fastapi/6",
+    "project": "fastapi",
+    "rank": "63b5940c8d06a83353fc1e603a39029cc2a72da0a32ba2bbff1a10d482e53d8b",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "3",
+    "eligible": true,
+    "id": "fastapi/3",
+    "project": "fastapi",
+    "rank": "4952bad95f5de87e489d3d75d914d6249b638ade6a934ad593f732452a3df750",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "4",
+    "eligible": false,
+    "id": "httpie/4",
+    "project": "httpie",
+    "rank": "418b57edfa3618cac70f453273357ba6b980c6eec7c04f095969a125fdb75eb2",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "1",
+    "eligible": false,
+    "id": "httpie/1",
+    "project": "httpie",
+    "rank": "9a05d2f8b70e800d7d30a39dfebc79a0ad76348c3aafd6cf4edb48f5ceb9077c",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "2",
+    "eligible": false,
+    "id": "httpie/2",
+    "project": "httpie",
+    "rank": "d16304173adb8b6bb0ebdb771dc48e7c42601c1ac8f8bcaa46c837ead74f6632",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "3",
+    "eligible": true,
+    "id": "httpie/3",
+    "project": "httpie",
+    "rank": "e13674d2762a00538ddbf9bbccc40a283a45d1866a4e2547766497f067a3ea50",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "5",
+    "eligible": true,
+    "id": "httpie/5",
+    "project": "httpie",
+    "rank": "8ea7b63e251995230198a531f6b9ce147016f7afbaab9b7d29be040a35003404",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "40",
+    "eligible": false,
+    "id": "keras/40",
+    "project": "keras",
+    "rank": "25421c04dce7b6f92610f231360da1a8c374d460883316ffbec4de034ee867b0",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "42",
+    "eligible": false,
+    "id": "keras/42",
+    "project": "keras",
+    "rank": "7fa6c8ac1a3a6a338883c2ddb58f79b3d794a579302c286eac36948728d214ad",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "41",
+    "eligible": false,
+    "id": "keras/41",
+    "project": "keras",
+    "rank": "1a527b682afe33a53b8dbe4135857c8962e2ca038a53a501ea18c9ad23c75232",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "22",
+    "eligible": true,
+    "id": "keras/22",
+    "project": "keras",
+    "rank": "eec56b545ad7c988be25e469029353dd25e22c3b149a8ab18073138e3491738d",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "8",
+    "eligible": true,
+    "id": "keras/8",
+    "project": "keras",
+    "rank": "a0b6e6edd77864a55345925628ad4974dd7856dbebddd5a5ba25855ae36b26f4",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "11",
+    "eligible": true,
+    "id": "keras/11",
+    "project": "keras",
+    "rank": "6dfc5e33c7db97d679836637aeb7346fa5549b4f426e11e4a1808bb3c6a073d5",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "3",
+    "eligible": true,
+    "id": "keras/3",
+    "project": "keras",
+    "rank": "bcb57612c0da15e957b929fd848009f132df600b48aab196b84fd40bd3724e9d",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "16",
+    "eligible": true,
+    "id": "keras/16",
+    "project": "keras",
+    "rank": "b09d42a6fb2445c335d462921a7f9a57ae1d6534e23d8adca053db7dfba23b9a",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "10",
+    "eligible": true,
+    "id": "keras/10",
+    "project": "keras",
+    "rank": "cd919df9d0f9bf2282dc84070ebb1c1a570068cff24278adbce69a1964384e5a",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "9",
+    "eligible": false,
+    "id": "keras/9",
+    "project": "keras",
+    "rank": "1c8d6d8f30c587ae59b867b6169d9cb078922996c2e7c9b43d6d7cd71c5b4cd0",
+    "reason": "non_exact_target_or_unsupported_arguments"
+  },
+  {
+    "bug_id": "30",
+    "eligible": true,
+    "id": "keras/30",
+    "project": "keras",
+    "rank": "20725d51fff98df8c10f1218fae15f312985b4a930598eca111af15173c67067",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "15",
+    "eligible": true,
+    "id": "keras/15",
+    "project": "keras",
+    "rank": "9e89fc979ea2ca81b61d75ee20f788be36a7c67709969217b786625b96f49c29",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "25",
+    "eligible": true,
+    "id": "keras/25",
+    "project": "keras",
+    "rank": "51bade02a5b0a96829e167106e05d4a0b8bef6f34f7678b057c0785c0bc835b2",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "24",
+    "eligible": true,
+    "id": "keras/24",
+    "project": "keras",
+    "rank": "cea74cf4110683b7487a7732c06e447d971d05448f028108f749d4a464f15ce3",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "21",
+    "eligible": true,
+    "id": "keras/21",
+    "project": "keras",
+    "rank": "c1d20554ee42d34323a8488b15ebfbd52181120a4ee2fc809d869ba4cf3f8323",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "36",
+    "eligible": true,
+    "id": "keras/36",
+    "project": "keras",
+    "rank": "f906d5bd1784048b3b7e739407879d809e5614193a8c82214650be24a728a8d6",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "1",
+    "eligible": true,
+    "id": "keras/1",
+    "project": "keras",
+    "rank": "0f9aaad53f6372a001cfcbbeaa8cded574104409ec5442f60aa174f182fad354",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "37",
+    "eligible": true,
+    "id": "keras/37",
+    "project": "keras",
+    "rank": "3e6a0a45b3a6ec70109196d530551399144a7880369d1e30250f3fbf94de86b3",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "32",
+    "eligible": true,
+    "id": "keras/32",
+    "project": "keras",
+    "rank": "437928a17eda4996c1702616dbfb6a7a474bca72a98bd376e25ca40769d687e3",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "2",
+    "eligible": true,
+    "id": "keras/2",
+    "project": "keras",
+    "rank": "630c00fbab326c3766ebdf1110a54ed30d1e99f206f49835d0d47c91a1319103",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "23",
+    "eligible": true,
+    "id": "keras/23",
+    "project": "keras",
+    "rank": "2289e16f9e71bff016bfd0fd875ddb2f8e77d0b58042fc8dab991c1341eb0ca9",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "45",
+    "eligible": false,
+    "id": "keras/45",
+    "project": "keras",
+    "rank": "fb1c3436871573b264cf7833f768e4d5fbfb7323222eca9fe66f073e572d07f7",
+    "reason": "non_exact_target_or_unsupported_arguments"
+  },
+  {
+    "bug_id": "26",
+    "eligible": true,
+    "id": "keras/26",
+    "project": "keras",
+    "rank": "7b86d31c1538e3bd1d97ac3f4800c93cb4e5bedeb8f8f59d980897234b8bd563",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "38",
+    "eligible": true,
+    "id": "keras/38",
+    "project": "keras",
+    "rank": "b25c747ddec2fddc562e82c905c572757ef949f909b51a22b594f3058f56169a",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "12",
+    "eligible": false,
+    "id": "keras/12",
+    "project": "keras",
+    "rank": "f9f07f17a713e0460e5f67df41a166eb850c73d5b93fcfe8bab485a98bea16a2",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "20",
+    "eligible": true,
+    "id": "keras/20",
+    "project": "keras",
+    "rank": "17e5d98b2e59864ac44d3e21b10215a681449ad44b19ed40bd4e740fbcfbc080",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "33",
+    "eligible": true,
+    "id": "keras/33",
+    "project": "keras",
+    "rank": "1d6e54bc4eb5911fcc3cb1384d27e03eea4816b035aca52d8680a83b08d0f048",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "14",
+    "eligible": false,
+    "id": "keras/14",
+    "project": "keras",
+    "rank": "a100a037de45f34f3419a35d40ec510a623ed8c4674e65716c12a8620a9e5291",
+    "reason": "non_exact_target_or_unsupported_arguments"
+  },
+  {
+    "bug_id": "5",
+    "eligible": true,
+    "id": "keras/5",
+    "project": "keras",
+    "rank": "52928321feb7ff5c4b939ede1dd3f1a7270de03b356a1dadebcbe9843451b99a",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "6",
+    "eligible": true,
+    "id": "keras/6",
+    "project": "keras",
+    "rank": "84bb32a82b12add7b12e5d159602fc0e21e4f907a196d82310d10b5241f4ed9d",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "39",
+    "eligible": true,
+    "id": "keras/39",
+    "project": "keras",
+    "rank": "db27f5dd2cc36d65b76e2c646a223112643a9373d57b62f1f835d2892927fec2",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "7",
+    "eligible": true,
+    "id": "keras/7",
+    "project": "keras",
+    "rank": "0d2bf8111f97c5683e7f610b74a3631d136845202d61d3102efd93cbb94e4f85",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "44",
+    "eligible": true,
+    "id": "keras/44",
+    "project": "keras",
+    "rank": "3441b65fb5a1e11e7fcb1a374ae0fc083256ce5a0cd75d6c1097a13a88114456",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "17",
+    "eligible": true,
+    "id": "keras/17",
+    "project": "keras",
+    "rank": "0442286dd4f93def32c39bc80430b0ed48a329cde6c83000621e9842faf2851d",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "29",
+    "eligible": false,
+    "id": "keras/29",
+    "project": "keras",
+    "rank": "2aff862b2859de8fdde1cd59bfbd8fc8fc754d8d3916799ca94be27b3eb5e613",
+    "reason": "non_exact_target_or_unsupported_arguments"
+  },
+  {
+    "bug_id": "31",
+    "eligible": true,
+    "id": "keras/31",
+    "project": "keras",
+    "rank": "bb97417b9f24a189ac700433fffcb51b1b1599470c60e75577dfaedb1537e4df",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "4",
+    "eligible": true,
+    "id": "keras/4",
+    "project": "keras",
+    "rank": "76191065fadb2fb1b3df398f4a11ee746b4b2c2d023034324e72c0552b007328",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "35",
+    "eligible": true,
+    "id": "keras/35",
+    "project": "keras",
+    "rank": "5c824f883835018c2a68aa7452da6f177042869b89ee412d83f461aa23e8926d",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "34",
+    "eligible": true,
+    "id": "keras/34",
+    "project": "keras",
+    "rank": "721f6f526da3e53a0184ac5a3bb75807686eb0a03034acc4b1d6500ad840348d",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "28",
+    "eligible": true,
+    "id": "keras/28",
+    "project": "keras",
+    "rank": "d5d49b8feabb562aad421571ea900bec5b632b328ab7e3127c115a7c80476531",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "18",
+    "eligible": true,
+    "id": "keras/18",
+    "project": "keras",
+    "rank": "85943d4b3c1cc7996fec159e26a3b861b0cfa7775d0f79574f15a3b6f45b6440",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "27",
+    "eligible": true,
+    "id": "keras/27",
+    "project": "keras",
+    "rank": "44a8469f2ddd076d7e9d2a5804a84c79824e9bde87d30b6ddf0981fe322b24ac",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "13",
+    "eligible": true,
+    "id": "keras/13",
+    "project": "keras",
+    "rank": "44bbaf449561652571717d7c205ea52e97e0661103097711810b06ffc048a863",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "19",
+    "eligible": true,
+    "id": "keras/19",
+    "project": "keras",
+    "rank": "23fc4ec5d68be4f05337107520da669829ef109965965c19c60b5c3eef33d660",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "43",
+    "eligible": true,
+    "id": "keras/43",
+    "project": "keras",
+    "rank": "b0b4a21e6f8af9616421435ba6d39b412c240cdd6914aa5d416d0747d3042bf5",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "1",
+    "eligible": false,
+    "id": "luigi/1",
+    "project": "luigi",
+    "rank": "38ba9bd7a5574592b734ae4fcf69569d1862705c92a77727ca792b356b5c2dd9",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "23",
+    "eligible": false,
+    "id": "luigi/23",
+    "project": "luigi",
+    "rank": "6d6fae96f4e38746e3ec70a469e3343066dd78c9ee1feab8368a447673460927",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "10",
+    "eligible": false,
+    "id": "luigi/10",
+    "project": "luigi",
+    "rank": "1c164dc2871627b5c667e4ad5095ffa5084a125bf3d2346821e5a3c314c4cdee",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "21",
+    "eligible": true,
+    "id": "luigi/21",
+    "project": "luigi",
+    "rank": "38fcafcce59800e2f8a1a969e95c44d72a864559cb0a9040c124655cc84be989",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "12",
+    "eligible": true,
+    "id": "luigi/12",
+    "project": "luigi",
+    "rank": "8899882d8d044891fe0698ce73212770ade1d59fe2a7986efcc32a7d546fd9a5",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "29",
+    "eligible": true,
+    "id": "luigi/29",
+    "project": "luigi",
+    "rank": "4dd7f91b96f5cfd390949265b455ba33cfe703ef91f0cf6a8fa0fcadb66a7ecf",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "25",
+    "eligible": true,
+    "id": "luigi/25",
+    "project": "luigi",
+    "rank": "9860c4d681a7d100654a5f9e0c1c00fedbc1e2d30c70072870ac20142c151bd9",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "17",
+    "eligible": true,
+    "id": "luigi/17",
+    "project": "luigi",
+    "rank": "e00f365bfae7066a1e139837509dff4b008b7f7fd2f220dc47e6901613d456d2",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "16",
+    "eligible": true,
+    "id": "luigi/16",
+    "project": "luigi",
+    "rank": "97b70aa81956ef851d8ec8c50f6844832479075c1f656ab3a689818a63f0c43a",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "11",
+    "eligible": true,
+    "id": "luigi/11",
+    "project": "luigi",
+    "rank": "4867ccff59be937708ca09b877a6e51ecd58a8bd514d11da9ee35c391d4a5319",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "3",
+    "eligible": true,
+    "id": "luigi/3",
+    "project": "luigi",
+    "rank": "8fa7253f69277621d128e9f2daf43be4d57b8a4b133f2342631b95d9e11b5edf",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "31",
+    "eligible": true,
+    "id": "luigi/31",
+    "project": "luigi",
+    "rank": "cc4c14581cb458ca5aef13429e61600833a93a4876a7597d2249cdd244bf6ff0",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "8",
+    "eligible": true,
+    "id": "luigi/8",
+    "project": "luigi",
+    "rank": "3d23e19639a05b3a1e305898ad251d3a275af856c02c9aea377b726a76e6c8bc",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "2",
+    "eligible": true,
+    "id": "luigi/2",
+    "project": "luigi",
+    "rank": "e4e7b87e2003fe2f0400e27fef1ca7d0571c2a0385866c7beea00a1c0f59fc5b",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "28",
+    "eligible": true,
+    "id": "luigi/28",
+    "project": "luigi",
+    "rank": "e561de5c2b1c9a3a4aa2d94397c489f36f0f90e26aaf2a5b0e63ecf857ace749",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "15",
+    "eligible": true,
+    "id": "luigi/15",
+    "project": "luigi",
+    "rank": "90686ba07308ac6146c78a0419656e8496c62c63193b82ba4f6f7f7a4901fea4",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "19",
+    "eligible": true,
+    "id": "luigi/19",
+    "project": "luigi",
+    "rank": "e61acb7f161ad07e1998ac6f531dca27c3bffcbe01996c9ee7c09e6faba2634d",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "27",
+    "eligible": true,
+    "id": "luigi/27",
+    "project": "luigi",
+    "rank": "c052e358c1e958377f30b1db5b54e5cdc03eaa6315ecb100769d9566f6d4b7a1",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "24",
+    "eligible": true,
+    "id": "luigi/24",
+    "project": "luigi",
+    "rank": "a58e81129faf100391822a54220e524117146fe50b23abf899be9447ecf54545",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "30",
+    "eligible": true,
+    "id": "luigi/30",
+    "project": "luigi",
+    "rank": "41707ce11999f1df073cb00917f1980681dd7708e2aff02a96d5172f821cdd95",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "22",
+    "eligible": true,
+    "id": "luigi/22",
+    "project": "luigi",
+    "rank": "8e1a76be46885c522aa4d14f0c4b1e31553ff7457c8986b318df2f873247947a",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "33",
+    "eligible": true,
+    "id": "luigi/33",
+    "project": "luigi",
+    "rank": "711f40b4d062a55fcf3da1978e9ee6512839f1c139d3b66e295758fef13d2b84",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "5",
+    "eligible": true,
+    "id": "luigi/5",
+    "project": "luigi",
+    "rank": "bb3cf0c5e9509f9a8aa9a0014f11c9e842b9b1ebfcf33008e80fe0fa1cf813a7",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "13",
+    "eligible": true,
+    "id": "luigi/13",
+    "project": "luigi",
+    "rank": "da709e006c4c7d29c64de8c57bdf7d882956c2b7323b66ac1c7c090adf145d26",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "18",
+    "eligible": true,
+    "id": "luigi/18",
+    "project": "luigi",
+    "rank": "2b1cc8fe552fa4c99e324d599580f2911cb73992fb21ebd5143640801c4a049e",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "26",
+    "eligible": true,
+    "id": "luigi/26",
+    "project": "luigi",
+    "rank": "0e0f9ef7d118f2dcd22adc7b765489f746d6cd51aa1fd0e71681fd19780d8480",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "32",
+    "eligible": true,
+    "id": "luigi/32",
+    "project": "luigi",
+    "rank": "4c95ecfd92abefcaafe02d2452b008ecb9b2c36118b269e8609765e458e82b92",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "20",
+    "eligible": true,
+    "id": "luigi/20",
+    "project": "luigi",
+    "rank": "ed7e0a25dd86da00cdc0d28518e77d03451ea634dc018e8f5689d315a72dd520",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "4",
+    "eligible": true,
+    "id": "luigi/4",
+    "project": "luigi",
+    "rank": "b082d6b28cd56e45ffaf00f00e10396864cfc90490ba4fa0bc1db72a46caa600",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "14",
+    "eligible": true,
+    "id": "luigi/14",
+    "project": "luigi",
+    "rank": "28f2175d623c2463cb27ad0cee51fd6141b48c220e3e173cad5b34ed9d357cd9",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "9",
+    "eligible": true,
+    "id": "luigi/9",
+    "project": "luigi",
+    "rank": "594e3c34cb5d13d26ba4e42366b588e1a2a87063c9f9130d12b30fd3230642b4",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "7",
+    "eligible": true,
+    "id": "luigi/7",
+    "project": "luigi",
+    "rank": "3ccbb7a14ce79c731dac7d3b1c0813fdac28fd0d2a4dd258eb6f60d3bce3eab9",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "6",
+    "eligible": true,
+    "id": "luigi/6",
+    "project": "luigi",
+    "rank": "2f090b837a3e728e722d8428fc692d23afc04361bf028621b691ba8c7d852a32",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "10",
+    "eligible": false,
+    "id": "matplotlib/10",
+    "project": "matplotlib",
+    "rank": "a842c8e41efeac634a703e3c73f681d0b537991ffd0493ce12902dce757ab021",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "19",
+    "eligible": false,
+    "id": "matplotlib/19",
+    "project": "matplotlib",
+    "rank": "098519b708d42aca99602bc0db5e192842e19f2fb0ac259fb3e77e413b2456ca",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "14",
+    "eligible": false,
+    "id": "matplotlib/14",
+    "project": "matplotlib",
+    "rank": "1ddf915e1fb87e6cf5c65cc95873285cd75968b3364374e7b59abf053f0ce843",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "7",
+    "eligible": true,
+    "id": "matplotlib/7",
+    "project": "matplotlib",
+    "rank": "779e4d01e6cddfdc4721597178dcad0ca11aba27916bc685c878cb136cef2b74",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "1",
+    "eligible": true,
+    "id": "matplotlib/1",
+    "project": "matplotlib",
+    "rank": "766ce21a0ad5535732643a328d2b65b3a675218d9bd36612ce957ed5639a9d0e",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "3",
+    "eligible": true,
+    "id": "matplotlib/3",
+    "project": "matplotlib",
+    "rank": "168e11dc99468663010a1b7fc9651370f5d8a01d06790075f06e49982479ae1e",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "8",
+    "eligible": false,
+    "id": "matplotlib/8",
+    "project": "matplotlib",
+    "rank": "ec7e0a9a7bb265c6132781f25dceff94c093b8743f5f4759e5701cd37c2141c9",
+    "reason": "non_exact_target_or_unsupported_arguments"
+  },
+  {
+    "bug_id": "23",
+    "eligible": true,
+    "id": "matplotlib/23",
+    "project": "matplotlib",
+    "rank": "cae0fbe590e438705114a1a52a125ed88ff1a6b672868ca8178e1b0990ceb16c",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "20",
+    "eligible": true,
+    "id": "matplotlib/20",
+    "project": "matplotlib",
+    "rank": "4f465d759b454bece111ff6ad88f92e9b258aee0c2f0a7131c9e3a431fe7041a",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "5",
+    "eligible": true,
+    "id": "matplotlib/5",
+    "project": "matplotlib",
+    "rank": "04ff8d65d6de6a96b1328c0e4b37264e01a62e35ca0a8c81b34fa67fcb759456",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "18",
+    "eligible": true,
+    "id": "matplotlib/18",
+    "project": "matplotlib",
+    "rank": "ede1e3a0ee4337f769896e91c8565afbd0143b0e3839ca65d709cb69ad70da9e",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "17",
+    "eligible": true,
+    "id": "matplotlib/17",
+    "project": "matplotlib",
+    "rank": "1ed26071035cfadd6bab284ac02a7bc40f72377a5bc1eaf0ed356763530d37b9",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "25",
+    "eligible": true,
+    "id": "matplotlib/25",
+    "project": "matplotlib",
+    "rank": "072b2df0d7efd01fbbdadf903be2a4a13fc2d04081bf7ed691e32092d6da17c3",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "29",
+    "eligible": true,
+    "id": "matplotlib/29",
+    "project": "matplotlib",
+    "rank": "871aebf465c9d1f8059662aab4972cd484bb74682ce15ccf9aee439ccd069cd0",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "11",
+    "eligible": true,
+    "id": "matplotlib/11",
+    "project": "matplotlib",
+    "rank": "4d1cc409fdc59264f9d8ec252d0125dfdfd8075737907981e85c068b68a092d8",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "21",
+    "eligible": true,
+    "id": "matplotlib/21",
+    "project": "matplotlib",
+    "rank": "45230ced17cecfe9e26450aea82fe94429c728239d8523736c4ede817391ec02",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "9",
+    "eligible": true,
+    "id": "matplotlib/9",
+    "project": "matplotlib",
+    "rank": "fbebf40ab6f4709f2e57cf13d05c69794ee000bc6701f61f43d8a33fe5c0c859",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "22",
+    "eligible": true,
+    "id": "matplotlib/22",
+    "project": "matplotlib",
+    "rank": "5796c6753b5d14b8615e344c18241f6167f12a377394a1f62690820985f77e22",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "15",
+    "eligible": true,
+    "id": "matplotlib/15",
+    "project": "matplotlib",
+    "rank": "768ada353e9a150901ed6ad06ecb4ed7ef9da49d9d95d99bd293666ff53441c7",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "26",
+    "eligible": true,
+    "id": "matplotlib/26",
+    "project": "matplotlib",
+    "rank": "5f4694c074ef53fd530ee0ae0b6a5b6695d7e6bafd7acfaa8da3d37bf5a4b41d",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "28",
+    "eligible": true,
+    "id": "matplotlib/28",
+    "project": "matplotlib",
+    "rank": "06a37e8b34d19b35b74999dd9b3a0722ddbb417874731a77222033da7883487a",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "24",
+    "eligible": true,
+    "id": "matplotlib/24",
+    "project": "matplotlib",
+    "rank": "95d1edadbbdd1130a39562ab0af9c170940f876ad326a8ef6dd49061264746f8",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "2",
+    "eligible": true,
+    "id": "matplotlib/2",
+    "project": "matplotlib",
+    "rank": "75dbc63245fe0d5f33bcd9f2b3f8146358a44ef6913154f0fd26ee9091bce624",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "13",
+    "eligible": true,
+    "id": "matplotlib/13",
+    "project": "matplotlib",
+    "rank": "3547339dfeaaf3113067febf59978c2b8b2890a67e3e21bb8397da11f02f2897",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "16",
+    "eligible": true,
+    "id": "matplotlib/16",
+    "project": "matplotlib",
+    "rank": "f9ee3edfd1a974d12664927c46b64f284014142b144f72807ca5fe53feccd844",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "6",
+    "eligible": true,
+    "id": "matplotlib/6",
+    "project": "matplotlib",
+    "rank": "9fbf610772227526d97509b9825cae93bda88650e8a36fade7326560c1386d81",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "30",
+    "eligible": true,
+    "id": "matplotlib/30",
+    "project": "matplotlib",
+    "rank": "a3588c045267b8dbfab38385d46c45de6b7c761a972edec8c2e8eb515ec848d8",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "4",
+    "eligible": true,
+    "id": "matplotlib/4",
+    "project": "matplotlib",
+    "rank": "e8e0f50ce7bb71dc966ce0e6a642ca9364f6dff6d8bdaea52044810117db6ef6",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "12",
+    "eligible": true,
+    "id": "matplotlib/12",
+    "project": "matplotlib",
+    "rank": "0f6a7be6f88c2e6ae14a27b36fefb1e4424f0b8eacb1242acaaa6e1834732aa9",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "27",
+    "eligible": true,
+    "id": "matplotlib/27",
+    "project": "matplotlib",
+    "rank": "0c32a1293e1d9f9bcb322bd0e9ab056834e0e7e2decd85e33b2049c65f631182",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "42",
+    "eligible": false,
+    "id": "pandas/42",
+    "project": "pandas",
+    "rank": "ddcd8226e7f4aacaa7a5eb8553a3135ce2f35e30de6150dbf666c3998ee5d47a",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "96",
+    "eligible": false,
+    "id": "pandas/96",
+    "project": "pandas",
+    "rank": "9e2e6957115ea13820c7706fae0c796a48b27d792eb5c65758c01a7cbb86ca50",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "45",
+    "eligible": false,
+    "id": "pandas/45",
+    "project": "pandas",
+    "rank": "65987e1a09ddbfff7ada354ee97c742adf4419cb0f08335ac2d50a1ab1317f21",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "10",
+    "eligible": false,
+    "id": "pandas/10",
+    "project": "pandas",
+    "rank": "004d356e2b0285985e717f307e0f51c9e2ca25f968158ba3d318d543362ee383",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "69",
+    "eligible": false,
+    "id": "pandas/69",
+    "project": "pandas",
+    "rank": "629c3c7be2475099f36866881c097e017fbe3caec141bc61bf5ff6f43f9cabcf",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "46",
+    "eligible": false,
+    "id": "pandas/46",
+    "project": "pandas",
+    "rank": "e22e41e6654b70e71221d319583937f8d70df654b7c2eb880b638bf6015e32d0",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "24",
+    "eligible": false,
+    "id": "pandas/24",
+    "project": "pandas",
+    "rank": "9590c7ccfd4ed381bab2cd13a2699442fcfaf6531907f60fcd7d4933717e542e",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "22",
+    "eligible": false,
+    "id": "pandas/22",
+    "project": "pandas",
+    "rank": "72c45585a09081fb76d6f04646f0da999903aaafecbb9f9f7aadac14964d2df2",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "146",
+    "eligible": false,
+    "id": "pandas/146",
+    "project": "pandas",
+    "rank": "b0f9f0cc372010ac9409e480f1e623574baddd8886ebc4bb4882d25721a95f40",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "14",
+    "eligible": false,
+    "id": "pandas/14",
+    "project": "pandas",
+    "rank": "6492989899545570c7b6b61ab45723de253c0de12bb3c010043b205aa94d0d02",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "39",
+    "eligible": false,
+    "id": "pandas/39",
+    "project": "pandas",
+    "rank": "101847d5b212af3ae56fb773fbe150d3cb3401f448d54583349a04dc492e2396",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "26",
+    "eligible": false,
+    "id": "pandas/26",
+    "project": "pandas",
+    "rank": "7f92ba36fc269f9bec9fa3818dd6eaebcfc943b089c7ebce270a4ac36e81ee75",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "28",
+    "eligible": false,
+    "id": "pandas/28",
+    "project": "pandas",
+    "rank": "6ea1e4473b88ceffc44f449cbbbf7e15646e3aa9bb4eb5952e13737bb65c8f2b",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "54",
+    "eligible": false,
+    "id": "pandas/54",
+    "project": "pandas",
+    "rank": "7fdb5cf8e0033449541089d386e3305f67809d5f7c4810edd3c9e8453f92e239",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "95",
+    "eligible": false,
+    "id": "pandas/95",
+    "project": "pandas",
+    "rank": "77ba69e8174e6895f86ee2e442d69c88dfc3684ba476aa95a23d24227f5336ce",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "108",
+    "eligible": false,
+    "id": "pandas/108",
+    "project": "pandas",
+    "rank": "196cf25128bec6dfc493c6fbac3e511afa229205defe7c3a4202cc2bf02bf59c",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "106",
+    "eligible": false,
+    "id": "pandas/106",
+    "project": "pandas",
+    "rank": "1dec0b5cdd7daf355e7060c7dd5ecbafd70f9b23196f8b16fbe2fdf192b0aad9",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "144",
+    "eligible": false,
+    "id": "pandas/144",
+    "project": "pandas",
+    "rank": "4651599be4ee0163a4f8495441ce11450b77a8b077de695c05e1ecefd824cc44",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "150",
+    "eligible": false,
+    "id": "pandas/150",
+    "project": "pandas",
+    "rank": "7ba1bc5b26c9e4b2d565b4e7e126dd693ac9c02a975249453e60760222a35347",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "77",
+    "eligible": false,
+    "id": "pandas/77",
+    "project": "pandas",
+    "rank": "bbb2bcad3a017fc39164f7b8ca4f5641d6559fa205b3d2c867431a971470edb8",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "17",
+    "eligible": false,
+    "id": "pandas/17",
+    "project": "pandas",
+    "rank": "2b3ed984d191101783bcb8ba30075978c66c506ea93920c098e3d38e2ded50ad",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "47",
+    "eligible": false,
+    "id": "pandas/47",
+    "project": "pandas",
+    "rank": "0b679220d93234eb0d59d5824be5fc61cd1cfc79c74ce9851809017f6cde3726",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "16",
+    "eligible": false,
+    "id": "pandas/16",
+    "project": "pandas",
+    "rank": "a0e75cb1f4f0799e3e4f9f8213cfcc2403e7f76a6f75041fd743572ed65640fa",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "130",
+    "eligible": false,
+    "id": "pandas/130",
+    "project": "pandas",
+    "rank": "c92f74105b2edbce6eed78f9279665a75c798ea277dfbe56ef1ced6a6d3fdeea",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "127",
+    "eligible": false,
+    "id": "pandas/127",
+    "project": "pandas",
+    "rank": "57f3561d3136afaa1c61f0b75c554e8ce9c7dc3b882e3a2b2646694df0cdea43",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "164",
+    "eligible": false,
+    "id": "pandas/164",
+    "project": "pandas",
+    "rank": "3cbc52680f42d68c0d7dcab44e195e77f16d521874c7dbc70cff584981fdfb57",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "36",
+    "eligible": false,
+    "id": "pandas/36",
+    "project": "pandas",
+    "rank": "32297125842543a892de8e3a5c0e5b3569483d675a59965cfc150945feea3f73",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "132",
+    "eligible": false,
+    "id": "pandas/132",
+    "project": "pandas",
+    "rank": "68e674d1f92f19ec10fb192fc585a3a401c7c91c16d3c249fe04e7c0f4c69a98",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "12",
+    "eligible": false,
+    "id": "pandas/12",
+    "project": "pandas",
+    "rank": "4aed21bddf0dfd52f0adf680f7805c1faeb6fc3a06825abdc813b3857b08a879",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "80",
+    "eligible": false,
+    "id": "pandas/80",
+    "project": "pandas",
+    "rank": "92a730573895ded0863195984ce13a13e5cb18db9d8b7e3af172116d69c061b5",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "89",
+    "eligible": false,
+    "id": "pandas/89",
+    "project": "pandas",
+    "rank": "f7148c9f096cd59fa765dba014e22c41f1620fb83bfb04276f207e300782e2b7",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "64",
+    "eligible": false,
+    "id": "pandas/64",
+    "project": "pandas",
+    "rank": "23467fb4e9a1378ee68ae7edb7eb5d6a767bc7535ebcbf62871bf833b900c696",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "4",
+    "eligible": false,
+    "id": "pandas/4",
+    "project": "pandas",
+    "rank": "e3958513275b9913a81782a78f21d8a04362a24532023b1ea0348253cfd0b812",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "153",
+    "eligible": false,
+    "id": "pandas/153",
+    "project": "pandas",
+    "rank": "07a11ec196dee21c6ae035fd3b34c107836e520bb891fc4cb855ff7968af1423",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "160",
+    "eligible": false,
+    "id": "pandas/160",
+    "project": "pandas",
+    "rank": "c9a5abdef7dbc1d0611eee3f0a997cef87704617e38e03dad62a2aaf92aa09ce",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "72",
+    "eligible": false,
+    "id": "pandas/72",
+    "project": "pandas",
+    "rank": "d21e60991571569bca366ec7753fb594d111ed1192ee5a8aab7b46cb8b0c403b",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "163",
+    "eligible": false,
+    "id": "pandas/163",
+    "project": "pandas",
+    "rank": "b18a4cd8dc8cc7346724f7df9e6f63861644ae760154d6480b37908526ac55b9",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "7",
+    "eligible": false,
+    "id": "pandas/7",
+    "project": "pandas",
+    "rank": "2504d309fdcb03660e4e7f4b051a1659857fb330b3d64125c91da759ca885260",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "107",
+    "eligible": false,
+    "id": "pandas/107",
+    "project": "pandas",
+    "rank": "b36abb7f929be1aba42a48f5017cf8e06113feda19557d366ba40d7774b8920c",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "55",
+    "eligible": false,
+    "id": "pandas/55",
+    "project": "pandas",
+    "rank": "a37ad4e65d308d6dd72468ad9ed741bdbcdd7ad3dc9459c3fb0f7b9d94459048",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "110",
+    "eligible": false,
+    "id": "pandas/110",
+    "project": "pandas",
+    "rank": "c9d73b5a239ce92194049042c810a9a35d3ccb10f2646ac17199eaf23230ad61",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "114",
+    "eligible": false,
+    "id": "pandas/114",
+    "project": "pandas",
+    "rank": "fb8abb277f430a34e4fc0f01aa379988009fe253876db82bd4fef123e0bce2d6",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "83",
+    "eligible": false,
+    "id": "pandas/83",
+    "project": "pandas",
+    "rank": "03b863a375beeba4226c459dd2c771655111396930ab8442af5c3daec8f5f079",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "117",
+    "eligible": false,
+    "id": "pandas/117",
+    "project": "pandas",
+    "rank": "3e0679318d7384913ea20cb30a98b066d12a884165dc3254d7db45b9d7d51bbd",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "1",
+    "eligible": false,
+    "id": "pandas/1",
+    "project": "pandas",
+    "rank": "37e03b5ee9b085930d044de97cd3020cc22d18034ad9a6523997fc933c675a08",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "87",
+    "eligible": false,
+    "id": "pandas/87",
+    "project": "pandas",
+    "rank": "368a19784b1e88f1ff294eef00e4f59dba75fddbc7abe0d978a85350588d8edb",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "115",
+    "eligible": false,
+    "id": "pandas/115",
+    "project": "pandas",
+    "rank": "46e19c2f9dd32f2f42535af90f6830c4297c7489cd2ad9ed100ac9c2da13d0f9",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "147",
+    "eligible": false,
+    "id": "pandas/147",
+    "project": "pandas",
+    "rank": "6dcdf00fc93833fe451e533af9b6a38e118f6a6bed7a0c2b5f38792c2cdf8a96",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "74",
+    "eligible": false,
+    "id": "pandas/74",
+    "project": "pandas",
+    "rank": "b79204ba821785df5921dd05936ce08c4b5d2e97bf7be13f3f9501b852e40079",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "23",
+    "eligible": false,
+    "id": "pandas/23",
+    "project": "pandas",
+    "rank": "c89d1272e91fd6c54769cf1caecb17f0fe6992c14c63b350474c1b6a8b6cd40e",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "32",
+    "eligible": false,
+    "id": "pandas/32",
+    "project": "pandas",
+    "rank": "dd88bcc0087818a35d9fe2ed89644e5e75f0eb7f581de46650fec1609b28b881",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "70",
+    "eligible": false,
+    "id": "pandas/70",
+    "project": "pandas",
+    "rank": "641019d548fef615c4ccec5dd15cce06ffc24ea4cddd377253cf944903d9d99a",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "90",
+    "eligible": false,
+    "id": "pandas/90",
+    "project": "pandas",
+    "rank": "f580600118914f627fb0e7b1893cf6a2257ff83a540a49f72fce7092e1c0841f",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "118",
+    "eligible": false,
+    "id": "pandas/118",
+    "project": "pandas",
+    "rank": "2d6c9cc6e2893087316799ce3042746938addbad04a60a95e1a2c6f72af0d5b4",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "167",
+    "eligible": false,
+    "id": "pandas/167",
+    "project": "pandas",
+    "rank": "c4c5bc6f53c770bbc0f8761ad7dd4756715a11b6d4ab8a98c6139a87820a4b34",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "51",
+    "eligible": false,
+    "id": "pandas/51",
+    "project": "pandas",
+    "rank": "4d62d661db8d5bd91d2908214ace0e9834b38375ec4e3e6a92f8ff1d4aac1b94",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "91",
+    "eligible": false,
+    "id": "pandas/91",
+    "project": "pandas",
+    "rank": "26c86b29e2d9f4ef61099a7bd1640fe1ba6426e2783cadde9efa875a975bc5bf",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "128",
+    "eligible": false,
+    "id": "pandas/128",
+    "project": "pandas",
+    "rank": "a73094a3f7d38dced734006ef5023386fca8a98306d2a763560245f179c138de",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "30",
+    "eligible": false,
+    "id": "pandas/30",
+    "project": "pandas",
+    "rank": "ab38a3de1f12efc9eeb20c3bc00d67a2322c92480805259937a2ae4a0554b73a",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "137",
+    "eligible": false,
+    "id": "pandas/137",
+    "project": "pandas",
+    "rank": "c47f4d168c554e7566d6a253434ef4dca1f21b57202e12a371608ca82921f617",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "152",
+    "eligible": false,
+    "id": "pandas/152",
+    "project": "pandas",
+    "rank": "4cb652122c14ce235cdd0166891f1db7fe5aa42872ac02666341d84ae79ee4a8",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "58",
+    "eligible": false,
+    "id": "pandas/58",
+    "project": "pandas",
+    "rank": "543079fe3efbc329ffa96f3db932194e49be01a8f6a3d309bc4533d5bbcfa0d3",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "40",
+    "eligible": false,
+    "id": "pandas/40",
+    "project": "pandas",
+    "rank": "8582ee29e88849d11d4bb64ba9e50723c1a6dbacf72ea57665a1dde5d8bbe735",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "113",
+    "eligible": false,
+    "id": "pandas/113",
+    "project": "pandas",
+    "rank": "da31926fd4ad4b3fe998a74895c28c4f64c3d1f793148d100348fdb6bdbc568a",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "116",
+    "eligible": false,
+    "id": "pandas/116",
+    "project": "pandas",
+    "rank": "ccdb4cd57469354f3c15b92bd7fe5986f184ae80b8de94f56d9081d1a48a3414",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "129",
+    "eligible": false,
+    "id": "pandas/129",
+    "project": "pandas",
+    "rank": "96cc00584bcd6225ae31fec623808a22d3340f56ea93f72e4049e5d2c1792c91",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "102",
+    "eligible": false,
+    "id": "pandas/102",
+    "project": "pandas",
+    "rank": "aa1ba73364c2211c56ab63b0b566ee67d4cba4cb069baf59c727df0df24d2ca4",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "31",
+    "eligible": false,
+    "id": "pandas/31",
+    "project": "pandas",
+    "rank": "bf06dd55f7b81c78a73e5a830591d2bb90753c37bb1855e0d9b620388fa05ffe",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "104",
+    "eligible": false,
+    "id": "pandas/104",
+    "project": "pandas",
+    "rank": "91a775c5653355e42b4ddc6faebddb8b3b817ac57a0bff8528d30922ebde6f02",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "8",
+    "eligible": false,
+    "id": "pandas/8",
+    "project": "pandas",
+    "rank": "3d3b2a0c5af5bbe614e3b4d9d63c8f3d0d9b2e3659237d6a814ea2ec0cb9b214",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "123",
+    "eligible": false,
+    "id": "pandas/123",
+    "project": "pandas",
+    "rank": "57fc7d31f5c6d1e5e0cc8a0b852bba37cecc922478392e8f6e4764a609f44f7f",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "138",
+    "eligible": false,
+    "id": "pandas/138",
+    "project": "pandas",
+    "rank": "2dd3628614760371d5b8fe0d0f0743380622b9d98d3e09cf0822a47c924cb203",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "139",
+    "eligible": false,
+    "id": "pandas/139",
+    "project": "pandas",
+    "rank": "b25d3cde1241df53c1285e954e4a8704e4cebe7f3b7f67d868ee0695ba7fc667",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "142",
+    "eligible": false,
+    "id": "pandas/142",
+    "project": "pandas",
+    "rank": "42365dcc974695e9a9aa92664c005416da2e9803eb5c843b4421fb132adf99dd",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "20",
+    "eligible": false,
+    "id": "pandas/20",
+    "project": "pandas",
+    "rank": "a5c9859f9aee6901248dbc742e32fe27fd988d11286092ea283ca7178ce13d4f",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "141",
+    "eligible": false,
+    "id": "pandas/141",
+    "project": "pandas",
+    "rank": "1c02f84ec1219897040ee78efca99ba970769cd1bc158534cd28637adbad07cd",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "131",
+    "eligible": false,
+    "id": "pandas/131",
+    "project": "pandas",
+    "rank": "9ac298920f8eeac04c8f6f58cb88f3701e93dbaf2b5eda0b452f63e2c2fff8be",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "60",
+    "eligible": false,
+    "id": "pandas/60",
+    "project": "pandas",
+    "rank": "c04d7ea7b24b722980afc23482140b67a8c667a397e8203b74a5093eb572ad25",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "151",
+    "eligible": false,
+    "id": "pandas/151",
+    "project": "pandas",
+    "rank": "f76fa0b68931b94a98fe06a632da05e36d4bed24f97ba05b7961e0a118495f6f",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "34",
+    "eligible": false,
+    "id": "pandas/34",
+    "project": "pandas",
+    "rank": "540a179b4e8b1fce5046b3734dd131cb9824dc0b2bde3e927545455dcc482e6d",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "133",
+    "eligible": false,
+    "id": "pandas/133",
+    "project": "pandas",
+    "rank": "0f1c0dc57faf0b4057626a4d777a29e9f4610ac35b52203f756229738758c089",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "112",
+    "eligible": false,
+    "id": "pandas/112",
+    "project": "pandas",
+    "rank": "9ac1052e3d932145cc57c94ce0af8dab16b2c2b69937c6b7f1d4b58acf0700dc",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "162",
+    "eligible": false,
+    "id": "pandas/162",
+    "project": "pandas",
+    "rank": "d0fc5ae6628a5321ae401c8304cf102435a9da3d801d8a1e47ca2233ee2b427e",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "43",
+    "eligible": false,
+    "id": "pandas/43",
+    "project": "pandas",
+    "rank": "4562ce802f7e761e6f7324475c9c02e50153a88c20012b98ad42616faf713354",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "79",
+    "eligible": false,
+    "id": "pandas/79",
+    "project": "pandas",
+    "rank": "8c9839c571aead58eb14b46596c25730e1433f130f3e04d537447c6791091cf1",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "38",
+    "eligible": false,
+    "id": "pandas/38",
+    "project": "pandas",
+    "rank": "0a81d52d662f0092ea69bcb65e95a4582f69b8c6fe739e6d4058617dae79a7c6",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "134",
+    "eligible": false,
+    "id": "pandas/134",
+    "project": "pandas",
+    "rank": "4d0f85ddcfa07632985d8214a3c0426b30d0f8c68dc7f1b373647e1c72ac48ef",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "59",
+    "eligible": false,
+    "id": "pandas/59",
+    "project": "pandas",
+    "rank": "28d219d2497c3fdb8297cca3953c9b8a61e6807c99f0575dbf1633e3ecfff24b",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "3",
+    "eligible": false,
+    "id": "pandas/3",
+    "project": "pandas",
+    "rank": "5ed221f2234a84fe83923f48d3b60ebf832bb32719a5ba099188d5d7c65f4bce",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "27",
+    "eligible": false,
+    "id": "pandas/27",
+    "project": "pandas",
+    "rank": "94659e4929647e796ae5c86b9f7f82b31cbb0b3bc2286732cd65b5f50d2a75e2",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "82",
+    "eligible": false,
+    "id": "pandas/82",
+    "project": "pandas",
+    "rank": "fae3b70735cdfd7d6119e5117c38e10af29af2797d57f83d3892ae5c9b84592e",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "13",
+    "eligible": false,
+    "id": "pandas/13",
+    "project": "pandas",
+    "rank": "54f9752c2474bfc5f66c5da4277876a8709f819c4f8b994956fbce502240829f",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "75",
+    "eligible": false,
+    "id": "pandas/75",
+    "project": "pandas",
+    "rank": "7fc2da2fffe74849c37e32e9695525f288ac2e79cb66bd059b49757049027fd6",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "66",
+    "eligible": false,
+    "id": "pandas/66",
+    "project": "pandas",
+    "rank": "c548b5dfdd1e0013218b7f45be46215b9c00cc210070380acacc970235b1c1fa",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "109",
+    "eligible": false,
+    "id": "pandas/109",
+    "project": "pandas",
+    "rank": "954181474263d14b2ceb43708d3c2cd516995372d1711346c8ceab84a83545cc",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "148",
+    "eligible": false,
+    "id": "pandas/148",
+    "project": "pandas",
+    "rank": "5e5ef8658d576a479978041fe116a097c9665ce55dc299372130943fcf021d33",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "44",
+    "eligible": false,
+    "id": "pandas/44",
+    "project": "pandas",
+    "rank": "c908f8c6e4b99f2e1db92fc96ccc51ed82c8a22f2f5752c84aafec6390e165fe",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "157",
+    "eligible": false,
+    "id": "pandas/157",
+    "project": "pandas",
+    "rank": "40a61baf6e5e7ec2234eb7e60728b248b53585bb8dc554b3788a6c524653d77c",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "11",
+    "eligible": false,
+    "id": "pandas/11",
+    "project": "pandas",
+    "rank": "17ea5b19ba7c9b0771c7ba0d54856a61b7d81f997044c0eb0f022c9035172aaa",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "25",
+    "eligible": false,
+    "id": "pandas/25",
+    "project": "pandas",
+    "rank": "c07f975625a2e83f4e05cd910557ec3c216785a1cd2218ae6461d7ebc903a8cb",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "124",
+    "eligible": false,
+    "id": "pandas/124",
+    "project": "pandas",
+    "rank": "f31df219c6ed057d369914ad29a52b15337741bcfd556006b2ffe3559a33a49e",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "88",
+    "eligible": false,
+    "id": "pandas/88",
+    "project": "pandas",
+    "rank": "827803a8639c15e8e753fe9654df2d231492f1db642a47f5b7167598d6933ed6",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "149",
+    "eligible": false,
+    "id": "pandas/149",
+    "project": "pandas",
+    "rank": "35791a19ee7719ede489f75bf778a6e06a3641a61da7adc55219307f6c5e965e",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "169",
+    "eligible": false,
+    "id": "pandas/169",
+    "project": "pandas",
+    "rank": "4d8472dbfe6588dcb073784091538da6260e498abdccd9599af8d1cd49918c29",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "156",
+    "eligible": false,
+    "id": "pandas/156",
+    "project": "pandas",
+    "rank": "a7c5a1620de6a15ab79f73cc2d0b454f2d482b785bf267a3e7671534494052bb",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "68",
+    "eligible": false,
+    "id": "pandas/68",
+    "project": "pandas",
+    "rank": "4772169fe08686954191aa6a9f16b94877d1c88a33ef2e0e3ca5c4ef90506975",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "140",
+    "eligible": false,
+    "id": "pandas/140",
+    "project": "pandas",
+    "rank": "6e9bad89f7d342f8534209e3b54f2ffdc0001c96009872a92c7102bda1607309",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "143",
+    "eligible": false,
+    "id": "pandas/143",
+    "project": "pandas",
+    "rank": "4aa96a6bde61ea1de7c16e2749f18aa5252de276ec81fca772c5e435330ae34f",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "73",
+    "eligible": false,
+    "id": "pandas/73",
+    "project": "pandas",
+    "rank": "6fc51ddbb3337bb5a73b06c084eeec88f12eb486a7b862112c0457f1a56d2669",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "94",
+    "eligible": false,
+    "id": "pandas/94",
+    "project": "pandas",
+    "rank": "2f2e0a8b0f8658e19384c626ce42823bb220bcc7d94461dbe7dc27cb431d60a5",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "100",
+    "eligible": false,
+    "id": "pandas/100",
+    "project": "pandas",
+    "rank": "605954b77169594009b62de8bed1f0dbc8312b021ecacc3dbf0f854936a9212c",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "78",
+    "eligible": false,
+    "id": "pandas/78",
+    "project": "pandas",
+    "rank": "a19cb734d67f8a3730d4fb0e3bcddbb886f22791ef7d215b0752688d756be4f8",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "71",
+    "eligible": false,
+    "id": "pandas/71",
+    "project": "pandas",
+    "rank": "365e2f2457514644d55974a73b9edb1eee10da4723936f793914184343425647",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "33",
+    "eligible": false,
+    "id": "pandas/33",
+    "project": "pandas",
+    "rank": "44d01bbca0f661f8a1445706d4ed7fa3fe3183316ac2868f758b8af3f71f3c26",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "135",
+    "eligible": false,
+    "id": "pandas/135",
+    "project": "pandas",
+    "rank": "acddbc80a1b92cdb0f777c836e1f88a962e25f0c46d6dec58efae3a2db0f29ef",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "125",
+    "eligible": false,
+    "id": "pandas/125",
+    "project": "pandas",
+    "rank": "4c5f42eff3f0358fd376655988f032b1403db1cb0f92b589612754c1a085d59c",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "119",
+    "eligible": false,
+    "id": "pandas/119",
+    "project": "pandas",
+    "rank": "f08bd57794552a2734fb6e8f145d6d42d580e6cfa02530aa52445263ce6ec9e9",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "57",
+    "eligible": false,
+    "id": "pandas/57",
+    "project": "pandas",
+    "rank": "eb03f848dc89e7eae0c0bef448a024f6c48be2c53abda8b8fe39d2eea6b01d0d",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "48",
+    "eligible": false,
+    "id": "pandas/48",
+    "project": "pandas",
+    "rank": "71e18d4705a74bd9afd37a63d236d50e5decaee2b96ea94b83d4ead2496b40f3",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "84",
+    "eligible": false,
+    "id": "pandas/84",
+    "project": "pandas",
+    "rank": "ebe6b1390f664032a8f7a5a33f6bff6ad07972a4031a2feaafe008e1b314d2f1",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "154",
+    "eligible": false,
+    "id": "pandas/154",
+    "project": "pandas",
+    "rank": "25f9df9141e628214471431a5f9ceebd85149c9782354c813cbafbf61c00b76c",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "103",
+    "eligible": false,
+    "id": "pandas/103",
+    "project": "pandas",
+    "rank": "6944bc7082b9a58c2b09e218348525b30dc70db379853841ba0018e7c7e4bd1c",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "19",
+    "eligible": false,
+    "id": "pandas/19",
+    "project": "pandas",
+    "rank": "bf11fd4a0361736c34748412e331e92277ddc3ff44c9e6c633e8df3ad819f61e",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "97",
+    "eligible": false,
+    "id": "pandas/97",
+    "project": "pandas",
+    "rank": "64910fb854ff58d29ae357e05ef25b03007088f6d30f65144360f558f797413a",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "15",
+    "eligible": false,
+    "id": "pandas/15",
+    "project": "pandas",
+    "rank": "d0df0081d7b74dcc35616ee224b80e692ac77e2f603bcfa0dc7a3436a5746f56",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "121",
+    "eligible": false,
+    "id": "pandas/121",
+    "project": "pandas",
+    "rank": "80c34a7b8b5b78f2953aefb6c298490e781bc729f11a9258863a7fcd29e71b33",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "165",
+    "eligible": false,
+    "id": "pandas/165",
+    "project": "pandas",
+    "rank": "71c48e8d550e7118e918be21611f8f262550e3f6db287808cc2405a62657f2b6",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "120",
+    "eligible": false,
+    "id": "pandas/120",
+    "project": "pandas",
+    "rank": "b1c4f931b00817479331bb7116c893073858335ea03aa475518649fa56988d48",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "101",
+    "eligible": false,
+    "id": "pandas/101",
+    "project": "pandas",
+    "rank": "99c4789f1d9b928446b04f39187f225b926a82bdeb71ca084d2149e4eb951608",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "41",
+    "eligible": false,
+    "id": "pandas/41",
+    "project": "pandas",
+    "rank": "1005e7d48159cccc869b8515a73adbf9bc2cef4644b16d533dc8a164b626c587",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "61",
+    "eligible": false,
+    "id": "pandas/61",
+    "project": "pandas",
+    "rank": "a9932c50456709a2c438306125a181fe6769f7948066e1767cf7b454587ebea5",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "105",
+    "eligible": false,
+    "id": "pandas/105",
+    "project": "pandas",
+    "rank": "fc2542f7a3f1d967dea9ea7bd2864755371742a9165cf3381d4af446f556eca1",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "63",
+    "eligible": false,
+    "id": "pandas/63",
+    "project": "pandas",
+    "rank": "7723c849668f9322499c2f837bf87073831d1f92676afa8cbb5b248094c842c5",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "85",
+    "eligible": false,
+    "id": "pandas/85",
+    "project": "pandas",
+    "rank": "7cdb76b43cdf778ed7c6f43e18357e02cb61a9a343e01fc7e7e30f158e5a9a5b",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "98",
+    "eligible": false,
+    "id": "pandas/98",
+    "project": "pandas",
+    "rank": "746e04a2f5b7480ee2728a788f9edad23d1b0cc3ab666ed38242b67dad30c4ee",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "92",
+    "eligible": false,
+    "id": "pandas/92",
+    "project": "pandas",
+    "rank": "ccfaba9b7ce96b055005bf82bc57b088fca5344e6b4f334ff1dd891d2edffb14",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "18",
+    "eligible": false,
+    "id": "pandas/18",
+    "project": "pandas",
+    "rank": "9294c22e512b5b99cc055de7905b7d597a8288f9b735384660dcf239ec068f0b",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "126",
+    "eligible": false,
+    "id": "pandas/126",
+    "project": "pandas",
+    "rank": "65ac8f9ac40a40b6d4d860bf0347298bce5b56d3f81b9db3a49d28fa091a7fdd",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "168",
+    "eligible": false,
+    "id": "pandas/168",
+    "project": "pandas",
+    "rank": "edfa97f5f754da31000c8395213f7ee9de4d485a13ce0df57b2c1acdfabf4dea",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "161",
+    "eligible": false,
+    "id": "pandas/161",
+    "project": "pandas",
+    "rank": "d24f721703bf03e74c048e9035d00947a26c606c67786e753422f72b41bf09a5",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "49",
+    "eligible": false,
+    "id": "pandas/49",
+    "project": "pandas",
+    "rank": "4f2e8ee1f5db0e905a473d24dd331d0691ef5a5b6a00acf24129c6326892b794",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "52",
+    "eligible": false,
+    "id": "pandas/52",
+    "project": "pandas",
+    "rank": "6f4bb19776aefe89a989601c147fd25dc75ccbb8739b72ec5e90968ca211dfc1",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "93",
+    "eligible": false,
+    "id": "pandas/93",
+    "project": "pandas",
+    "rank": "fd83b3fd7f5d0364c68c0b2a71d7881ab51570cd1b18a3a7b721c04cc8e183df",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "122",
+    "eligible": false,
+    "id": "pandas/122",
+    "project": "pandas",
+    "rank": "f92286db32c5a8bb6373b35c16b2d071849cbaafdb9f6bcfad931c779b1b3810",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "5",
+    "eligible": true,
+    "id": "pandas/5",
+    "project": "pandas",
+    "rank": "8a9492c13e0535418ab32acc8cb185d4c97eb9c3fcf0f48afe48a8d84cd37f40",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "81",
+    "eligible": false,
+    "id": "pandas/81",
+    "project": "pandas",
+    "rank": "8a6e26852c44f89bac0dac6697f81a7530e9587d692772e51898e2f55dc04962",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "136",
+    "eligible": false,
+    "id": "pandas/136",
+    "project": "pandas",
+    "rank": "a079acff62e576d04bec34fddccef919b08746daae2c2cb5495a6d6b66520d2e",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "53",
+    "eligible": false,
+    "id": "pandas/53",
+    "project": "pandas",
+    "rank": "5fbd31fdb81281ebfcf45676c7f71935178e7b35ff77817850f6868cb6d84daf",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "35",
+    "eligible": false,
+    "id": "pandas/35",
+    "project": "pandas",
+    "rank": "928d2ad2f0bd2e1f234182e55c2b17ebcb0bcf475ce8930eff72dfd60a7a7e64",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "29",
+    "eligible": false,
+    "id": "pandas/29",
+    "project": "pandas",
+    "rank": "e10e313fc4de1f92217320ae07881fb3dc0cd7d5d0a991b40061e51eb2c0afd3",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "56",
+    "eligible": false,
+    "id": "pandas/56",
+    "project": "pandas",
+    "rank": "5bc2f8d995e325819bdaa26c7a7fcaec716d662dd262ff6e6f14faff8352e82b",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "155",
+    "eligible": false,
+    "id": "pandas/155",
+    "project": "pandas",
+    "rank": "fd2316e885b5464b0ae12072162bf59edb54dbb63f7771e81077fd29cb35b46e",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "2",
+    "eligible": false,
+    "id": "pandas/2",
+    "project": "pandas",
+    "rank": "902a972c48c9311a3dbdc89a5f9bd5a216e2a6e7c63080fb7a11e657a8fce3b0",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "67",
+    "eligible": false,
+    "id": "pandas/67",
+    "project": "pandas",
+    "rank": "840469ed8c98ee4d06e26f8aa11b4b93aaa065412e20f5a81f420a0fb9de7616",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "145",
+    "eligible": false,
+    "id": "pandas/145",
+    "project": "pandas",
+    "rank": "ab607338c5d815325b54d29111b8dabf04f341f8043fd53a48aa641990d1811c",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "158",
+    "eligible": false,
+    "id": "pandas/158",
+    "project": "pandas",
+    "rank": "d688cb8b50d5549a1903cd0406756b1376712b18de156e9b78b767e659a8513c",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "65",
+    "eligible": false,
+    "id": "pandas/65",
+    "project": "pandas",
+    "rank": "378a09aca4fdc8c07ed274a91440ae2b8ff1e848477e69dbbd1d5ecc05ab1fc5",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "9",
+    "eligible": false,
+    "id": "pandas/9",
+    "project": "pandas",
+    "rank": "017064f9a6c3aaeee21b306e3dc1ede54186486048ae2cb467002d15031690d0",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "159",
+    "eligible": false,
+    "id": "pandas/159",
+    "project": "pandas",
+    "rank": "77da3f8ebfcfab3837ef0a0fdea71cdbf1b642e8f6400a16a3e3424ea759e5ca",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "50",
+    "eligible": false,
+    "id": "pandas/50",
+    "project": "pandas",
+    "rank": "1869cea7c8e9ec8c97ddaf3147bcdf4ae52d06f0899a15b0307cd2f2262327b9",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "166",
+    "eligible": false,
+    "id": "pandas/166",
+    "project": "pandas",
+    "rank": "8e06ecc9ae70bbe256292462527f6e1a9157c945f31056ac273482f9951f9e4c",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "76",
+    "eligible": false,
+    "id": "pandas/76",
+    "project": "pandas",
+    "rank": "af4a7448cc061aa44ed933d5fd661819e222a3975b3400150a2a3a11487fe108",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "62",
+    "eligible": false,
+    "id": "pandas/62",
+    "project": "pandas",
+    "rank": "9fd1bbbdb51bc0b32bf140af8d4400c33dfc9e6618b322a4752eeff37c0f45a6",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "37",
+    "eligible": false,
+    "id": "pandas/37",
+    "project": "pandas",
+    "rank": "5e551b80630cb612f5df2bdef3407193d241aae623a8009dcaea8215b5452ab8",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "86",
+    "eligible": false,
+    "id": "pandas/86",
+    "project": "pandas",
+    "rank": "c3dcc445a66313ee38627bfbbb6a2e3d6034952b2135f65fafffb7b72c086b54",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "111",
+    "eligible": false,
+    "id": "pandas/111",
+    "project": "pandas",
+    "rank": "3b3f467b9cb14b951622bdb3af07b9d844c9ba9ba3e869a4bca02a9efea52fc6",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "99",
+    "eligible": false,
+    "id": "pandas/99",
+    "project": "pandas",
+    "rank": "85fe80ac7a6c3f1f76212a3facfe3b4df3a9c63b15c6c37027d06be6ed1458ff",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "21",
+    "eligible": false,
+    "id": "pandas/21",
+    "project": "pandas",
+    "rank": "4e95ead055682b97e231cd76f5794078cc23f4402479910884375059643aec4e",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "6",
+    "eligible": false,
+    "id": "pandas/6",
+    "project": "pandas",
+    "rank": "f46783378c1067e5e32f87070acc7d0825a9ba4170b067bcc832d2c3a79854e7",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "1",
+    "eligible": false,
+    "id": "PySnooper/1",
+    "project": "PySnooper",
+    "rank": "857f362e4934a88c6b99465c5b4c4d592708a3b76a6944f2cdb1749ad5216353",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "3",
+    "eligible": false,
+    "id": "PySnooper/3",
+    "project": "PySnooper",
+    "rank": "4174743da8021d345c3e32307e09cb75c9d8e0c9b208fa64a6e77119d106a8c4",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "2",
+    "eligible": false,
+    "id": "PySnooper/2",
+    "project": "PySnooper",
+    "rank": "0fc7e8f8ec5bdf903fc5a52dfef2b697aea0eeb9b2f1b56d745a96a72c4dbd4c",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "4",
+    "eligible": false,
+    "id": "sanic/4",
+    "project": "sanic",
+    "rank": "b7e5cc204cf447a08bf03e930143b354394ef27d3dde5a49b59efc4df7d6ef60",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "1",
+    "eligible": false,
+    "id": "sanic/1",
+    "project": "sanic",
+    "rank": "058bb622414d68336015a571e24183f15bf0a5dc50a52c4cbb46ad395a932d53",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "2",
+    "eligible": false,
+    "id": "sanic/2",
+    "project": "sanic",
+    "rank": "f3d6899d7b54946780a05a6d82e39f67b6e951f7135b287fd17bae1e87ee14ef",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "5",
+    "eligible": true,
+    "id": "sanic/5",
+    "project": "sanic",
+    "rank": "24a97105cfe135b2eb314286ff364cad29ea27ad90f1d83c96e408f9f656b31c",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "3",
+    "eligible": true,
+    "id": "sanic/3",
+    "project": "sanic",
+    "rank": "898bfe5c11c49d7b39cc9fabea91a6986023c3209c48267fd5716f72b20059e9",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "10",
+    "eligible": false,
+    "id": "scrapy/10",
+    "project": "scrapy",
+    "rank": "640cdadf959a38796d33d12ffa6d6f3c2d3abcb969f1a9d0851938f2007a8397",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "3",
+    "eligible": false,
+    "id": "scrapy/3",
+    "project": "scrapy",
+    "rank": "07614f2de5deaac2e1bae038ca97d319b50db1a06b312432f289302ae1f9e6f2",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "4",
+    "eligible": false,
+    "id": "scrapy/4",
+    "project": "scrapy",
+    "rank": "12385691246ddb5e7f9105096019f1a92d48696263c14006a35d0284088dcf56",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "1",
+    "eligible": true,
+    "id": "scrapy/1",
+    "project": "scrapy",
+    "rank": "94c6c22cff73ffb6c976d04e790800807183655b97ad18893f229b1e02c8b97e",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "38",
+    "eligible": true,
+    "id": "scrapy/38",
+    "project": "scrapy",
+    "rank": "c7093e4947788f8cef97749387cc7682092bf95e93210ab66155279791494710",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "13",
+    "eligible": true,
+    "id": "scrapy/13",
+    "project": "scrapy",
+    "rank": "e8f5f99ea72e8615cc451b4e94496c5ce847faf111dac3a0c5633383574f4ab1",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "21",
+    "eligible": true,
+    "id": "scrapy/21",
+    "project": "scrapy",
+    "rank": "320a0304c82f2b90d8b29d9c79ffa20e1df9315fa315dc7614865935826101a2",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "14",
+    "eligible": true,
+    "id": "scrapy/14",
+    "project": "scrapy",
+    "rank": "a9d86777c706500fdd8f8f77cb47a56aa774b93324fd69332a1b5dfacf2918ee",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "39",
+    "eligible": true,
+    "id": "scrapy/39",
+    "project": "scrapy",
+    "rank": "5d5da00a9036c2ee8bef8414a4f3cd67fbb0ae044072ca240070467cf267b1e9",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "16",
+    "eligible": true,
+    "id": "scrapy/16",
+    "project": "scrapy",
+    "rank": "e980ce480fef6f3d61c89523543bd88bc8c4311bebb545b14cd3853791a231f5",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "9",
+    "eligible": true,
+    "id": "scrapy/9",
+    "project": "scrapy",
+    "rank": "6d3586dfe04f57e8dbb426e35d045494f7ee6ac77031ce90ed8211a31ef9d466",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "36",
+    "eligible": true,
+    "id": "scrapy/36",
+    "project": "scrapy",
+    "rank": "d4787b3054c4eec2f14a7bac631d2aefe30f53f89ef7b4fe47759713f1d86df5",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "20",
+    "eligible": true,
+    "id": "scrapy/20",
+    "project": "scrapy",
+    "rank": "f22f890bb2350c35d5aa74f2242a9fed869e248b82eff72da4389f064a6f362d",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "28",
+    "eligible": true,
+    "id": "scrapy/28",
+    "project": "scrapy",
+    "rank": "b913788e2050056a096c5a2fead242ffe643a4d298fdeaf520632d9565856000",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "30",
+    "eligible": true,
+    "id": "scrapy/30",
+    "project": "scrapy",
+    "rank": "b7455592c323893cf7e2b4c39c475c9cf9ebe4d31ed0743d2c5608250b5efa6d",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "8",
+    "eligible": true,
+    "id": "scrapy/8",
+    "project": "scrapy",
+    "rank": "3d8fcdb8f6fddd4c846694e63182caf087549e35ec3284d8bb94a5bda27f404a",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "17",
+    "eligible": true,
+    "id": "scrapy/17",
+    "project": "scrapy",
+    "rank": "a89e6d3deb45ca9e96f7ebbe352051aaa88132090dcae9522093514bac831cba",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "29",
+    "eligible": true,
+    "id": "scrapy/29",
+    "project": "scrapy",
+    "rank": "cddc14bde7357367a65ebab6efd5baeac2c87a8f70e76e2fd5b6d04ee605e232",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "34",
+    "eligible": true,
+    "id": "scrapy/34",
+    "project": "scrapy",
+    "rank": "849a2e795898c2acb75a30ef1ff855526a55b456ff558993b677ef7e176799d8",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "26",
+    "eligible": true,
+    "id": "scrapy/26",
+    "project": "scrapy",
+    "rank": "6e42dd3c103c702e5f792c03a2995e81a25d1046f94b84eb77042dc516f6daad",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "7",
+    "eligible": true,
+    "id": "scrapy/7",
+    "project": "scrapy",
+    "rank": "98e82d1cd1b3cc7ef375f0ad346ad07c7d99572e3e8f0fb0e8c69d854a34455e",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "18",
+    "eligible": true,
+    "id": "scrapy/18",
+    "project": "scrapy",
+    "rank": "edea853040f9722e69f1bf4b78b0bc6f3826f3aa40d53e28f37b1897d660c14d",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "24",
+    "eligible": true,
+    "id": "scrapy/24",
+    "project": "scrapy",
+    "rank": "8396a21454fd446a862e37b82ee894026165c79ae806bf53c582169f98e3ede0",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "6",
+    "eligible": true,
+    "id": "scrapy/6",
+    "project": "scrapy",
+    "rank": "1d1051fb7a20b57649c508ae66a5b0d997774bd3bbf19c9f27b240a954243df1",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "27",
+    "eligible": true,
+    "id": "scrapy/27",
+    "project": "scrapy",
+    "rank": "30c7a93e7915eb6d1693fc20d88f921775c1aaa007d8320f9c087ba944c2fa31",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "33",
+    "eligible": true,
+    "id": "scrapy/33",
+    "project": "scrapy",
+    "rank": "0cc7a3911bbc797c11dfd7a65529760b917c8512db3c4487cfc971b08b4bba7d",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "23",
+    "eligible": true,
+    "id": "scrapy/23",
+    "project": "scrapy",
+    "rank": "c005bc5c7dd08c68e057bfb043facaf78472eeb9dec487b1cc5db63991212b36",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "5",
+    "eligible": true,
+    "id": "scrapy/5",
+    "project": "scrapy",
+    "rank": "2f06f8561ea920d3eda84a62f505185151558d56d416d6784ab53a10e031c1b6",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "32",
+    "eligible": true,
+    "id": "scrapy/32",
+    "project": "scrapy",
+    "rank": "2120bbe44b788a36ab924f4a93a103eb8b0c66f683afa79fdf602427339c13ec",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "22",
+    "eligible": true,
+    "id": "scrapy/22",
+    "project": "scrapy",
+    "rank": "4880e9b6c280f53f42561025957489f0b47e3229b271ea015e532095620ef71b",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "12",
+    "eligible": true,
+    "id": "scrapy/12",
+    "project": "scrapy",
+    "rank": "5f1311fd84b64d3e3c83811973a40fb07161ab437cce7d9eafd28ffe0cf7f551",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "25",
+    "eligible": true,
+    "id": "scrapy/25",
+    "project": "scrapy",
+    "rank": "87b2612ea76d05439b08c32d86c8194313d5266dc3c842f7e5ead4da633dd9dd",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "2",
+    "eligible": true,
+    "id": "scrapy/2",
+    "project": "scrapy",
+    "rank": "01e2a95910d68765de53a0be141fffefc48304ccc978f021cfb940dc47f09ee8",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "31",
+    "eligible": true,
+    "id": "scrapy/31",
+    "project": "scrapy",
+    "rank": "64940602b922e212419dc276629b97284a95f492bdbb5ac9eabaecc562099856",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "15",
+    "eligible": true,
+    "id": "scrapy/15",
+    "project": "scrapy",
+    "rank": "2e5c335f2c534a5bd34809786c3ef9dac00802a2deab7c4c760f792470718704",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "40",
+    "eligible": true,
+    "id": "scrapy/40",
+    "project": "scrapy",
+    "rank": "bb62f670662307479f1ee6eba0b1878c3073e90f19b2c5bf635cc1e42282eef2",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "19",
+    "eligible": true,
+    "id": "scrapy/19",
+    "project": "scrapy",
+    "rank": "82f3b176d847a720fe6e7917f40cb59cdd7171b6a6aca8ca866f0b296c75492d",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "37",
+    "eligible": true,
+    "id": "scrapy/37",
+    "project": "scrapy",
+    "rank": "f7922938f5d637a64a118ae49988cfb6f81c03508578a923efb2b93cf97d15d6",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "35",
+    "eligible": true,
+    "id": "scrapy/35",
+    "project": "scrapy",
+    "rank": "d7b6da948aaf5020c468ee552357744719995fe8e2795c8adaa54e14574ccb0a",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "11",
+    "eligible": true,
+    "id": "scrapy/11",
+    "project": "scrapy",
+    "rank": "6bbd99483139a121f2320183e8da1dac33c2aecc2ecf59376989a67a24b06123",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "2",
+    "eligible": false,
+    "id": "spacy/2",
+    "project": "spacy",
+    "rank": "cc1170b45860571244f826c31408be36793e79370d3ea4838467bc02c418e69a",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "4",
+    "eligible": false,
+    "id": "spacy/4",
+    "project": "spacy",
+    "rank": "c3bda689ced05d5b3a29ce92b98598bb367f6c8b23b6a61284c710d214464556",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "7",
+    "eligible": false,
+    "id": "spacy/7",
+    "project": "spacy",
+    "rank": "a1764b21c6770eefe431f478282e0880aff61c772774f76cb2205281fe3654e9",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "1",
+    "eligible": true,
+    "id": "spacy/1",
+    "project": "spacy",
+    "rank": "d1bc40ac8099b1335ba54612c6ee7f5abf50883c29f81d3d63f9e3f77e0e56d5",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "9",
+    "eligible": true,
+    "id": "spacy/9",
+    "project": "spacy",
+    "rank": "fa7ff6b07d3a2e1ade73d254793ea9ef27601017bf5db0e8d654c318c877f9f3",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "10",
+    "eligible": true,
+    "id": "spacy/10",
+    "project": "spacy",
+    "rank": "b49e46733f4d2ff6b86aab0b433c86c607d741bd3a816b2d0aef4e65a86c416a",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "8",
+    "eligible": true,
+    "id": "spacy/8",
+    "project": "spacy",
+    "rank": "7a7c59627249c7151a6f1f9f30fce6b022d52e3fc613bd155e0707fbab242cf7",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "5",
+    "eligible": true,
+    "id": "spacy/5",
+    "project": "spacy",
+    "rank": "6a58a0ec51e7b392d28cddf5d512611a3d7a6151f811dc4bc02644237ea8306a",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "6",
+    "eligible": true,
+    "id": "spacy/6",
+    "project": "spacy",
+    "rank": "0ce6ac7c3c4342cae605b33c4788730ce97b3e3fc03a51e5fc3e1f080b163db3",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "3",
+    "eligible": true,
+    "id": "spacy/3",
+    "project": "spacy",
+    "rank": "bd00ba700f030166d73ac403e8dbf58ae31e4aa741e19d06fad1327d847d13af",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "5",
+    "eligible": false,
+    "id": "thefuck/5",
+    "project": "thefuck",
+    "rank": "b062e260a12c5f90d39f69ef573036db99987c9f990218428b9313eb769565a2",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "13",
+    "eligible": false,
+    "id": "thefuck/13",
+    "project": "thefuck",
+    "rank": "735661cc91476efb81104dd8e33918397019f7c403c1e87daa42040fed341a36",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "6",
+    "eligible": false,
+    "id": "thefuck/6",
+    "project": "thefuck",
+    "rank": "22c1a02e2bad41d828f2cc7bd0cda096e1ce66cc4472f6325282a09cdf454fdb",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "20",
+    "eligible": true,
+    "id": "thefuck/20",
+    "project": "thefuck",
+    "rank": "62e9abdefe8fa219bfd2ef775dc828a8fe5fb602e5c547b4396a11353047bdc9",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "15",
+    "eligible": true,
+    "id": "thefuck/15",
+    "project": "thefuck",
+    "rank": "49ff27ec1649b80d00d9136657a1ff6c8efecf610ac15c424c5d7d57a50675d5",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "18",
+    "eligible": true,
+    "id": "thefuck/18",
+    "project": "thefuck",
+    "rank": "41b4d3cc40c54a8ec5ac13f642035a3b6fab8741861a432def71ff6f9b6704fa",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "7",
+    "eligible": true,
+    "id": "thefuck/7",
+    "project": "thefuck",
+    "rank": "2c72f172653c9bbbab049fa682955e1f138aa21fb3bb65ae763bea95c0b05698",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "14",
+    "eligible": true,
+    "id": "thefuck/14",
+    "project": "thefuck",
+    "rank": "535274af82ba26cbd275d947251d7eb71d5ddec05b46362326bea7a051b915aa",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "12",
+    "eligible": true,
+    "id": "thefuck/12",
+    "project": "thefuck",
+    "rank": "4cedb36175274566d38c4eab4b92b90e93fe0b54b9dd4271dacc5f39d416518b",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "8",
+    "eligible": true,
+    "id": "thefuck/8",
+    "project": "thefuck",
+    "rank": "d3f8778b561a77efa7822a6104905ccf2cbfe9be1b8d0beaabc8e2c9d05258de",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "32",
+    "eligible": true,
+    "id": "thefuck/32",
+    "project": "thefuck",
+    "rank": "59a23d3f8b390d35eb7be839bbb5540ae9cb8936636d0cc474327606b6a665ab",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "1",
+    "eligible": true,
+    "id": "thefuck/1",
+    "project": "thefuck",
+    "rank": "d12c74bb5f2c061949c1a25ec62455b3beb3e01b2d308095cbadbab8a79243c2",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "31",
+    "eligible": true,
+    "id": "thefuck/31",
+    "project": "thefuck",
+    "rank": "f00adca8fbb1f8b3a4b14fca615c099c14619abf81665d5e83292e73679a844d",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "19",
+    "eligible": true,
+    "id": "thefuck/19",
+    "project": "thefuck",
+    "rank": "798831cb9a8564102042f88f8f50c1c9008cce8435fe2568fb0ea8a5407a5a14",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "4",
+    "eligible": true,
+    "id": "thefuck/4",
+    "project": "thefuck",
+    "rank": "6932fcc5af414f8918b1fea786c637a8c5e12e88a5a546bac3b5e4b1de22348d",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "27",
+    "eligible": true,
+    "id": "thefuck/27",
+    "project": "thefuck",
+    "rank": "5f850ad2be5e88cc47245821f216cb84f32ca08becd110bd86a176ee0598ac49",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "29",
+    "eligible": true,
+    "id": "thefuck/29",
+    "project": "thefuck",
+    "rank": "d4389aa386c01a1e00230b00e2c9ac871d99bb1b4d9f2163fa1d0d26f3175390",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "26",
+    "eligible": true,
+    "id": "thefuck/26",
+    "project": "thefuck",
+    "rank": "04146f3b82724b0f2ab7321f83aa08bc71d7d563d29bc304885495b1dca4a28d",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "2",
+    "eligible": true,
+    "id": "thefuck/2",
+    "project": "thefuck",
+    "rank": "1eb7adf3e363ad27a188100367211ee79cece7c5c8d70003ed5b4fb8c86a09c0",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "30",
+    "eligible": true,
+    "id": "thefuck/30",
+    "project": "thefuck",
+    "rank": "34f33dd5ee9818b8ebb146fcaa48f70240ae1870fc38fd71dae51ee7669d4dac",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "10",
+    "eligible": true,
+    "id": "thefuck/10",
+    "project": "thefuck",
+    "rank": "d65586a9778ad6d5f537905f47cbce7bc6f77818b26a0ab5757a34505ce5aaf3",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "23",
+    "eligible": true,
+    "id": "thefuck/23",
+    "project": "thefuck",
+    "rank": "5b4bb28aa9457d5eca591a83c52fb0425f15ca74dad33ff99629c92cad3720eb",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "21",
+    "eligible": true,
+    "id": "thefuck/21",
+    "project": "thefuck",
+    "rank": "5e73dcf0760b9edef6720b6192e5fed66dc17de100c24ef5bb68f4f3e35431c5",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "22",
+    "eligible": true,
+    "id": "thefuck/22",
+    "project": "thefuck",
+    "rank": "b71bc7171db30318ae2c4a31e49668593c9db1615fdb94587ef4299f713d7497",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "11",
+    "eligible": true,
+    "id": "thefuck/11",
+    "project": "thefuck",
+    "rank": "e828199183c0d4104f638c3514348e61ddcfe32fd3dfcee78160ed2ca6ed06cf",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "16",
+    "eligible": true,
+    "id": "thefuck/16",
+    "project": "thefuck",
+    "rank": "744c59dc5a59d9f7053d8a017cf707e3fe110773c0b76451f5178e9e2e3768f9",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "25",
+    "eligible": true,
+    "id": "thefuck/25",
+    "project": "thefuck",
+    "rank": "2c55576bc77b7e1935e1f499b0339de00991136c70f5a4e1abf4592d5a1c9c65",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "24",
+    "eligible": true,
+    "id": "thefuck/24",
+    "project": "thefuck",
+    "rank": "d8aba6bde787a726eee4df42169488304acca79f4563e3a5399d9afe4166533a",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "28",
+    "eligible": true,
+    "id": "thefuck/28",
+    "project": "thefuck",
+    "rank": "8509b76dfd56b1bd9c78f5144b16c835dd68f4c1fecc60c718d5e15e48b92fd4",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "9",
+    "eligible": true,
+    "id": "thefuck/9",
+    "project": "thefuck",
+    "rank": "b0c7bc12f52e35c9ffcf22d91959b99c774e885bd3687c8c96df75fb5af1c3a2",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "17",
+    "eligible": true,
+    "id": "thefuck/17",
+    "project": "thefuck",
+    "rank": "9837dfba4ef21c97dd849b7b63abf8e7ded5650f3f1bdc898dd325f09e9524b1",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "3",
+    "eligible": true,
+    "id": "thefuck/3",
+    "project": "thefuck",
+    "rank": "730a5d85441c0dba1087b62f7ab0db48490beb1cd8a8c4dd13194a38774a41d7",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "5",
+    "eligible": false,
+    "id": "tornado/5",
+    "project": "tornado",
+    "rank": "b6d438a554f6d82b4749a1126b65f575052fbb5ef4794f94578952b2d5ecaf26",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "10",
+    "eligible": false,
+    "id": "tornado/10",
+    "project": "tornado",
+    "rank": "c28be1a0700315f2eda5fa4f0647bd6a1791d1fefe4683ac14e69810e800fba1",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "13",
+    "eligible": false,
+    "id": "tornado/13",
+    "project": "tornado",
+    "rank": "f4eafa2851321a673633c37967c080ac0cf49a641a976582b8e4d9b010bc33b5",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "16",
+    "eligible": false,
+    "id": "tornado/16",
+    "project": "tornado",
+    "rank": "a5f406d5e34daccef2d6e1a59cd284f09c1187f282ee47c3f9d6a0fdbff753de",
+    "reason": "missing_requirements"
+  },
+  {
+    "bug_id": "15",
+    "eligible": true,
+    "id": "tornado/15",
+    "project": "tornado",
+    "rank": "eccc521a372c3b9d2bbaca5003e9b2e4c01a4535f8ec48daf9d2eb74bd195d2f",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "11",
+    "eligible": true,
+    "id": "tornado/11",
+    "project": "tornado",
+    "rank": "54407b16ccb222d771286d7f0257b9747818d547e85d832efb91971042b0d4e4",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "12",
+    "eligible": true,
+    "id": "tornado/12",
+    "project": "tornado",
+    "rank": "090de1c4d373a59498e443e2369ee97e9c0a407fb0996b12c010e74164fd48ba",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "8",
+    "eligible": true,
+    "id": "tornado/8",
+    "project": "tornado",
+    "rank": "8806e825441848c72d2ba4b4364bbdae05a46568c676d7dff32b48ba1889814e",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "6",
+    "eligible": true,
+    "id": "tornado/6",
+    "project": "tornado",
+    "rank": "90b08882a1f949902b6f27b89e984030145986b3805e330215101dda780320c4",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "3",
+    "eligible": true,
+    "id": "tornado/3",
+    "project": "tornado",
+    "rank": "372a9afcbdc5e68d431af7bc3f7ba013e770693f8be382036a39268aeba35ed5",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "14",
+    "eligible": true,
+    "id": "tornado/14",
+    "project": "tornado",
+    "rank": "55457bebf3c7d3b5fae45bed11e276aa75e5cba269ac4a2b7793e65c0264ccbc",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "9",
+    "eligible": true,
+    "id": "tornado/9",
+    "project": "tornado",
+    "rank": "68eed7077501cf239648b6a70200e18ff84fefed3324aea9ea1fe502b94c57e5",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "4",
+    "eligible": true,
+    "id": "tornado/4",
+    "project": "tornado",
+    "rank": "4a7b74c33de2e79e911e1009c1d2c95dd003cd8a3f10305b6de8d2e7b5670c06",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "7",
+    "eligible": true,
+    "id": "tornado/7",
+    "project": "tornado",
+    "rank": "bcd0cef6ae54eb9fe029294e4dbb87a100fc000cc138e7ee3d33763044f89beb",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "2",
+    "eligible": true,
+    "id": "tornado/2",
+    "project": "tornado",
+    "rank": "16b4802feec9aecc4a6b0215bcf9928a86236037f786ca292b0789b287542942",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "1",
+    "eligible": true,
+    "id": "tornado/1",
+    "project": "tornado",
+    "rank": "5db85f90da39cf34b163976bb21eb7bdac9bcaa6c701251dde758191af6a446c",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "4",
+    "eligible": false,
+    "id": "tqdm/4",
+    "project": "tqdm",
+    "rank": "b6b1b8f1ecd0227c0b05811c2ff66b43f29aebd70a29571ce7d573c707fc85f7",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "6",
+    "eligible": false,
+    "id": "tqdm/6",
+    "project": "tqdm",
+    "rank": "6f68cad4e6123d59f382784ee77879076d963b57baf03a0b94012c6e0b642f8a",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "9",
+    "eligible": false,
+    "id": "tqdm/9",
+    "project": "tqdm",
+    "rank": "a21ac06b7781c02cb4a6bc204723f5d61c02b0fd0305b9189cbb3c0d63ffc140",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "8",
+    "eligible": false,
+    "id": "tqdm/8",
+    "project": "tqdm",
+    "rank": "b5087c5686c802bc00cbc6b02fbf6019a463b0cd8c0166e9b33ef3d88033db60",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "3",
+    "eligible": false,
+    "id": "tqdm/3",
+    "project": "tqdm",
+    "rank": "3308f6aa540d8e3ee56d7b33e6ebaf809ac02c787445982ab38a2e0ca55f95cd",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "1",
+    "eligible": false,
+    "id": "tqdm/1",
+    "project": "tqdm",
+    "rank": "9742c6579bc2906c2ffed4536b8d645fbfe6f0a35e17188ab60e374caf4843c8",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "7",
+    "eligible": false,
+    "id": "tqdm/7",
+    "project": "tqdm",
+    "rank": "8eddeeb2243eccf3a979bdbfb0e4e0d782fa4b76a2d5eb44e6c24f6f82a50016",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "2",
+    "eligible": false,
+    "id": "tqdm/2",
+    "project": "tqdm",
+    "rank": "5d160578bdd6c87db16a9f79bedf7ef4c513fe4981451c1231feb9095435dae9",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "5",
+    "eligible": false,
+    "id": "tqdm/5",
+    "project": "tqdm",
+    "rank": "89b122199b57ecdb49f5ff5853a78f44c203731e6c41d7f4c2a71f7b3ae90a6b",
+    "reason": "source_metadata_not_qualified"
+  },
+  {
+    "bug_id": "24",
+    "eligible": false,
+    "id": "youtube-dl/24",
+    "project": "youtube-dl",
+    "rank": "385882545ae5c591b8bce323325c4e3082fb59e98891aac1db4c81e533f02075",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "13",
+    "eligible": false,
+    "id": "youtube-dl/13",
+    "project": "youtube-dl",
+    "rank": "bb55048aa4e8eddafd1602db5b25c9caa870c9549cf972e9c02cd2daeaa6ceb3",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "9",
+    "eligible": false,
+    "id": "youtube-dl/9",
+    "project": "youtube-dl",
+    "rank": "ef0e79280bdde99b996de450465db9a908984e108f6edf9a6d9ebdac9e97efc8",
+    "reason": "prior_cohort_excluded"
+  },
+  {
+    "bug_id": "14",
+    "eligible": true,
+    "id": "youtube-dl/14",
+    "project": "youtube-dl",
+    "rank": "859ebb000760ca550c0e937e79825e1bef86858222b5bdd1bc2d08754453d4b2",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "43",
+    "eligible": true,
+    "id": "youtube-dl/43",
+    "project": "youtube-dl",
+    "rank": "a3535fc239f4864890f9084e0f04ac71f19ab0b3f56a7a56bda78cbd9ad6329d",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "5",
+    "eligible": true,
+    "id": "youtube-dl/5",
+    "project": "youtube-dl",
+    "rank": "43dda592c1307cf69ea2cafacd44f40afe301bce8ba6440b80a20aec10e265d2",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "11",
+    "eligible": true,
+    "id": "youtube-dl/11",
+    "project": "youtube-dl",
+    "rank": "731dfd596a55a106c824b4a2a9a453a6c96086ea758e9db744e4a30902258750",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "22",
+    "eligible": true,
+    "id": "youtube-dl/22",
+    "project": "youtube-dl",
+    "rank": "1f836273a19b2aefec9d372349bcf372f25274963bf41e6569f7689613eb4f5a",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "41",
+    "eligible": true,
+    "id": "youtube-dl/41",
+    "project": "youtube-dl",
+    "rank": "c9d29a34ced2846cc6f876bd6cf6a02e8c9118e01a74efc2025582570ce91b0d",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "12",
+    "eligible": true,
+    "id": "youtube-dl/12",
+    "project": "youtube-dl",
+    "rank": "4bbefe355730cdc1b4bb286dc117df5a48eca12a1260bedcd15de917a4a7488c",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "19",
+    "eligible": true,
+    "id": "youtube-dl/19",
+    "project": "youtube-dl",
+    "rank": "dd0aa93f8a3ce1738ab2117806f3fcaf2ee5102c81394070d5bab30068cd0544",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "17",
+    "eligible": true,
+    "id": "youtube-dl/17",
+    "project": "youtube-dl",
+    "rank": "c8b1315e94df73560dbd3635a54be63c54dbd2f2e2c5317f1643d30f2ecfcc81",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "25",
+    "eligible": true,
+    "id": "youtube-dl/25",
+    "project": "youtube-dl",
+    "rank": "c41a12a8cfa9f1d93f3725af2cfe0e0316f1a33812c5887a34d573aafa49ed12",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "2",
+    "eligible": true,
+    "id": "youtube-dl/2",
+    "project": "youtube-dl",
+    "rank": "7f6cb98ab73f132da5b9e8e6e269cc12af2574cb7ee641a60ac3959fccc06dbc",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "42",
+    "eligible": true,
+    "id": "youtube-dl/42",
+    "project": "youtube-dl",
+    "rank": "e6f8b48a11aeac8eb0aca75ef8ecfda9df842731175a52ba3c77c857aab87c11",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "1",
+    "eligible": true,
+    "id": "youtube-dl/1",
+    "project": "youtube-dl",
+    "rank": "de1fc674f42d2d957282c3e3a1bacc9bb97de5027af1d66aa20c2b8cd954d7f9",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "16",
+    "eligible": true,
+    "id": "youtube-dl/16",
+    "project": "youtube-dl",
+    "rank": "885af6adfb3d130e7591d489b35174911b301756c9021487a8fffb02bd2b4832",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "27",
+    "eligible": true,
+    "id": "youtube-dl/27",
+    "project": "youtube-dl",
+    "rank": "a6fad79f68f056f3ac17d9684c071d3a73dac0631a6d02016142b87fb3b62a96",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "37",
+    "eligible": true,
+    "id": "youtube-dl/37",
+    "project": "youtube-dl",
+    "rank": "6ec04c804aa28e894aeed9e082067bf028652f3ff2017cd92dffb54940fb55f6",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "10",
+    "eligible": true,
+    "id": "youtube-dl/10",
+    "project": "youtube-dl",
+    "rank": "b7a889a1f7f695137960d3be08479cb02ade0bb90499e553a52d81f265b7df67",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "18",
+    "eligible": true,
+    "id": "youtube-dl/18",
+    "project": "youtube-dl",
+    "rank": "8bf55da8315fd45b20161a2e6620d91d48e8fe6f3627d043e92842b76c44e46a",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "23",
+    "eligible": true,
+    "id": "youtube-dl/23",
+    "project": "youtube-dl",
+    "rank": "6088c79ae80d45f486fffb744dedb57f1ba65212b11ff09eb3f913593de29d3c",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "21",
+    "eligible": true,
+    "id": "youtube-dl/21",
+    "project": "youtube-dl",
+    "rank": "32bafffb90366a6955e8e17eb86ea0ec8ff563b15724dc798856128e3dedf572",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "32",
+    "eligible": true,
+    "id": "youtube-dl/32",
+    "project": "youtube-dl",
+    "rank": "c30c5e9096a822abb2d3249c065a0d8a7794adef25f795ebab90bcf706476578",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "8",
+    "eligible": true,
+    "id": "youtube-dl/8",
+    "project": "youtube-dl",
+    "rank": "99228b7ded2c6c4d3ef94147a66f6799d75c1b43bd22ad55cf9f3943db5d6945",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "40",
+    "eligible": true,
+    "id": "youtube-dl/40",
+    "project": "youtube-dl",
+    "rank": "937fe46d49325f27f70e1652cae1f9aa9aa90553733bbdaa93c2f2bbb9b095b9",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "20",
+    "eligible": true,
+    "id": "youtube-dl/20",
+    "project": "youtube-dl",
+    "rank": "17ce9d020353009e4418b14e24ac4725ad02049048ca9fd3eaa294105a35dce0",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "35",
+    "eligible": true,
+    "id": "youtube-dl/35",
+    "project": "youtube-dl",
+    "rank": "8f1dd3041e3095b04c27ab5a497ae5e25e3ecccf4bb4d9b5061771a177b45ac2",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "7",
+    "eligible": true,
+    "id": "youtube-dl/7",
+    "project": "youtube-dl",
+    "rank": "7b331c897b4c19ecfbee6d31dfa92e4bd49e120a6179b122054ede54bba0653e",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "39",
+    "eligible": true,
+    "id": "youtube-dl/39",
+    "project": "youtube-dl",
+    "rank": "30b54ed0a7146fb23c42c4f58e5763decea00b99f0bc3e561926ae0e6ad806f2",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "33",
+    "eligible": true,
+    "id": "youtube-dl/33",
+    "project": "youtube-dl",
+    "rank": "180d0ebab814f13f38d81e8153ec84dc6851f621715ccf8dacc6be017643c394",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "34",
+    "eligible": true,
+    "id": "youtube-dl/34",
+    "project": "youtube-dl",
+    "rank": "7d60a7e9e15b5cf04e12c1809f8eea9a1a022df87debb7ba546009eeaa7c3b8d",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "6",
+    "eligible": true,
+    "id": "youtube-dl/6",
+    "project": "youtube-dl",
+    "rank": "3e3e7520c998e423d7fb7130748b206a1cc60271e52c8f171c7ad60ccdf042b1",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "38",
+    "eligible": true,
+    "id": "youtube-dl/38",
+    "project": "youtube-dl",
+    "rank": "1c9c43c26f8c9ce2263cb2b3ca56736c1e8aee31c7b1ac6054ba9c8d6203ea95",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "26",
+    "eligible": true,
+    "id": "youtube-dl/26",
+    "project": "youtube-dl",
+    "rank": "78a922401a708896b05842ddacc3567bbc442972fe7d05aabcf53c6678d3ee30",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "28",
+    "eligible": true,
+    "id": "youtube-dl/28",
+    "project": "youtube-dl",
+    "rank": "3ce2a3520dc933eabbb61cb29fe832640545275b6b0cfccf6fe59ca13bd62b76",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "3",
+    "eligible": true,
+    "id": "youtube-dl/3",
+    "project": "youtube-dl",
+    "rank": "aca229d01499c062ca53f83a825dfa26eed0613852ad485127e3149edc924ec1",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "15",
+    "eligible": false,
+    "id": "youtube-dl/15",
+    "project": "youtube-dl",
+    "rank": "abeb1b779091d3c4bd75f872720fed0dd8206a81ccfd93943f0b91f96d036a53",
+    "reason": "non_exact_target_or_unsupported_arguments"
+  },
+  {
+    "bug_id": "30",
+    "eligible": true,
+    "id": "youtube-dl/30",
+    "project": "youtube-dl",
+    "rank": "4b2ff9c914b7f90232dedcda53e0dd7b8492f38deb1385aaad9818cb6f9cc30f",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "31",
+    "eligible": true,
+    "id": "youtube-dl/31",
+    "project": "youtube-dl",
+    "rank": "ebfd0efbbb650caf8d686b56922650fa50e9de8f2f2fa38bc1109870dd4778af",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "36",
+    "eligible": true,
+    "id": "youtube-dl/36",
+    "project": "youtube-dl",
+    "rank": "b073e7d16629df944c3529007ec3dfabe7d8fde4cfcae7af3ff99229a6e7d306",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "29",
+    "eligible": true,
+    "id": "youtube-dl/29",
+    "project": "youtube-dl",
+    "rank": "897efd3d0d01de2030edd4af4c769882852252d9bc16f9f1ad4220f81a4e98b2",
+    "reason": "eligible"
+  },
+  {
+    "bug_id": "4",
+    "eligible": true,
+    "id": "youtube-dl/4",
+    "project": "youtube-dl",
+    "rank": "b9435545b6023fccd8ff7d04d908eccae0a1b3152d29e2b4fefdf174eab455ec",
+    "reason": "eligible"
+  }
+]
